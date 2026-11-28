@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T10:40:50.462292+00:00",
+  "updated_at": "2026-11-28T22:34:07.649352+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,36 @@
   ],
   "articles": [
     {
+      "id": "dc95f59b67d3e666",
+      "title": "伊藤忠商事が2,280万ドルを投じてマレーシアのクラウドサービス企業G-AsiaPacificを買収",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92ajRNOU9vUmRlRFJZTGhkOU5MUF92VGNZN3lPeXVrb2xuWWVlTnluZG1WdmtHV1NHRTkya011WDM4bXVFa2tRRUZVYjBKWlI2eUgzT2JraC0tU2xjVVR4Y2hWUURXd3JQdG1qVnFZSGlNbnUz?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-11-28T18:20:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "伊藤忠商事が2,280万ドルを投じてマレーシアのクラウドサービス企業G-AsiaPacificを買収 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "3e1ff82f28fe3850",
+      "title": "丸紅、今期配当を125円に増額 5期連続の増配で累進配当を継続",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Q3U4S1cyUGxoX05QcFBGdkFuX3V3OEVkQngtVHZnckF3eXlUNjhIQW14VERpZENmTlFuc3poLXFvQ3B4ekF1eS1pVEtZUEZUQTEweXdnempQMGs3RmtNSjlkTzFtN2J0aXhibFlIblFTOEZJ?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-11-28T08:25:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "丸紅、今期配当を125円に増額 5期連続の増配で累進配当を継続 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "169b5f57ece47de5",
       "title": "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EV2wzcW13ZUpXQ2Z0V2JTVmFCNF91ZGdSU3F4Z2N0S0FwZmI5U1BxN29xMzdET3RUNC1aeFhQbWlxbDFmUTRXMmhqODV2VlpZSDdTMjFJXzNCWllHekk1NnkzbEtaN08ybXlRMQ?oc=5",
@@ -105,6 +135,21 @@
         "海外"
       ],
       "summary": "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "5bf165221e4d0b7d",
+      "title": "【累進配当】丸紅の年間配当金は5期で62円から107.5円に、今期は125円の予想（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS21CcGIwa3FhZFJXcU1QeUd4R3VaNEVLQjhTbHpLRDdXYnNRSDR1dDY5dVFTMEZFYnJSa3M1VzJkZXlaWko0eDZWQ0xHSkNBTDc0VlNtUTFJeWhLRzBvOURrQ1kzRDlkZFVYckFSQUVKcXJBblIxWmZxMVhwSTF6ZW9FV0pUeko1?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-28T07:55:33+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【累進配当】丸紅の年間配当金は5期で62円から107.5円に、今期は125円の予想（LIMO） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -152,6 +197,21 @@
         "脱炭素"
       ],
       "summary": "社内炭素価格､「GX500」上位企業の9割が設定 豊田通商は3万円 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "86d8875a7edf0bcd",
+      "title": "豊田通商 車載ソフトで新会社 デンソー資本参加へ ：地域ニュース",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RMVFCV2RCNkI0ODhJdDU0NEZ3RjQ1LTRmVTBFcDczQ1JJSGtjMHJrdEQ0XzVpM0NSVDBtQ3pOZnc5VVM5dDF3bHVrQ05OM1Z5cV9hRi03R01lQkF6NWJiaW93UGh4VTRLcmZVQnN2TFo?oc=5",
+      "source": "読売新聞",
+      "published": "2026-11-27T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業"
+      ],
+      "summary": "豊田通商 車載ソフトで新会社 デンソー資本参加へ ：地域ニュース 読売新聞",
       "source_count": 1
     },
     {
@@ -255,6 +315,22 @@
       ],
       "tags": [],
       "summary": "ナガセフードソリューションズが始動 3社のシナジー活かす（健康産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3eb9063fbd7beee1",
+      "title": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNzlJWEtnSmxkOFNCSnRKRUlDcUFScEVXTWV2Zi1Bc3VJWmNkU043ZWVTanRvRTFQcWdlS2NmdW1KZGVWazlCRzlEbm9kT2tVRmc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-11-27T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注 山陽新聞",
       "source_count": 1
     },
     {
@@ -8732,84 +8808,6 @@
         "決算"
       ],
       "summary": "【本日の注目決算】三菱商、三井物、ＮＴＴ、伊藤忠、丸紅、アステラス薬―11月4日決算星取表 QUICK Money World",
-      "source_count": 1
-    },
-    {
-      "id": "a15b180b0ddcba5f",
-      "title": "アドウェイズ、伊藤忠商事の持分法適用会社へ 資本業務提携を強化",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40S2prR0M4blN3VWZVT0ZqZFBkRkR2clNiN0trV0pQbnJfYzhMMW1BM1RtX0lXMFRUeF9UUlpWS0UwTXB3ZUJHV2RGLURfZ0lsZ0lv?oc=5",
-      "source": "ニュースメディアVOIX",
-      "published": "2026-11-04T08:34:50+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "アドウェイズ、伊藤忠商事の持分法適用会社へ 資本業務提携を強化 ニュースメディアVOIX",
-      "source_count": 1
-    },
-    {
-      "id": "2ce0628638550803",
-      "title": "プレスリリース：伊藤忠商事株式会社との資本業務提携、及び同社を割当予定先とする第三者割当による新株式発行及び自己株式処分、経営株主による株式の一部譲渡に関するお知らせ（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhZVJfTEt0VlFVcmdFQVpPQXVUM2lGMm16Z0l3cHNjcUFzTFY4ZnJ5NnpSNnBSY2VidjdDLVB4Zm96RGFkSTZqcml4U1NDUnR0bmVoZzV4ejFLcFRxLVhUUDJ4UTJMRHJ6?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-11-04T08:23:07+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携",
-        "株主還元"
-      ],
-      "summary": "プレスリリース：伊藤忠商事株式会社との資本業務提携、及び同社を割当予定先とする第三者割当による新株式発行及び自己株式処分、経営株主による株式の一部譲渡に関するお知らせ（PR TIMES） 毎日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "45299571472727b8",
-      "title": "丸紅 FY2026 Q2 決算説明会",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBqVDhJTW1zSUdTdFVmYzJra3dGRmV3X0pBSUs0VmJ6QzFQX2oyU0dVeEdIT051ZVNQU2FXZXN5Y3VNZkxtdXFFUlpkNGJjd3RIQzl2eUdxSk5kejJQR0w0UERrcGQtOGtMaGRqV1NDeVFvdVJic2VHRk5jVUs?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-04T08:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "丸紅 FY2026 Q2 決算説明会 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f11e339630b156f5",
-      "title": "伊藤忠商事(株)【8001】：配当情報",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbTl2S05CcnJMUlR1ZWZNWGVBYTRvTUZWdnVDN2Jyd2VORFhBNGlJUkM4Yk5zazJCZ1VWVHVNWDhsbDFJaF9iNVZaV25YVV9aUGNDRmxmNlZjSWg3RlE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "伊藤忠商事(株)【8001】：配当情報 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "025b28b01ef7e0d6",
-      "title": "三菱商事の「投資ファンド協業」始動 LNGカナダにブラックストーン",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yV2RJU2lpMkNTY01SdVZUWUFERjBPMHc0djRCTnAtbXFWdUtjSVR6bHlBa29mZThvTjFkQmVIb2FtQ2RpUURJcE13ZVRodk5GLXN5T3JnRlFndG1aSG04Qjd6MERNRGRrSmZKdg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T08:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資",
-        "提携",
-        "資源"
-      ],
-      "summary": "三菱商事の「投資ファンド協業」始動 LNGカナダにブラックストーン 日本経済新聞",
       "source_count": 1
     }
   ]
