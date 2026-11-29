@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T10:44:23.206712+00:00",
+  "updated_at": "2026-11-29T22:37:47.116753+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,99 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "5af25e4703591ac0",
+      "title": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMmx0dnRDdVVvS05YWm9QQ1dEalZuUHdZR0tIRl93VDBpVmROb3NfLTk3SGZyNzYzSE9kelVUZXhkd2IzZHJEUVdkM0ZHSXlYUURPX3ZQeDdGUk1IMWpzSFVQd2h1X1pnSElYVGMwTFZiUWVoMFVTTC1tQUVIWXM?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-29T21:18:48+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "就活"
+      ],
+      "summary": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "dbefb7e2cae8f304",
+      "title": "早期に動く就活生が選ぶ「就職人気企業ランキング」…3位は大和証券グループ、2位は住友商事、では1位は？",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yN0psb0VzU0NCQi0tSElfUEs2Nkd1ZmtPaC1nS2NWX1JtcnVZRHlYa08zQnVVSTlZOElBWS1udkRhYThZUU5LT09wX1FNRkVEMjFQY1pKblJPa0YwRlpKNlZFd0NYdVplTWtnUVVsb2FYazVkTW5aWjl0MkUzZ0E?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-29T20:03:32+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "早期に動く就活生が選ぶ「就職人気企業ランキング」…3位は大和証券グループ、2位は住友商事、では1位は？ Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "c47530fb54c2277b",
+      "title": "住友商事やJFEが対応開始。人的資本開示の「最初の読者」はAIになる",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcXVkMVNLRl9MZm1ZNlhQZnA1TG9MYUFSNWdkY0xBTThyU1NWV2VVLUtLNTcyaFF5aS1KaGFUOWVKVUhsTUwwX1h4cTZhUDhBSC1xQlNqNmtHdXFPS1AxLTNqbkFyX05reUQwdndubzhOOTJMek5aSzVMdVk?oc=5",
+      "source": "日経BP",
+      "published": "2026-11-29T20:02:16+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "住友商事やJFEが対応開始。人的資本開示の「最初の読者」はAIになる 日経BP",
+      "source_count": 1
+    },
+    {
+      "id": "9c6a22b7f47a85de",
+      "title": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91UzJUMVNQWWlxbTVsLVJmaWxKakRrbWpmWUVXX3FoRFljYnhPMEhybS03V1hiVnlILVZEVjd6YmQwcmpxMEFrVm53QXBWZkRwNmc?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-11-29T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？ 東洋経済オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "93b9bdd83ac1de39",
+      "title": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BejhzcFhNSWpjeDNjaEtiYng1LVBUa1RRQ1hPNVFObVVpNXQxeDFYQWcwQmF4dDhLam4zZk1EajV1X0FtN2dzMmMwWkpsV056S0htX1U0dkZBVUtSQ2pyYXBOOWQzdHEyZ0g0Zw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-29T20:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "d2a6b26f32614427",
+      "title": "総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正(LIMO)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzR1THl1RDBOdmZLNDY4RDdWZHNYYkhFSGtwZkI1TWZYY0FldXpCa20yUXBicy12RmEwZzB0ajRpUExfY0lvNjB3dHBlaklkT21Odkpmc1NLeFNfRFEtVjVMRmk0aU9YMjdxQmN0WGZWSnlJWlBVVmFFa25hN1FfdEFxTldOT1U?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-29T06:05:33+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元",
+        "業績予想",
+        "決算"
+      ],
+      "summary": "総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正(LIMO) Yahoo!ファイナンス",
+      "source_count": 1
+    },
     {
       "id": "330c8f1e58d5cf74",
       "title": "＜総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正",
@@ -271,6 +364,32 @@
       "tags": [],
       "summary": "【シーホース三河 U15】「第16回豊田通商カップ 第8回愛知県 U15 バスケットボール選手権大会 2026」大会結果について ニコニコニュース",
       "source_count": 2
+    },
+    {
+      "id": "ad905c85ee2f106d",
+      "title": "住友商事の全社員Copilot活用、担当者が語る舞台裏",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1B5N0pGYl9ZcElWT1NtV2tFcXZEcmxpdjYzZkJtZ2ppLUMxamVUZ0l0M2M0STNUd0pEeVFyc09RTHZ6Wmg2WnFuSEY3a2FYRlpsQTVsYkZYd1VHdDRBMWYwSFUzSl8yNjRyTnI1RV9CR3czZnpUV1VLLW5ZaTY1RDk1ZmZqTzJsZ09CM2szUzdUZEVkcHdDcGNDc0NRY3Q0Z1BTUThUYVNNRmtjdFdFT2tFaTBZejJNcW8tLWh3?oc=5",
+      "source": "日経クロステック",
+      "published": "2026-11-27T18:57:01+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事の全社員Copilot活用、担当者が語る舞台裏 日経クロステック",
+      "source_count": 1
+    },
+    {
+      "id": "0d6acedeaa1871be",
+      "title": "三菱商事(株)【8058】：株価チャート",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1TGhMeUdLZVRNZDJ2OGVWWjh5TXVGUnRFRkJmcFJ0LUZIdXdmUE80dnotVmRkWFJnd28tMmpRdldodTlIWnpCS285QUlUcHhtNWRaYXpsbm9Qdw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-27T10:32:30+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事(株)【8058】：株価チャート Yahoo!ファイナンス",
+      "source_count": 1
     },
     {
       "id": "1ad24a921b68ed73",
@@ -778,6 +897,22 @@
       ],
       "tags": [],
       "summary": "【U15】「第16回豊田通商カップ 第8回愛知県 U15 バスケットボール選手権大会 2026」大会結果について シーホース三河",
+      "source_count": 1
+    },
+    {
+      "id": "d02e5b2c4f12f2cf",
+      "title": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」(財界オンライン)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdHVSYmxDZHA3UTk0dUFjcXNWN3dVMTN1N3M1QzFyQXlsV2lUeWthS3BycC1rTUNudnllSDRjUU95UmdkVTN3d3NLVzU4aDZ0T0ZReDViTTRsa250VTZDTmNxdzJqbHN3MmZJMUdaN1VyMTNETW5kVy11amhYbUxTYmJVajl2Sjg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-26T06:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "人事",
+        "海外"
+      ],
+      "summary": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」(財界オンライン) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8665,147 +8800,6 @@
         "資源"
       ],
       "summary": "決算:三井物産社長「資源・エネ、長期案件も検討」 総合商社好業績相次ぐ 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "b7bda9779937ab65",
-      "title": "総合商社4社が上方修正、三菱商事など最高益へ 中東情勢で資源高騰",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEekJMaFE2d1I2STNsaVEwMUJxN3Atb2tZSDRSdHpIWTFzTG93Z2lpNGY0N196V3NuWE1ZS3ZsQktoOVdiTjRPMmY5YjZzeTAyd01rNFdLbmFMMWlnT09WdjBCNVJQZlE?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-11-04T11:16:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "業績予想",
-        "海外",
-        "資源"
-      ],
-      "summary": "総合商社4社が上方修正、三菱商事など最高益へ 中東情勢で資源高騰 朝日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "bda79f7403b4ee2e",
-      "title": "総合商社4社が上方修正、三菱商事など最高益へ 中東情勢で資源高騰（朝日新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93RmhReDJvNVpjLVcxZ2JSdDhzdUJZcVBuck9feWE3eVJHcWJvczdlS3dYbkMzZmd5NUVXME5SS05oTVk5dENvMXhFcnhfb0YzcHhlTGQ1UHl5b0VsOTdSQ1ZhSy11OXhnNXFYSXhjcVJ4a2E0Z0s3eDZpdDRnYWc?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-04T11:16:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "業績予想",
-        "海外",
-        "資源"
-      ],
-      "summary": "総合商社4社が上方修正、三菱商事など最高益へ 中東情勢で資源高騰（朝日新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "24f95bcc103035ba",
-      "title": "ヤマトHDに物言う株主…決算のNTT大幅安、三菱商事は大幅高！/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月4日号（ダイヤモンド・ザイ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10NW1CRF8yY1RBTEFzeW16U19aU1k3MEtTZnNPQ0FKOThpOUZCQWlpMXRyVmdYcXByMG53Q3g0emJaUlhaNy1fZ1hyXzFKTGkzVFBMUk90LVJLbU9ONTdsTVliaHhwMUhON0NVSWpINTJyUGNRRDRHVUZyTHVYcVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-04T11:10:28+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "DX",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "ヤマトHDに物言う株主…決算のNTT大幅安、三菱商事は大幅高！/日経平均続落【今日の注目株＆日本株市場見通し】「デイリーZAi」11月4日号（ダイヤモンド・ザイ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e357a3eb80fc89f2",
-      "title": "〔決算〕三井物産、27年3月期純利益予想を上方修正＝エネルギー、金属の好調反映(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMzc2LWh3Q2pKSzh6R2xVdHdyN0V6eFJYQ0RmS1ZGdmVlNkJSNGxIaFFBV3JscUtKTWNQOHgwM21fSnRZMkFLcHpmVThVbm9IVTlVTlE3U2pEREx2Tjd4ei1rVUFOWmV2bTFralI3OHFHZ0FUcVluVm9hYkszMXRRX2JJUlkyMUU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T10:54:53+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "〔決算〕三井物産、27年3月期純利益予想を上方修正＝エネルギー、金属の好調反映(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "7697d7345bce545e",
-      "title": "アドウェイズ、伊藤忠商事が筆頭株主に 所有割合は20％超に",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0ydGNMemh1ZHYtTWRkZm5DQkEtdUR0SGl1QTlIb195VUJqRDJrd2Vac1AycFJxc0owUnhFRl9VVjkySVF3cHVhNk04QXhndw?oc=5",
-      "source": "RTB SQUARE",
-      "published": "2026-11-04T10:30:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "アドウェイズ、伊藤忠商事が筆頭株主に 所有割合は20％超に RTB SQUARE",
-      "source_count": 1
-    },
-    {
-      "id": "793451f221077f08",
-      "title": "〔決算〕三菱商事、27年3月期純利益予想を上方修正＝金属、エネルギー分野が好調(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaC1tbzZaSkxfTzJxUmFxYTN1dEFpV0FCZl9sUkxiaWltTEJLQ2NQczR2eFZ2aHV1S0ZrY090SnF4MFpvdXh4MVZLYlFZN0JabW5Sem1JMWRhdmxCbFBCMDY0YmpUamVlaTk0UTRETVJic25YbktsUlA0WWQ1aHdKZ0xHTjFGSDg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T10:16:04+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "〔決算〕三菱商事、27年3月期純利益予想を上方修正＝金属、エネルギー分野が好調(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "18afa0d1899231ee",
-      "title": "業績修正（取引時間中）－三菱商事、丸紅、ＩＨＩ、千代田化工建設など(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNd3hFYTNrUDkxU3JSc2VOLUlmU0xJd3VnU1I1WlVLb01jNTQ2VzNBUWJOdVExaUtZVVVPMXp5OXlTWGQ3S2FIQzZJa28tMUhSQzU1VWR6d2ZaUGNqd3ZhcnBMUkNScEY1ZGpWY2pBaGhTVEs4SmJPQ252T29ONTAtTk1wTVRpb28?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T09:10:02+00:00",
-      "company_ids": [
-        "marubeni",
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "業績修正（取引時間中）－三菱商事、丸紅、ＩＨＩ、千代田化工建設など(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "761cccffdba1c20e",
-      "title": "三井物産都市開発 仙台で物流施設開発用地取得 | ロジスティクス | ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1pTWw4dXYyenlhYzVfa3BrQ0FfbVRIWUVvMmZnM1hPdzlSVnJybUpRa0ljTVZSXzlMckFYbk14NUtPUEtHcHZzUFY1RGpEMlNNcTIyLXBLeFd4ZVE1bnYzNkk0ai1UazUxRXc?oc=5",
-      "source": "Daily Cargo電子版",
-      "published": "2026-11-04T09:05:11+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "投資"
-      ],
-      "summary": "三井物産都市開発 仙台で物流施設開発用地取得 | ロジスティクス | ニュース Daily Cargo電子版",
-      "source_count": 1
-    },
-    {
-      "id": "228abafa0905efd5",
-      "title": "豊田通商の50代後半、部長補級の年収は？【1万件の口コミ情報データ】",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12WmxkYi1ZV2lCXzZTbmpnRER1M211SzFZeGR0V25rZWlmd1dpOHA1UGZxUHZNbVhOVTFTeFoyYUZtcmVVQVBMcmNYeHk?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-04T09:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "豊田通商の50代後半、部長補級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
       "source_count": 1
     }
   ]
