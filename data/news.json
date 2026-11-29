@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T03:50:39.609713+00:00",
+  "updated_at": "2026-11-29T10:44:23.206712+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,51 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "330c8f1e58d5cf74",
+      "title": "＜総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1Z19iTjlmSHczR2lyNTczcGw5NGFVYXdYTGdhOFdMLV9HREQyZENoYnRjLVNtbWxVZktpNXo5SnNycUllakZGc255Mnc?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-11-29T06:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元",
+        "業績予想",
+        "決算"
+      ],
+      "summary": "＜総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "58dd9f4dafcbe43b",
+      "title": "豊田通商 車載ソフトで新会社…デンソー、資本参加へ（読売新聞オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bzdUMnJfUjcxc1BvTm5kY0FsUG5ZVi1jckpnZTV5c3Z4RWFoNVZvVjhnNTVmdHhmR3hrTU10cU50dEV0LTIxYXRRVTRiLTJYNzd5NnoyZHRKaTdTN2JPRjdOSjFjbDNfbkNCUDdSbUpaN2EzbnFIVFgxLWRVWFk?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-29T05:46:17+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業"
+      ],
+      "summary": "豊田通商 車載ソフトで新会社…デンソー、資本参加へ（読売新聞オンライン） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "fd08d26667edd4fd",
+      "title": "EVが普及するというシナリオは外れたが…住友商事が進める蓄電池ビジネス",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WU2I3NkxDOHE0UXRiSU5oNDc2a2lnemtlMV9kb1VKWjYtMk8xcjB3Z2kwbnVDNk8zS0tvQk5OX0J2OENzdEd1UDNGVnpIeVdnWDlpUWtkSnhVREtHSEJtOUlZTDM?oc=5",
+      "source": "読売新聞",
+      "published": "2026-11-29T04:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "EVが普及するというシナリオは外れたが…住友商事が進める蓄電池ビジネス 読売新聞",
+      "source_count": 1
+    },
     {
       "id": "dc95f59b67d3e666",
       "title": "伊藤忠商事が2,280万ドルを投じてマレーシアのクラウドサービス企業G-AsiaPacificを買収",
@@ -8761,53 +8806,6 @@
         "就活"
       ],
       "summary": "豊田通商の50代後半、部長補級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "25fddc770c8c952b",
-      "title": "〔決算〕三井物産、２７年３月期純利益予想を上方修正",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aLUNDOGhTZVY4UndQMVBXY0g1MUJYU3FfQjZWMjBtMzhJZUpfeXBmcFJibTZQTy1raG92RkdNMnd4b1Q1TUFyaWpscFNFSExsVjlrNnpJZDcyVzdPM0xQaEFJTnlkUzZUbUwtdy1GaHZTTzNfRldEeGhiVdIBgAFBVV95cUxQSW1IMy1IczJDVkd0cUpRQnVfYW5FSFo4TTRULTB1dlA3MC1TQ09rcWxRQlpuVHJlUmdZN3lRd1k0dUQ4Mk1vdFZSeWdjZk9VMjhsX3FRdzlSNmJTQ3Q0N3pxRDdiNEZpT1c5Y2J3SGhuX1BfcEdfYkw3aE1pOEpabg?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-11-04T08:54:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "〔決算〕三井物産、２７年３月期純利益予想を上方修正 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "d02b0189e891466b",
-      "title": "◎〔決算〕三井物産、２７年３月期純利益予想を上方修正",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yb3lwa2I1YnNyelpqaWd3S0ZodUF3SG9IVVVoNTQzZVdOMUpoMWVscEF2blZmbGFmcmUybEx2QmN6cXlUdDBrTkdfUi1RdDBXal9xaQ?oc=5",
-      "source": "時事通信ニュース",
-      "published": "2026-11-04T08:54:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "◎〔決算〕三井物産、２７年３月期純利益予想を上方修正 時事通信ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "cbab4fc398b26c84",
-      "title": "【本日の注目決算】三菱商、三井物、ＮＴＴ、伊藤忠、丸紅、アステラス薬―11月4日決算星取表",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pM2hZbTE4ZGUtb0p6MWwzTnIxMzlwY0xvRWVhMTJ6MXNoT3hlOERXc3psLTRadjVxdlhPYWtvVGl3WHI4LVgxcktUNFRvSGREbi1ISS13?oc=5",
-      "source": "QUICK Money World",
-      "published": "2026-11-04T08:50:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "【本日の注目決算】三菱商、三井物、ＮＴＴ、伊藤忠、丸紅、アステラス薬―11月4日決算星取表 QUICK Money World",
       "source_count": 1
     }
   ]
