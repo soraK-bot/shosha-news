@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:37:47.116753+00:00",
+  "updated_at": "2026-11-30T03:57:47.053506+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,53 @@
   ],
   "articles": [
     {
+      "id": "b6b40ed5a25d46d7",
+      "title": "G-AsiaPacific Sdn. Bhd.の完全子会社化について",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaEdVN2NnZlRmQmlONHJ2a1AzV1dpMVktLURjbkV4ODdLakZtQWtOVVdla3ZlaVJZMXVOeGdQVmpKVFFTdVl1ak9YVzMzVlhseVlRX0QtdVRsMG02Vk1yZ0pKenFqdw?oc=5",
+      "source": "伊藤忠商事株式会社",
+      "published": "2026-11-30T02:04:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "G-AsiaPacific Sdn. Bhd.の完全子会社化について 伊藤忠商事株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "d29db96097933ecc",
+      "title": "伊藤忠商事－4日続伸 東南アジアでクラウドサービス参入 現地企業を40億円で買収＝日経(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1hGLWdyRmw1ZDFMSG16QWd3NzVMRzRSX0gwcUdXQ0MzakNUUHcwSGZpSDhLNjNuaWI2R3owTmJRV3ZpZ1NNblJyVk8xNXk1QjI4bEkzb2tIYXZ6VWgyMWNRQTBSVVVQVTQwby15WHZjVFdTbm5uYTNGZGZVSUZXbVR1TUZrTms?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-30T00:05:05+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "伊藤忠商事－4日続伸 東南アジアでクラウドサービス参入 現地企業を40億円で買収＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "eba8525e556ac7ae",
+      "title": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期]",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81d3duNWRvNlJqYTVUcE10aWJPNzY0LVVaRjc1ZUxmdnZraW5KcTZLc1JKMDZ3djRnT0pzQ0dMMXRaR21EMG14ZWpuZGktNFg4cllZekItcnZFbEYxUk9HTXhaa1o4dHZTa3c?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-11-29T22:00:01+00:00",
+      "company_ids": [
+        "itochu",
+        "marubeni",
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期] PR TIMES",
+      "source_count": 1
+    },
+    {
       "id": "5af25e4703591ac0",
       "title": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMmx0dnRDdVVvS05YWm9QQ1dEalZuUHdZR0tIRl93VDBpVmROb3NfLTk3SGZyNzYzSE9kelVUZXhkd2IzZHJEUVdkM0ZHSXlYUURPX3ZQeDdGUk1IMWpzSFVQd2h1X1pnSElYVGMwTFZiUWVoMFVTTC1tQUVIWXM?oc=5",
@@ -166,6 +213,19 @@
         "海外"
       ],
       "summary": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "696ca1a5a4a585c8",
+      "title": "メタルワン鉄鋼製品販売 線材事業の領域拡大へ強力方針、国内外市場に拡販展開",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnNGhXbHB6d1RNdks1SnhpSElUa1hmOFVyWDNOYUdDZTcwMmw5WFE2RUx1U0Nvd1dRZVFjUDFkWWN2UGZ4X0JBUGZ0MVdMNW50c2w4?oc=5",
+      "source": "ファスニングジャーナル",
+      "published": "2026-11-29T06:22:17+00:00",
+      "company_ids": [
+        "metalone"
+      ],
+      "tags": [],
+      "summary": "メタルワン鉄鋼製品販売 線材事業の領域拡大へ強力方針、国内外市場に拡販展開 ファスニングジャーナル",
       "source_count": 1
     },
     {
@@ -511,6 +571,21 @@
         "提携"
       ],
       "summary": "住商、AIで空港効率化 JALなどと連携拡大 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "ed7f5fc808266566",
+      "title": "三菱商事(株)【8058】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mUjNEVUFFMjhWQTIteEZoSTlfVWpCNzM3S21DR2MzYXBnUDhDYkNyYTJQWEd1THI5TV91SXBpYWh6THc0OFR3ZW5DVXJ3aW1mc0N0TXVTOG1LRDdRMjYw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-27T06:53:14+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事(株)【8058】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -1600,6 +1675,21 @@
         "海外"
       ],
       "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 東洋経済オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "20e59a7cbfa492a2",
+      "title": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 2ページ目 | ライフ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocDdHT1pfb1NyN3RPb0lxc3NnelI3elNxNTQ4Z25kQ01iRzY4dTRZYndvczNGbmRIajNZcks5ZUN5SHE5bkU4S3RtcGxHR0ttZGFnbVAzUTdyb1k?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-11-24T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 2ページ目 | ライフ 東洋経済オンライン",
       "source_count": 1
     },
     {
@@ -8704,102 +8794,6 @@
       ],
       "tags": [],
       "summary": "ITOCHU Oil Exploration (BTC) Inc.の事業終結について：時事ドットコム 時事ドットコム",
-      "source_count": 1
-    },
-    {
-      "id": "528686bdf5fe75b2",
-      "title": "脱炭素経営｢GX500｣､1位ソフトバンク2位豊通･コニカミノルタ 日経調査",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xUENnYUdDYmVmOEpkQmNQUW8wckcwRHdVU3RDdWl0ck9DbHRXUl9nRXdILTJ1T182SThrUUlLdzZnRi1WT29UWHRIeUxDRm9KeV9GZUd1WnV2LWZ1TWNiQ2RHakJsSDVjV09YZQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T17:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "脱炭素経営｢GX500｣､1位ソフトバンク2位豊通･コニカミノルタ 日経調査 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a34954703c0eabaa",
-      "title": "ヤナセホールディングス創業者 梁瀬 長太郎が日本自動車殿堂入り",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE95WGZTLWpWVmxHb2FranRYalI1bEtLdlBWcEZGRmdxWi03MTB4cjJFc1E3WEVZalJhM09ES2hPQ2ZjUTNuQjJfczVxdUcwTEttdVFGUW9WQ3AzaW5Za1lVOHpzOFVWZjRL?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-04T14:15:13+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "ヤナセホールディングス創業者 梁瀬 長太郎が日本自動車殿堂入り ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "23fbf98ba6dd3d8c",
-      "title": "総合商社4社が最高益へ、三菱商事は1兆2000億円 1兆円自社株買いも",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9wUnhXYU1nTlpqMnJnZC1MMFZRZmg3U0ZNZEJYSUhDWnhGbXdtdzdEQmc5Q0M3eGpGOTBBNm53aEl1UG8yUkNGLU9VLThiRmNBLVNUVE1zVVp1TWsxcHh1NHQ0MkpldGVYZVk4azVVei10OHBf?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-04T11:55:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "総合商社4社が最高益へ、三菱商事は1兆2000億円 1兆円自社株買いも BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "051c5823f7f42e1c",
-      "title": "大手商社の決算 上方修正相次ぐ 資源高や円高で 伊藤忠は据え置き",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5oaGtrSDZuUFJDNG50N0o4V3FYb0VUVFBJMkxXbXBBRXZ3YVItNXFoNC1mVlBReWlyTHJXdnZjaDAyT2gtOTJnSFFtbGJxRk5ENEFCSVg2TVV2a0p4REEzMHBnRTREM0JoLVB5ZWluY3hrdw?oc=5",
-      "source": "テレ朝NEWS",
-      "published": "2026-11-04T11:47:36+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "業績予想",
-        "決算",
-        "資源"
-      ],
-      "summary": "大手商社の決算 上方修正相次ぐ 資源高や円高で 伊藤忠は据え置き テレ朝NEWS",
-      "source_count": 2
-    },
-    {
-      "id": "080d1a4de7ca9d8e",
-      "title": "商社4社の27年3月期上振れ、資源追い風 三菱商事は1兆円自社株買い",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xNEFram9qcklFdV9WTjJkeEFDLW5zUHlyVFY3XzZLMW1IY3p3ZWJDVk1PYzdRc1VNaURmeC1ONmU4V3NuMVJNLUs1U3BxN2dvRHFyaE9KRnpwc2JmTHQ3TlRGOHZnUU5uaTF0UA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T11:44:42+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "sumitomo"
-      ],
-      "tags": [
-        "株主還元",
-        "資源"
-      ],
-      "summary": "商社4社の27年3月期上振れ、資源追い風 三菱商事は1兆円自社株買い 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f2c04004577af130",
-      "title": "決算:三井物産社長「資源・エネ、長期案件も検討」 総合商社好業績相次ぐ",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vZTF6RklzVWxzVVoxelBiVmZXX2JtZ2Y4VDRZcUYtbElZZkpxR0NXT1lvMmdXNUxnak4xTzE1SmJhSHpNQWlQQTlPZFUyOVFHVmxFblM4TDdrZ0JKRHhza0ZjeFlkRDU5ZUlPeA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T11:30:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事",
-        "決算",
-        "資源"
-      ],
-      "summary": "決算:三井物産社長「資源・エネ、長期案件も検討」 総合商社好業績相次ぐ 日本経済新聞",
       "source_count": 1
     }
   ]
