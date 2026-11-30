@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T03:57:47.053506+00:00",
+  "updated_at": "2026-11-30T10:59:24.429891+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,91 @@
   ],
   "articles": [
     {
+      "id": "eec9387b50bff693",
+      "title": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40akpMTEJjQjZqWmZuSENiVkpMZllBSVQ2SHZFeU9fdlljNXVkM0luTnoxcFMtUnpqYVlZa0NRbk1HS0piV2Foa2U5NGJLUU0xSnQxZVRTX25pSS1wQ2RTZFhoTjNKU2w0WFRQOQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T10:30:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "脱炭素",
+        "資源"
+      ],
+      "summary": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "8041d1f48c06e151",
+      "title": "東大野球部卒業生の進路　伊藤忠丸紅鉄鋼、三菱UFJ銀行など",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Jb3BhTS1TdFJESzFNTHBDWjN2VWNjV0NwUG5DUGJSVVRaRmdwS1VraUtQQkFWTWUzV1dwUWZ4Wk5zdDh5NVIzb2RMNmZzS2JWSkJVdVVOd29pNXN1N3BwMGRnakxOTUZrT3gzczJ1a3lkWWNGYnfSAYoBQVVfeXFMT09lejU3dm0xRnZfc0duZmJJRlpvMGZLUWJmeE9haFcxSTMzMWh1NUd4d25rZDRwME5LM2dpX1VjcmlNZlZMODBKN3QxYnBnTm9mTExWdnUzbGxBcGtvaHNTR0xrYTRybVNYWm9Ydkx3RUtqb21RRkJWazgyVkdpUVFwVXpYR051NWtR?oc=5",
+      "source": "サンスポ",
+      "published": "2026-11-30T09:57:41+00:00",
+      "company_ids": [
+        "benichu",
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など サンスポ",
+      "source_count": 1
+    },
+    {
+      "id": "a9270313d8aaffcb",
+      "title": "丸紅都市開発と東急不動産、広島・銀山町で地上20階・286室のホテル着工 ソラーレが運営、大浴場と屋上バーを備え2029年開業へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KOGRHWC0wR25TQ0lIV0NRSG91WGlUSzJyLUtTV25ra3NtcEhPeEd6Q1Q2dmRldTZiWGRGLVdsNVVuTWdIQUt4ZV83Z0xSbmtNSmJ6T0RmV2hYMGVONVE?oc=5",
+      "source": "再都市化",
+      "published": "2026-11-30T08:00:12+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅都市開発と東急不動産、広島・銀山町で地上20階・286室のホテル着工 ソラーレが運営、大浴場と屋上バーを備え2029年開業へ 再都市化",
+      "source_count": 1
+    },
+    {
+      "id": "f2d12086ba662e6f",
+      "title": "「もう中計やめませんか？」伊藤忠や味の素も廃止！・ふくおかFG五島社長「PayPayや楽天も競合」預金争奪戦の勝ち筋・不動産会社の40歳年収ランキング【全34社・2026最新版】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aR25DVnQyU1ZxTFB5M1JPSDFtUmhHUXlZdUJ3SFpsNTluV3pMOV9oM3pxdGpuaUkwSTFfTVJvajUtbzhsZ21walloQTI?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-11-30T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "就活"
+      ],
+      "summary": "「もう中計やめませんか？」伊藤忠や味の素も廃止！・ふくおかFG五島社長「PayPayや楽天も競合」預金争奪戦の勝ち筋・不動産会社の40歳年収ランキング【全34社・2026最新版】 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "f17e450ec42c4c33",
+      "title": "長瀬産業(株)【NGCOY】：株価・株式情報",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yM042elNnV0plaTY5LWJJU3EzRWYxVFZjb292ekVmam9QSkMxaW1jMlhiTGVkVG5RakFsNlJqd25nODZaZ1Z4dFB0YWNEbVkx?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-30T03:40:02+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業(株)【NGCOY】：株価・株式情報 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "b845611e721ba604",
+      "title": "前場コメント No.1 ジャパンＨＳ、レーザーテク、三井化学、三菱商、ワークマン、ユアサフナ(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjNaM2tlUFJZOTE1b0tEMjlXYVF2T0U3S3JRUFREdVhncG9SaklnMVhmdHh0VlFqOFVQN3hpYnhEaWxrV0IyOFc2bjBrV0pWNkQzd0xpWkE1aEkzMi1RcXY4b1YxOXBON3ZVbXFfZ29YSFlLbWVtLWt3SFY2SUc2ZTlqS2Rta3M?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-30T02:31:03+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "前場コメント No.1 ジャパンＨＳ、レーザーテク、三井化学、三菱商、ワークマン、ユアサフナ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "b6b40ed5a25d46d7",
       "title": "G-AsiaPacific Sdn. Bhd.の完全子会社化について",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaEdVN2NnZlRmQmlONHJ2a1AzV1dpMVktLURjbkV4ODdLakZtQWtOVVdla3ZlaVJZMXVOeGdQVmpKVFFTdVl1ak9YVzMzVlhseVlRX0QtdVRsMG02Vk1yZ0pKenFqdw?oc=5",
@@ -137,7 +222,7 @@
       ],
       "tags": [],
       "summary": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期] PR TIMES",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "5af25e4703591ac0",
@@ -153,7 +238,7 @@
         "就活"
       ],
       "summary": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの Yahoo!ニュース",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "dbefb7e2cae8f304",
@@ -368,6 +453,19 @@
       "source_count": 1
     },
     {
+      "id": "17d48f3f0f1f8801",
+      "title": "「L.L.Bean」が日本支社を閉鎖へ 日本進出から35年、直営店やECを順次終了（WWDJAPAN.com）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyM01ZNFVKbmFpZ3ozOGQwU2V3eU8wWkJ0alI4MFhFSDN6QURGZlFpNUNMRmlHVG4yZmxhQ283T2JlMk1WUE5FeXZXN1NaNW4tWXBCQUFuOFJ0RnhiX2ZYRkZHS2VKaVZJaWctSlRmNzhzVnNvRHd6Xzhib0NzVjA?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-28T04:38:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "「L.L.Bean」が日本支社を閉鎖へ 日本進出から35年、直営店やECを順次終了（WWDJAPAN.com） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
       "id": "65d20af73dc80680",
       "title": "社内炭素価格､「GX500」上位20社9割超が設定 豊田通商は3万円",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWVNoN1ItVTJ0a090NUJQMm03UzZKTWs3NE1FSEtpeURXMU1FeUFham4ta1M4Mlc2ZUNJVzZ5aXNHQzFkaWpqSlliSlNhblFxNmF5MXp2UFVFM3hQNEZSZUVpY0hPemNkNGZxTA?oc=5",
@@ -571,6 +669,21 @@
         "提携"
       ],
       "summary": "住商、AIで空港効率化 JALなどと連携拡大 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "f58b8c479a974161",
+      "title": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRcTNaZXNtYmhWWGpicUlhMEVFbnBfam1CMFhFb3Y3dHF5bDdPem9kS3hPeVJRSXZ3VnE0UzV1Nnl5UlN4RlZfcXlLbC1LR29xOUJvLS1wNkZsYW00bTc4?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-27T07:03:56+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -905,6 +1018,36 @@
         "決算"
       ],
       "summary": "＜総合商社の配当＞【伊藤忠商事】年間配当金は今期44円以上の予想、11月の中間決算は純利益16.0％増 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "05953d0c96b0725b",
+      "title": "三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ub3JmSURwRU1OTWlPX0txYXQ4M2lCOGRqdjJkb05sRTlUNTFHVDV4SXFMekFKZzd4NW1MN3FYTFVLR3ZWSGNyTkxlbF9KTTk2YllsZVRuT3pWa3ltV25NbjZJbVBHdF9mVVVja3ZkWUlDOUtVRFE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-26T10:02:32+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "165760c79f6f5c00",
+      "title": "豊田通商(株)【8015】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kOEdDMV9YeWR5TXlhUzFtSmZHbm4yZ0ZSQ05xdzZaZ3dXOFVRT2E1UmFSTWtQNDFtM2h6WnlWZ0h5STJMdmZFZHhrcVlYcEJuSXlyaWs2VzZTQ2NIWVNvM3ViRkV6OE02ZmRDdkl4N244SElhM0E?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-26T10:02:32+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "豊田通商(株)【8015】：企業情報（決算時期・代表者名・大株主情報・IR動画など） Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8651,149 +8794,6 @@
         "脱炭素"
       ],
       "summary": "〈きょう求刑〉洋上風力汚職裁判で浮かぶ政策決定の舞台裏…三菱商事3海域独占への怨嗟と官民協議会をめぐる黒い霧 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "28e02899f67d2ac9",
-      "title": "三井物産都市開発 仙台・扇町で物流施設開発へ",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBjelh3ZTRnTTN0YW5ja0htWEhWTlpoY2doODVpZHVXUGJqaC14LUhsS3Z2cVJyTkM4S1ZNcjk5TmFqR25hTWZWcV9Bd0NxdWo0LXFOVlNoUE81cWVmX0VB?oc=5",
-      "source": "カーゴニュースオンライン",
-      "published": "2026-11-04T21:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産都市開発 仙台・扇町で物流施設開発へ カーゴニュースオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "f502243450e66d15",
-      "title": "【総合商社】5大商社と一味違う豊田通商の｢稼ぎ方｣が面白い",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA4Q09aTS1UQThUak95V3Z5OTNOQzRfdjNURjB6UXlpdmdpMTNHSFFZVWZ1aW9KTncyMEFMNjctdGNCRHVqTlZHRE9WOXNNQ3F5bXZn?oc=5",
-      "source": "NewsPicks",
-      "published": "2026-11-04T20:30:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【総合商社】5大商社と一味違う豊田通商の｢稼ぎ方｣が面白い NewsPicks",
-      "source_count": 1
-    },
-    {
-      "id": "7a1e104f2ff58b7a",
-      "title": "三井物産デジタルAM、「社債」をデジタル証券に 個人マネー流入狙う",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5QaXJjcjZIWXBlMFlMNXJrVXptVGNycUpMbXRoNTBYNjZteWlQNXRSM081R09sZ19reXJJTHd4bTdVR1kwQWFCME5CNmxibXBzSHUyajhB?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2026-11-04T20:15:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産デジタルAM、「社債」をデジタル証券に 個人マネー流入狙う ニッキンONLINE",
-      "source_count": 1
-    },
-    {
-      "id": "f0db011cdd71b1f9",
-      "title": "豊田通商、「再生素材サプライヤー」へ／米中間選挙／ESGブランド調査（2026年11月5日版）",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9oZXNBcGt3YnlTc0ZBTFYyTDVwSndiTFZTTTNNbWd3RVdvTkhvSzBfZjhCeG5fUkNrS0c1cVRLQlpIaksya2VlaUxCVmtiZTVtZmo2NVFGZnVTdktrNGxLcWVZcnZrX0xlc0E?oc=5",
-      "source": "日経ビジネス電子版",
-      "published": "2026-11-04T20:01:13+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "サステナ"
-      ],
-      "summary": "豊田通商、「再生素材サプライヤー」へ／米中間選挙／ESGブランド調査（2026年11月5日版） 日経ビジネス電子版",
-      "source_count": 1
-    },
-    {
-      "id": "31b0013bbb5eef25",
-      "title": "丸紅、インドを次の「北米」に 関連事業10倍へ 消費財に戦略投資",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDdndSckJFbFVibnFVVGd1TFVQc2o5V1VicTNBelh3OTZDdDZhOFZEYjhGUU5QOG9ldmhIdEVLY2ZDaHAweFZ5bk5XcGtodl9wVXFCZV94Y00yUkppWHZHU0tQYldlX2pvS0xGUQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "丸紅、インドを次の「北米」に 関連事業10倍へ 消費財に戦略投資 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "83b0f5555924cca6",
-      "title": "GX500､上位20社9割超が炭素価格設定 豊田通商は3万円",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iYmllc29rTFdiYVRtbkZhYUpkUTRkWVk2cE5vRGxrZVIyczU4cUNXMkJadV9zTlBSbXFQNXRFN282Qzd2eG9aUEExempqWVlkc0lSRktpWjdLdnZJYWE3ZV9zcjRNOVA3MTJLb3JPVzcxUkwxel9V?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-04T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "GX500､上位20社9割超が炭素価格設定 豊田通商は3万円 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "2fdad37464007a5f",
-      "title": "豊田通商、「再生材サプライヤー」へ進化 金属スクラップで世界トップへ",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9pS0RNOVFBMHkxbUttYS14SHktMlFwdENXVFBWcXg4bHEwLW44UHYwX0gtM08tZEstVTNqQi1IaXkyM2xvaWZuVUdHNzhUdFdUVXdsaWZVVXFXQzN5MFl1dUZySkVNSWc?oc=5",
-      "source": "日経ビジネス電子版",
-      "published": "2026-11-04T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "豊田通商、「再生材サプライヤー」へ進化 金属スクラップで世界トップへ 日経ビジネス電子版",
-      "source_count": 1
-    },
-    {
-      "id": "c4978ee529adf05f",
-      "title": "伊藤忠、TOPIX除外懸念のアイチに300億円出資は逆張りか順張りか…高所作業車トップ企業に見いだした「2つの伸びしろ」とは？ | クローズアップ商社",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xVUYyczAyNEkyMnJqMHd2Z25mQzhoSlJ5QXNRNGsya0duUTNMQjVGNE5hMjYzdE9McldyYzZZaEVFb1A2VVFmWXBWLW4?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-04T19:15:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "伊藤忠、TOPIX除外懸念のアイチに300億円出資は逆張りか順張りか…高所作業車トップ企業に見いだした「2つの伸びしろ」とは？ | クローズアップ商社 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "3b2cc18251fbc6f4",
-      "title": "伊藤忠、TOPIX除外懸念のアイチに300億円出資は逆張りか順張りか…高所作業車トップ企業に見いだした「2つの伸びしろ」とは？",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xVUYyczAyNEkyMnJqMHd2Z25mQzhoSlJ5QXNRNGsya0duUTNMQjVGNE5hMjYzdE9McldyYzZZaEVFb1A2VVFmWXBWLW4?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-04T19:15:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "伊藤忠、TOPIX除外懸念のアイチに300億円出資は逆張りか順張りか…高所作業車トップ企業に見いだした「2つの伸びしろ」とは？ ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "3f40943a23140ad3",
-      "title": "ITOCHU Oil Exploration (BTC) Inc.の事業終結について：時事ドットコム",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1ZnJMSkNxS05IWml6YnhoSTZnLXRSLV9aT1JoRjJ4c2lXd1N4bGt6WWs1cXkzWU1keW4xdkVuYjZPeFZWSU9TRE5EUGxIc2NrQnFMLXlBbEpqUjRTRHkxa3A0TTlDczljLW9r?oc=5",
-      "source": "時事ドットコム",
-      "published": "2026-11-04T18:10:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "ITOCHU Oil Exploration (BTC) Inc.の事業終結について：時事ドットコム 時事ドットコム",
       "source_count": 1
     }
   ]
