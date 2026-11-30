@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T10:59:24.429891+00:00",
+  "updated_at": "2026-11-30T22:58:58.844478+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,104 @@
   ],
   "articles": [
     {
+      "id": "a303864999f47731",
+      "title": "三菱商事都市開発 緑区にイノーバ横浜",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeTlMT1d5anBfLWVBLU5QQ0tBUkxTNVd2am1FRTFILWNENUVVaDVLMlpMZ3Zrb3NWYkxQUWlZLXEwZW9oRFlfLXh5RHVaRHR4dkVXdHNGZ0kyOEFwZ2xrTGUwRmhTVUVuaTFsWEQ1NG9NRmJ1c3ZLSElJVlFia2Exbg?oc=5",
+      "source": "建通新聞",
+      "published": "2026-11-30T21:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事都市開発 緑区にイノーバ横浜 建通新聞",
+      "source_count": 1
+    },
+    {
+      "id": "4efb41f1c9ff46e2",
+      "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手（Merkmal）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNTG55UHBFN0M0SHdTZWkyOF9EMDJ4YlNTNVVCcFBoUzNpcFA4S3dxa1RsUjFoMEZ1TVRlT0xWWndPTjhjSDVjcDRYczBHVk54RGNMVTZtQ1RsRjdxUk9Mbk40V19zTUE4eXk3ejl3ZkJvdGpzM2h1VUlxQ1R2RGc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-30T20:29:19+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手（Merkmal） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "e7858b0ffd84276d",
+      "title": "住友商事、バングラデシュで空港運営 地政学要衝で人流増に先手",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdkdubkVQRUplNDVNOHE0NXF6TDJhb2tFbkZoSWtWQjFGME8wR2hmWXAxbFRsY01OT3hNdHdZOTFXX1M0RE1tT2RzdVlRZTZkTU5qRFlJaWdNSUpnWENUSXZxRWo3TEp0Ml9hWg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事、バングラデシュで空港運営 地政学要衝で人流増に先手 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "7b12b233fc0e3327",
+      "title": "住商系キリウ｢コスト基準は中国勢｣ 日タイの工場で低減",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFMxN1B4eEdCY1lScG4zaXBTdGdadU5MS0FlaS14ZmhpOHVCM01MeU5fNU1zU1RSNkdseFJ0WVEwR1FKMURSTFJRZmZxX19YeHBDUV9sMDVicmI2VFpGRmxHTmZvQThlWnNiejdZZXFVVGJRUTRlWTRIcFh5bmZTdzVFWDRxR0NQS2JUZVJBU01NQVhXeWk0TERoVGJzOXVKekxnNA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "住商系キリウ｢コスト基準は中国勢｣ 日タイの工場で低減 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "eabd946404ddbac3",
+      "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1QWFFbm4wczExeDhkOHVnYW9RMzg3MWhyQS1ZVjk1N1BMLXVXMzhhWXVURDZlZmlkWkNVZ2JZMjVNYm9CelRQU1V3?oc=5",
+      "source": "Merkmal",
+      "published": "2026-11-30T19:51:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手 Merkmal",
+      "source_count": 1
+    },
+    {
+      "id": "892ad3dfd3469d03",
+      "title": "伊藤忠商事、G-AsiaPacific社を買収、東南アにおけるクラウド・DX支援体制強化",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQUwxSEozcUdwOUNoaXJQZzZOVTk2ay00NjZSbXd0VU5FdmJOSFFoazBnQWNJWElzWTdHdEk2YmFDYVJKMnZQbk5HTVZnZDdCck9pczVn?oc=5",
+      "source": "シンガポール新聞社",
+      "published": "2026-11-30T14:20:51+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "M&A"
+      ],
+      "summary": "伊藤忠商事、G-AsiaPacific社を買収、東南アにおけるクラウド・DX支援体制強化 シンガポール新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "42a91a602f25cbc4",
+      "title": "ジャパンインベストメントアドバイザー＜7172＞、豊田通商＜8015＞傘下で木質バイオマス発電事業の2社を子会社化",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZi16dTRlUEtZWHA2MHZMM0gwLU9PeHhDdy1PREpCUUFRUU9wQmlXbVphUmVFcUZFeVI3aS1TelNaWW1wTEJPSlRweXRvU0FmVkVOMzBUbmtGOFcwQmlwQXk1T1gyNjU2M3hQZnZWLUFuNE90cVhJWkV6T3Z0YlUtU2JR0gGHAUFVX3lxTE9FOEN2TEdDTFNNbWpoSThFcFNYTjBXcW1abEtlcXRwSldoODhpdUdzNzNoZS1DVEswNXczb3VkWjl4T0hCTFk1QUFnaVUzNnVaZlhZRlBBNEgwc0M2QXpFYjZSUmZrN013cG90WloxdnEtRFlwREljTG9QSTFReGJpQ1YtSTM4RQ?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-11-30T14:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "ジャパンインベストメントアドバイザー＜7172＞、豊田通商＜8015＞傘下で木質バイオマス発電事業の2社を子会社化 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
       "id": "eec9387b50bff693",
       "title": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40akpMTEJjQjZqWmZuSENiVkpMZllBSVQ2SHZFeU9fdlljNXVkM0luTnoxcFMtUnpqYVlZa0NRbk1HS0piV2Foa2U5NGJLUU0xSnQxZVRTX25pSS1wQ2RTZFhoTjNKU2w0WFRQOQ?oc=5",
@@ -120,6 +218,34 @@
       ],
       "tags": [],
       "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など サンスポ",
+      "source_count": 1
+    },
+    {
+      "id": "1f841503e05aec7d",
+      "title": "2028年7月に実証開始 ブラジルのバイオガス製造事業 東邦ガス、豊田通商と：ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aclEzdDh2WW9hejllUlpreXhQVDdnN3dVbkQyRnpQNWdOdWVTV0pnNFQyY0FsVzVzODRMTmpTbm9mT0ViUUFFU0RmR29CZmlER3VIOGZ3NU1wZm51YlY4?oc=5",
+      "source": "中日BIZナビ",
+      "published": "2026-11-30T09:50:09+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "2028年7月に実証開始 ブラジルのバイオガス製造事業 東邦ガス、豊田通商と：ニュース 中日BIZナビ",
+      "source_count": 1
+    },
+    {
+      "id": "acae5f13b2fa3c03",
+      "title": "豊田通商「出来高に増加機運、相場エネルギーは陽転の兆し」＝サイコロで読む(ウエルスアドバイザー)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1V5M1RBSjRyOS1tWjJqU0Zub0JSWk9CNUNQd09tTTZLalRFaUdjTnh5al9SZk5kcE9IMHByTGp1TWxHVENpVTVmcS14bHkzeVVGZTVhdHpkQVlOQWlxRU9RRlc0Vk1uSmNUdUlaT3FFelh1VXpjcWFBaXNDdmktZk41OTc4VmM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-30T08:30:43+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商「出来高に増加機運、相場エネルギーは陽転の兆し」＝サイコロで読む(ウエルスアドバイザー) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -178,6 +304,19 @@
       "source_count": 1
     },
     {
+      "id": "2c70a9e5a1445102",
+      "title": "前場コメント No.3 伊藤忠、ＪＢＣＣＨＤ、ブルーイノベ、グリーンエナシ、日電硝、コパ(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHRXZUlFRmQ5SEJySzg1dVp1azVPUUdNOUkxSzNFRElib0Fvc284V0pqa180OWVERE5yOERXc0E4ODlpMUVaYWZlN2ZmT1NhVjJSNFZaUUU4LUxISHdyd0VSYURGTkx5SVBzNVl5WEluekVRTXNZY1lKQ2MyLVZTbGNlVndtLTQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-30T02:31:03+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "前場コメント No.3 伊藤忠、ＪＢＣＣＨＤ、ブルーイノベ、グリーンエナシ、日電硝、コパ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "b6b40ed5a25d46d7",
       "title": "G-AsiaPacific Sdn. Bhd.の完全子会社化について",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaEdVN2NnZlRmQmlONHJ2a1AzV1dpMVktLURjbkV4ODdLakZtQWtOVVdla3ZlaVJZMXVOeGdQVmpKVFFTdVl1ak9YVzMzVlhseVlRX0QtdVRsMG02Vk1yZ0pKenFqdw?oc=5",
@@ -210,6 +349,19 @@
       "source_count": 1
     },
     {
+      "id": "9854b49ff2dad838",
+      "title": "【新興5％ルール】：フリークアウト・ホールディングスの1社(フィスコ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdjJHR3JZOU1QYURmeDFnanNwemt4OW9rdjMyNEhqQzVlMFF0SGFDYkt2NF9XQXFicVZwYk5OQWs1ZTRyQkZYTkVyQ0puUmtuWWRCWGk1bDZiQU1ST2lnWEhqUWVKejMzMjFXYUJORDVMdFplaEJHVnN6enM3dlg5RjhYYWFsdWM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-11-29T23:07:37+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "【新興5％ルール】：フリークアウト・ホールディングスの1社(フィスコ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "eba8525e556ac7ae",
       "title": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期]",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81d3duNWRvNlJqYTVUcE10aWJPNzY0LVVaRjc1ZUxmdnZraW5KcTZLc1JKMDZ3djRnT0pzQ0dMMXRaR21EMG14ZWpuZGktNFg4cllZekItcnZFbEYxUk9HTXhaa1o4dHZTa3c?oc=5",
@@ -222,6 +374,22 @@
       ],
       "tags": [],
       "summary": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期] PR TIMES",
+      "source_count": 2
+    },
+    {
+      "id": "c7fb39adcfdba870",
+      "title": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UjRqYzBpdnZBUHEwMVVWenlhTlRoN0IxWjcxb3VWTUN5TjM0a2V6ck9lem5ydEhQc2w1TUVBTGl3MXpJamxuRmVHTW1Kc0c2UGt5RjVDRW9ZdW9lNnBKMW9WUEEtVlZn?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-11-29T22:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "人事",
+        "海外"
+      ],
+      "summary": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」 マイナビニュース",
       "source_count": 2
     },
     {
@@ -301,6 +469,21 @@
       "source_count": 1
     },
     {
+      "id": "1b678fff9770dde3",
+      "title": "フィリピン財閥アヤラ、三菱流で変革 創業家8代目「不動産で協業」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McENIaHh4dEZRVXgzMVl3SVdaRW1zMTJHbjFINXkzYUJwUVItY043MTFHYllNUDNCaERTYWM5dzBxYl9LTTFETEhIVWNrcEdFR3JrX0VGODJSQUMtallNNUJ1UXVFMXM5OXVJLQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-29T20:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "フィリピン財閥アヤラ、三菱流で変革 創業家8代目「不動産で協業」 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "696ca1a5a4a585c8",
       "title": "メタルワン鉄鋼製品販売 線材事業の領域拡大へ強力方針、国内外市場に拡販展開",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnNGhXbHB6d1RNdks1SnhpSElUa1hmOFVyWDNOYUdDZTcwMmw5WFE2RUx1U0Nvd1dRZVFjUDFkWWN2UGZ4X0JBUGZ0MVdMNW50c2w4?oc=5",
@@ -328,6 +511,21 @@
         "決算"
       ],
       "summary": "総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正(LIMO) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "373ad2f6852395cc",
+      "title": "【累進配当】三菱商事の年間配当金は5期で50円から110円に、今期は125円の予想。上限1兆円の自社株買いも",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQ29BWDRteU9BR3BJWjVRV0hZdmFhakJfeDFFY1kzWE9iSEVDQjlyZHVsREVuSWpaRFJYU3dzbXVhY3pHU2t2YWg5bXctWS1sUUoyUm92Qi1vVmU4bmdNLXp0ODkxbHlJTXhjMzBGZnJtaDRockZTWm53eEN1aUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-11-29T06:05:33+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【累進配当】三菱商事の年間配当金は5期で50円から110円に、今期は125円の予想。上限1兆円の自社株買いも Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -8584,216 +8782,6 @@
         "決算"
       ],
       "summary": "4社が純利益を上方修正 大手商社の中間決算 三菱は通期最高の1兆2000億円見込み（テレビ朝日系（ANN）） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "f83a310f42c301e9",
-      "title": "アドウェイズは続急騰、伊藤忠と資本・業務提携締結し電力事業の設備投資など実施",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZ0FZc3JHN2pZcjFZa050bUpGVlBJZld2VVBuc1FRS2FTZ2tVWGU2LUdlX2VrMUZjY3FncXpnMEVISjFaUm9xbTJzYzFBV0Z6eFRLZktzNlVrSmJYeWlBWA?oc=5",
-      "source": "株探",
-      "published": "2026-11-05T00:40:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "アドウェイズは続急騰、伊藤忠と資本・業務提携締結し電力事業の設備投資など実施 株探",
-      "source_count": 1
-    },
-    {
-      "id": "996f1264947ebbce",
-      "title": "丸紅情報システムズが「Zoom Contact Center」を提供、コンタクトセンターDXをワンストップで支援（クラウド Watch）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yVGlPQlR6Q3RpUXJORDEtekdfdlp3b0h6RmdrRDFPQTNmeVd1dTg3QjJKXzZSdGhmV1A1Sk5CMlN0NnlQckdqQm9jWGl5bkc1Q2hMcHJiNnRFZFYwUkVseHFHRXV0YnVGQlFpaXJya0VReW5jZ0VMY0QxWU5udlU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-05T00:30:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "丸紅情報システムズが「Zoom Contact Center」を提供、コンタクトセンターDXをワンストップで支援（クラウド Watch） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e1a9437c6f62e92b",
-      "title": "話題株先取り【寄り付き】（3）：スカＪＳＡＴ、丸紅、オルガノなど(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1lhbmlaMmhmMDFkRnpqWHRtcS1mQ1dLbFVYSnV2UDhGVVYwelpwWF9BODNhX2NfN3FfWThPekhmdUp6QTJ3cHF6dllmS3QzcXgtM3FpQl9zN3pLZzBNM2NPMEExcDFFME9fekpfcHVoOC1hZmpzRVZMYUt2bkdQeS11VFFfRVk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-05T00:23:01+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "話題株先取り【寄り付き】（3）：スカＪＳＡＴ、丸紅、オルガノなど(株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "85c096ee199665e6",
-      "title": "話題株先取り【寄り付き】（1）：千代建、ヤマトＨＤ、伊藤忠など(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSVNsMkxvVEpCTzdGN2JpWXMxbVNPQnBHdnpXQ2VLNUppRFpBd080VWR0MmduVXgtS3pCM2RNYzI3eEdINTlvSTZDMW40NUVxYXg2R3lPaGJLdmJHUzN3MnA5eUZiaFpaM0Zvb0NVSkFfMnQ4TDFqQWpUM3lzdGo5UGNkWnlialU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-05T00:22:50+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "話題株先取り【寄り付き】（1）：千代建、ヤマトＨＤ、伊藤忠など(株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2043525b5a0fd2b5",
-      "title": "アドウェイズ－買い気配 伊藤忠商事と資本業務提携 伊藤忠が筆頭株主に(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSE0zbXA0X19WMnE5b1F6UGZfWHZSZGJSOE1GRjBxckhiLU5BMlQ4N3pZeWJlSUZXRUgtcmhJSzdNaW5QcXhUdWtzR0h1UXJUb2ZaNnBQYTVSaWZmVkNXUnpwX0RKTVFYSGZnLWttdXFIWTRZa0JrYnFZWXRNOXFrdlRrTHJfbG8?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-05T00:08:04+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "提携",
-        "株主還元"
-      ],
-      "summary": "アドウェイズ－買い気配 伊藤忠商事と資本業務提携 伊藤忠が筆頭株主に(トレーダーズ・ウェブ) Yahoo!ファイナンスプレスリリース：伊藤忠商事株式会社との資本業務提携、及び同社を割当予定先とする第三者割当による新株式発行及び自己株式処分、経営株主による株式の一部譲渡に関するお知",
-      "source_count": 1
-    },
-    {
-      "id": "6d72b9cb6bcf2b4f",
-      "title": "伊藤忠商事(株)【8001】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QcE04SzBETGczMV9WUU5qdi13SDNBeFMxemNhRHQ2bl9YenFJRFcwdEJpWW04N0FhWTZEbEdJSW8wLVhzOEduTjlDZVA0dXZZU3N3UHpHOXRJZw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T23:43:47+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事(株)【8001】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "55dbef44ff1d70b8",
-      "title": "４日の動意株＞三菱商(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTFhTS3ByOERQZ3dVTERSbm54V08zWC1fWDVnekl1VjhUVHpUMm1La3RBVDVIbWItblVCMWpUUVdRc09hLVQtbGFmNUFWWjdIRF9iRldzbl8zUk14M2ZnOHBvRVEwa0t1ZUh2Y0ZRZ2NTMUJiODNCcHE4STJYWG1RNzJiYzM0cXc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T22:32:19+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "４日の動意株＞三菱商(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "e99f3616fabdec43",
-      "title": "三菱商事など、11月4日の自社株買い発表(フィスコ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdmJtTUdvUWNhWVRDczVoMUdkcUJUV3RxeUJYWlluLXZ6RjZ6SEItQkZEcEw2dU9zRmgwOHdaNW5lQ3VnN2pDOVBoR2s4RXRiTWVnQjItd3hMTF9Cb01oQlJRb2QzWjB5VGtqQVVqSHczU0hpOTJnVWVEMExLZm5xakU1dVlmNDg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-04T22:07:29+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "三菱商事など、11月4日の自社株買い発表(フィスコ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "e21d2cdc55842205",
-      "title": "アドウェイズが伊藤忠商事と資本・業務提携、伊藤忠グループへの広告配信システムの導入推進",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmTGpmZkhqUzhaVTBTRGpQa3BMWXVVTUVKX0pxVXB2eW93bk14TlBfdWtfeWUxejZsS0xtRHplRmZGNjlsRm5XYWUwd2c3dUV0QUFzVEZMU0YtLUk?oc=5",
-      "source": "Web担当者Forum",
-      "published": "2026-11-04T22:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "アドウェイズが伊藤忠商事と資本・業務提携、伊藤忠グループへの広告配信システムの導入推進 Web担当者Forum",
-      "source_count": 1
-    },
-    {
-      "id": "8e789f88039abb69",
-      "title": "なぜ優秀だった上司ほど「会議とハンコ」を増やす？元伊藤忠人事が語る“意外な原因”（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sV085ZzhQNHZKWTg0clQ3SEkzVFdMcURKcU1PR2c0OGlNc3dsb05FcHRsQ2gzazZTVnVWckxaVDdEcWNUMWZrSjlHMzRKN1FlN21na19kZTR2TmVnWnRZQjZaNVpfN2Nrd2U3VEc3RXZFR2VCOVZpX3VkRTgyVG8?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-04T21:22:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "なぜ優秀だった上司ほど「会議とハンコ」を増やす？元伊藤忠人事が語る“意外な原因”（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "b9fc1163ae004e13",
-      "title": "なぜ優秀だった上司ほど「会議とハンコ」を増やす？元伊藤忠人事が語る“意外な原因”",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mOUxaQVRqVjBubkpXYl9UTlNNRFFJcXdWMEFMTE1HT1QwX29VVlBHcVdPQkhwckphTFhUbndJRkxqbDJQZXY4MDBjWVoteG4yMzAw?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-11-04T21:10:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "なぜ優秀だった上司ほど「会議とハンコ」を増やす？元伊藤忠人事が語る“意外な原因” ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "d7642accd8772459",
-      "title": "スズキのインド子会社NBV、第2号ファンド始動…兼松・豊田通商など日本企業4社が参画",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lME1vNWpDRnFMZnRFUm5DelRkZUd4Skk2UFY4QUVhbGtuQ2I2MkZ4UFpnS0U5ZERpVlNLUm9VdmkyaTNUbm9VQm9VLTBSZVN6QVQ0UW5nQ1RwOEw3bXNj?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-04T21:00:03+00:00",
-      "company_ids": [
-        "kanematsu",
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "スズキのインド子会社NBV、第2号ファンド始動…兼松・豊田通商など日本企業4社が参画 レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "08551655b128dd29",
-      "title": "スズキのインド子会社NBV、第2号ファンド始動…兼松・豊田通商など日本企業4社が参画 1枚目の写真・画像",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNLWtHWGZrNEIxX0tGYzJSWDBZU0VPTk1lQ0ZmR3E0ZGhXdTBHM3gxVVh5dE4yX3FTSWg3bFZTVTNTemJkallUWXZlWlNPQ1hvRlc3WTBJRW5tcmRGLUpTYS1hMHMyX1ZYS0hSa2hUMy1fMW9CMW83MEFEMnJWUFBNNllxNnJvc2pBRzN1YUZEdTE?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-04T21:00:03+00:00",
-      "company_ids": [
-        "kanematsu",
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "スズキのインド子会社NBV、第2号ファンド始動…兼松・豊田通商など日本企業4社が参画 1枚目の写真・画像 レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "611fecda1f50b6a4",
-      "title": "〈きょう求刑〉洋上風力汚職裁判で浮かぶ政策決定の舞台裏…三菱商事3海域独占への怨嗟と官民協議会をめぐる黒い霧",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zM0hKZFdoaXQzQ01MWUs3MXYtSlFuWWw1WjhfQlN1OUNtckU5YlJpWU1QZk5wQmF5S2g5bU1YMU5QSFpGcGFEemNVVXM5N183RFJ3NC1wWkR0TFlNSU5N?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-04T21:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "〈きょう求刑〉洋上風力汚職裁判で浮かぶ政策決定の舞台裏…三菱商事3海域独占への怨嗟と官民協議会をめぐる黒い霧 東洋経済オンライン",
       "source_count": 1
     }
   ]
