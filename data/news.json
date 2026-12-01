@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T22:58:58.844478+00:00",
+  "updated_at": "2026-12-01T04:49:16.209577+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,143 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "aea08dd6e96512f0",
+      "title": "住友商事や成田国際空港など日本企業4社、バングラデシュ・ダッカ国際空港の新ターミナル運営に参画へ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDeDdIcWxQOW9BV241aXQ0OV91VTMwQ0p4RW9OUEVWOThkTFVEbnVINnROSVhqMkRRY3A4YVYzaFB3aEcwdjNVR2NFRExUUFgzTm91dDBubThNcF9uZHZSSzJ1TjRSenRzTURxdXpFTQ?oc=5",
+      "source": "sky-budget スカイバジェット",
+      "published": "2026-12-01T04:24:50+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "住友商事や成田国際空港など日本企業4社、バングラデシュ・ダッカ国際空港の新ターミナル運営に参画へ sky-budget スカイバジェット",
+      "source_count": 1
+    },
+    {
+      "id": "672188f4fd1bd684",
+      "title": "住友商事など日本4社、年間旅客1300万人のダッカ空港で新ターミナルを15年運営へ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAtQ0VtZUE3a3lLUWExUFBscURMcHJEcks5c0NST25pV1dDNGMxM09WSTJxamZKalVfTmIyNVdOd09JeW02WDVXUkFKNngwVWNlaFVr?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-01T03:45:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事など日本4社、年間旅客1300万人のダッカ空港で新ターミナルを15年運営へ ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "d1984e5a1875ed97",
+      "title": "ジャパンインベストメントアドバイザー、豊田通商傘下で木質バイオマス発電事業の2社を子会社化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4wcGprRFNJR1ZqVWNoOW02amx3WnFWNDVFXzVmeml5ck1NaFc4RVZ2T1J3cXNmT015QW9lZ2JFTTNfdkl2b3BHMS1CS0F4dzZmTXlsQ3VzN1NWRDB5Tmc4?oc=5",
+      "source": "コトラ（KOTORA）",
+      "published": "2026-12-01T02:08:13+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "ジャパンインベストメントアドバイザー、豊田通商傘下で木質バイオマス発電事業の2社を子会社化 コトラ（KOTORA）",
+      "source_count": 1
+    },
+    {
+      "id": "ad905c0bcc14a5e7",
+      "title": "AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43clc2VjlJY0xSWWgydktIYkdvMFZlc0k5MDltZkl6Z181djBSSm5OU2JLNnFwZTl1Z2RqWnFscHhfSGFiYVhYaFNxOHNzRE4xQXZjMExsSWdGZw?oc=5",
+      "source": "Forbes JAPAN",
+      "published": "2026-12-01T02:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材 Forbes JAPAN",
+      "source_count": 1
+    },
+    {
+      "id": "06096c4b01b27451",
+      "title": "自然由来アスタキサンチン含有飼料原料「Panaferd®」北・南米向け販売代理店業務を開始",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxNjE4dTl6VWRDWkhGV2dpNlpfdHk0ZUtSVmtpZ1lMZmY2MzNJVUxoT3dJR2VEcndDMjRKdkM3eC1rbTljNWVUMnBOY1NkaWhLd1UyMzd0azB4elM3S2NSZVJDeFY?oc=5",
+      "source": "伊藤忠商事株式会社",
+      "published": "2026-12-01T01:29:29+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "資源",
+        "食料"
+      ],
+      "summary": "自然由来アスタキサンチン含有飼料原料「Panaferd®」北・南米向け販売代理店業務を開始 伊藤忠商事株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "faef73ec1c8bf583",
+      "title": "バングラデシュ・ダッカ国際空港の国際線ターミナル運営事業に参画 | 住友商事",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neTY4VXFGSG95R21tbjRwRE5MUGJxT0doNVp2bGpHRU1mMDFXUWpWTmw1WmMyZW5RUmoyMUpfaXBuY19BbldBMU1mRjNxNmJjNFpIakJLQ25URXFIRkdJVWV3cFhlZ3JVZUtxWUJOSWZpZk9q?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-01T00:30:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "バングラデシュ・ダッカ国際空港の国際線ターミナル運営事業に参画 | 住友商事 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "eb4972c39d7fe86e",
+      "title": "伊藤忠商事[8001]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHdjRGRweDJOLTBfSDBYZy0xbUM4M28yWFVzX0RGMWd5Y1FOcjRxZGlLT3ZIOVJDOFVqcExSNDVtN0JNZlM3NEVaS3kxalV5MFhtZDlZSVdZdS1rcmJocm9LSnB4aGxlLXJWdDlqQVk2TGtidXR4SlVZSHlTaVB2eDIyTlI1T3RSOXhVT1hraWk3MG5aanJUMkRCX3hjR01XMzVQSUZSSUdRN0ttRGI0SXZ5VHBRTVlvVjlYZzVmUDU3NG5QemZsdkJ6MEY?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T23:50:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "伊藤忠商事[8001]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "43c45f94fcb03659",
+      "title": "三井物産[8031]：自己株式の取得状況（途中経過） 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OQi1QWUwyRW14YVQwNldSNDFWUDk4ZUNrOGxYTDBRSEk2dG1BRWdxSmE3VURnMlRDTUY0SzFFVDd0LVhJcGg4QWlWbkhiazVoc1U2SEtFN2pyN3hkM3pBUXNqZmxFV3VRcGc?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T23:45:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産[8031]：自己株式の取得状況（途中経過） 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "7cf6593f3c0af4ed",
+      "title": "自己株式の取得状況（途中経過） | 2026年 | リリース | 三井物産株式会社",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ycW91VXFtblRaMmw5S3FuMk9TV3ByXzU4RnRDMVRXcndsb1ZJbkFGeDBmam55NUsxVjhBOGxnRWhBdnNMa0p1NWpfUVNVRi04NFFucWk3OEtoM0tMNC1WdXB1YUlvbW9rS2k4UQ?oc=5",
+      "source": "MITSUI & CO., LTD.",
+      "published": "2026-11-30T22:33:53+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "自己株式の取得状況（途中経過） | 2026年 | リリース | 三井物産株式会社 MITSUI & CO., LTD.",
+      "source_count": 1
+    },
     {
       "id": "a303864999f47731",
       "title": "三菱商事都市開発 緑区にイノーバ横浜",
@@ -191,6 +328,19 @@
       "source_count": 1
     },
     {
+      "id": "637dcbaf0178ba3b",
+      "title": "伊藤忠商事、アドウェイズ株保有20.43％に引き上げ 取締役1名指名権と20％維持権を確保",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlViYS1Scy1JUlVEeDQ0V2RNSnJaMW0xYklsSFpFbU15S1k1TUdXeXBNc183UGJFX3oxcm5jZEYzUnR5Y1ctVkRVOTYzQlZWeGhqZ2hzdUFfQkxZZzNOZmJLU0tmU0xOd2cxbWZXTzZIcDBjQTVPRGdKb1JfNF9zdVRLOHpzYTBjQUlELUNKTnMwczhSY3lhLWxGMDRyTWVJeDFDOEt3?oc=5",
+      "source": "Tokyo Brief",
+      "published": "2026-11-30T10:49:09+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事、アドウェイズ株保有20.43％に引き上げ 取締役1名指名権と20％維持権を確保 Tokyo Brief",
+      "source_count": 1
+    },
+    {
       "id": "eec9387b50bff693",
       "title": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40akpMTEJjQjZqWmZuSENiVkpMZllBSVQ2SHZFeU9fdlljNXVkM0luTnoxcFMtUnpqYVlZa0NRbk1HS0piV2Foa2U5NGJLUU0xSnQxZVRTX25pSS1wQ2RTZFhoTjNKU2w0WFRQOQ?oc=5",
@@ -218,6 +368,20 @@
       ],
       "tags": [],
       "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など サンスポ",
+      "source_count": 1
+    },
+    {
+      "id": "6d895ef27ca5cbe0",
+      "title": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など（写真・画像 1/1）",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazEzSTZibFpoUXBxZ2t5OGJ4N2t2RzRmbjNVckt4RU9PNmVOVm56QlFFX19NeWNrc3BZTzhDcGozYmpEb3kzNmJHbkNxMkNLOURyZldPYmN5Y2ljUVI0VlhhVDNyTjFEMUxCT0s2MHVhQU9OaWh1R0YwTjlsNjFKNTJ0SzFkMmtNUFZtX2piaVFQcC1FTGhyT0ljdTd2bW94?oc=5",
+      "source": "サンスポ",
+      "published": "2026-11-30T09:57:41+00:00",
+      "company_ids": [
+        "benichu",
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など（写真・画像 1/1） サンスポ",
       "source_count": 1
     },
     {
@@ -8625,163 +8789,6 @@
         "決算"
       ],
       "summary": "【総合商社４社決算】三菱商事が１兆円自社株買い、三井物産・丸紅は上方修正――利益の質と還元力で明暗 https://kabu-ir.com/",
-      "source_count": 1
-    },
-    {
-      "id": "12db40912d46d3cb",
-      "title": "話題株先取り【寄り付き】（1）：千代建、ヤマトＨＤ、伊藤忠など",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fcjVqNThqR3ZsUFRJdWRaUWd6VjBBSmZud0JqNDF4Z0NPcFRMYlI5SEIwSm81ZTQ1X1dYemFqUHU5RldudHFyYWU2NzVEY1RhT3BEY2hBRzkzdFNiYWNTMQ?oc=5",
-      "source": "株探",
-      "published": "2026-11-05T03:30:23+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "話題株先取り【寄り付き】（1）：千代建、ヤマトＨＤ、伊藤忠など 株探",
-      "source_count": 1
-    },
-    {
-      "id": "c849c1c9ae4eac3a",
-      "title": "インクルーシブな陸上競技大会「NAGASE カップ2026」 開催ご報告",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOVE5MW5SQVVUSzFDVWQwZkpycl9IRlpfUk1WU25BRmplbVc3MWRaeUJyeU5vT1dnbk80WngtTkwwbTltRVhaNWlUYWtzYTA5QmpzVTlxdEk5RU0?oc=5",
-      "source": "共同通信PRワイヤー",
-      "published": "2026-11-05T02:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "インクルーシブな陸上競技大会「NAGASE カップ2026」 開催ご報告 共同通信PRワイヤー",
-      "source_count": 1
-    },
-    {
-      "id": "014286e39cc63a36",
-      "title": "アドウェイズ、伊藤忠商事と資本業務提携 第三者割当で約11億円調達し電力事業にも投資",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfMXJ4UFRoWWJ3WHF3RmZoZ1JxQXNzSTNLTTBNNkJ6TFlZcWlscGg2MzlvN0E3aEVmallKTGNWWnJrc1dvYWJmN1lNX2ZFa3h1Q1AyX0QtZ0lXakt0bmpVbFpId2ZlX3pXNTBaSWFn?oc=5",
-      "source": "au Webポータル",
-      "published": "2026-11-05T02:18:25+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "アドウェイズ、伊藤忠商事と資本業務提携 第三者割当で約11億円調達し電力事業にも投資 au Webポータル",
-      "source_count": 1
-    },
-    {
-      "id": "ab7675d057e6bdf3",
-      "title": "豪州・ニューサウスウェールズ州シドニーメトロM1線の全線開業について",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5fbjliVHpxcjd6VWp6OFlhdmJndE1Gb1dIX2xyUHdBcGtOcFpuU1lQTVA5UVk2b3JtaW85YUNCM2RxdVZHbC01RWhOS2Rlc2U0UUZIVDc4c2xUQjRBUmxtMVFqaw?oc=5",
-      "source": "Marubeni Corporation",
-      "published": "2026-11-05T02:03:47+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "豪州・ニューサウスウェールズ州シドニーメトロM1線の全線開業について Marubeni Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "49f8e6d6e63e494a",
-      "title": "株式会社アドウェイズとの資本業務提携について",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40LXVaWE9aZFFRZGk3TU94aG1Jc0NMV1BhN2ROWmNUdk1kQmxyZGhFWWZDR1ZLRGw2ajgwbkpna2U0aHhKdVBSUC1rSkZGNE4weDN3V3JGdGU5aG52VmRJZFFET21PQQ?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-05T02:01:28+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "株式会社アドウェイズとの資本業務提携について 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "ed9aa0788ce0ac06",
-      "title": "伊藤忠商事×ソニーミュージックが仕掛ける、新たな音楽体験。「音楽に出逢える雑貨店」MASHROOM Our Goodiesが原宿に期間限定オープン",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9nSlUwaWV0b3dEODVwMzZqRFJUTE5aN0xSMW9iYXFCTHBYOFItWkNYUHVFNEFxRUtmTVNHbUpfNGg0QlR1YWZidnItQi0ycWlFYXNhN0xlMlFPc2FtS1dXT3FVendPMG9HUXc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-05T02:00:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事×ソニーミュージックが仕掛ける、新たな音楽体験。「音楽に出逢える雑貨店」MASHROOM Our Goodiesが原宿に期間限定オープン PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "8ef3aa23c76957ee",
-      "title": "新生＜Campus＞が音楽カルチャーと共鳴！伊藤忠商事×ソニー・ミュージックレーベルズの「MASHROOM Our Goodies」プロジェクトに参加",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zY1V0Ukg1Z3o5WWQ2YXhDTXVrLWFYVm1LZzdTT01PcmJhUEY4TjZtU0VxWjQzem91S2N6aEF3b2pHZU94UHVBQjNyLW5iS2JzRUI5bzBYYW1KZE1tcVh6VWZ5aWZmb1M4QUE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-05T02:00:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "新生＜Campus＞が音楽カルチャーと共鳴！伊藤忠商事×ソニー・ミュージックレーベルズの「MASHROOM Our Goodies」プロジェクトに参加 PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "3c6dd13c0e8f9cbf",
-      "title": "新生＜Campus＞が音楽カルチャーと共鳴！伊藤忠商事×ソニー・ミュージックレーベルズの「MASHROOM Our Goodies」プロジェクトに参加 | コクヨ株式会社のプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zY1V0Ukg1Z3o5WWQ2YXhDTXVrLWFYVm1LZzdTT01PcmJhUEY4TjZtU0VxWjQzem91S2N6aEF3b2pHZU94UHVBQjNyLW5iS2JzRUI5bzBYYW1KZE1tcVh6VWZ5aWZmb1M4QUE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-05T02:00:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "新生＜Campus＞が音楽カルチャーと共鳴！伊藤忠商事×ソニー・ミュージックレーベルズの「MASHROOM Our Goodies」プロジェクトに参加 | コクヨ株式会社のプレスリリース PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "9c434624074de5a8",
-      "title": "SBI損保、お見積りセンターの電話基盤をクラウド型プラットフォームに刷新",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13blJzay14Y1AyRXJPZW9MTmNKMGlDMUVqS3JkekFMNDlIZ1A4VTRBVmJlRG45cjRRX09feXp0ZGlmWDJ3Wng1ckRsbTRPR1AyeFpvMy1uSFgwd0ZVYjZKQnY3QzM1YUxQakE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-05T02:00:02+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "SBI損保、お見積りセンターの電話基盤をクラウド型プラットフォームに刷新 PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "4ad34220b06d594d",
-      "title": "ＡＤＷＡＹＳが急騰、伊藤忠との資本業務提携を好感(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOGQwV1dpOFB6X0IxZzd4T3RMeGo4MTF4WTBtSlM1b29Vb3RIRzhBYzlQWmJzVDBKYl83UWlIUmJKNm10X0daWXktbUZ3UkJqQUlKN3VLSkhmMWlTcGVSbi04VzUzOEU1T2pSWUlhRWlTUmdDV0pPWVh2aG1pS0NaOUJfb1Jrcms?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-05T01:10:26+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "ＡＤＷＡＹＳが急騰、伊藤忠との資本業務提携を好感(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "3916546ad9d51c83",
-      "title": "4社が純利益を上方修正 大手商社の中間決算 三菱は通期最高の1兆2000億円見込み（テレビ朝日系（ANN））",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE10VFVQcWt3c2x4MW5USHZ3ak1zY0VGVF8zMWxVM01XRjJadGFzQ3UxdkdQaDU3VW9lSDlIMVQxRm10emszX1U3NzBLaC1wT09wUldYR0owbnVMOUxwOThVSHlpOUJMaEhSM2dvdmFqcU9rVTlzYV9IZEdJZmxDWkk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-05T01:00:08+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "4社が純利益を上方修正 大手商社の中間決算 三菱は通期最高の1兆2000億円見込み（テレビ朝日系（ANN）） Yahoo!ニュース",
       "source_count": 1
     }
   ]
