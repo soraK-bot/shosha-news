@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:25:40.214953+00:00",
+  "updated_at": "2026-12-02T17:13:25.473650+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,122 @@
   ],
   "articles": [
     {
+      "id": "bbb23c91d17fcca2",
+      "title": "3年連続でCDPトリプルAリスト企業に選定",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRVNhall4YjJETVdUNXFIX3Jod1M3c3FZUS1JMXg1aDBYdHlzZGVvWVZqQ3IyMVpjZzdJWWFvZVhGNm5qRWU5YVh2Y2ZyeEMxMi1OU0JKT0ZJNnNqS0RaTG1XX1VJUWItZkpqQ1FMaWlCWWs5MlE?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-02T12:48:32+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "3年連続でCDPトリプルAリスト企業に選定 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3b979b77a59e2b6f",
+      "title": "丸紅、中小企業向け700億円ファンド ITコンサル部隊が改善支援",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ1pSbV9xWGdtMFJCX05OUU9xOElLeDJxT2ZGQWhHRkVXRllFLTV3VUpBQmtXTWI3VUFkejJ3TVltdWRFNXhOOVhfdkJOcURuc3BVVzl1YVJMUmVIWHhhOXFMNmNicEtlQkE5Tg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-02T09:03:26+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅、中小企業向け700億円ファンド ITコンサル部隊が改善支援 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "834043cc4baa14ab",
+      "title": "ダッカ空港、日本4社で新ターミナル運営へ 住友商事や成田空港ら",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HMDhMZ0FSZW94eU1TSnY2WC1tV01mVDVUVVZaU3pOMmNfdEtZZi1EbEZVSzR2MzhVREZDb0Z4ZWc0cWJRdVVWcWlUYzBBdVRPdkctSTNB?oc=5",
+      "source": "Aviation Wire",
+      "published": "2026-12-02T09:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "ダッカ空港、日本4社で新ターミナル運営へ 住友商事や成田空港ら Aviation Wire",
+      "source_count": 1
+    },
+    {
+      "id": "e9349c0ed2e2f7be",
+      "title": "東京建物／三井物産ロジスティクス・パートナーズの株式30％取得へ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkMTFFc0E5VnA1eTVLc253dTd0c1VvTXJUUi14eEVLb3gxTDZyNmRvcE0xRzB3OU9nQUxWT3ozcUZKcmthSTdObWZpMERURTkzcVVWQg?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "published": "2026-12-02T08:44:41+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "東京建物／三井物産ロジスティクス・パートナーズの株式30％取得へ 物流ニュースのLNEWS",
+      "source_count": 1
+    },
+    {
+      "id": "1d8c84e8665d2808",
+      "title": "東京建物、三井物産系のREIT運用会社に出資 物流施設の売却加速",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fUm1YVE5HZFloVzdjQVFBbWJ3WDBPbzJUSEZVQVZSQm14SmtWYklLNElOUUw0SXg5c085RVdSYWl5SUZjaHExenNoeTFGRmJUTUhNUlFrOVVKc3hKblhPSG1WeUlLR3lVa2lILQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-02T08:34:49+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "M&A",
+        "投資"
+      ],
+      "summary": "東京建物、三井物産系のREIT運用会社に出資 物流施設の売却加速 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "64d53def0add759f",
+      "title": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRmlhaVVOdWZLa0FtNDAtSEV4X2Y0MlNpMkRRMFlyMG1sVEs1eVIzNDdmTTFseWZLQnpvU2cxSUNBdThPc0syaUNJN1haRGlWMGRhOTRuSjJYRDU5TG8ybDJEWGRuNXc?oc=5",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-02T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "b8c99fcb81245d7e",
+      "title": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpTUpEd21aN2NvY0dpSjdFU0xIYzNuTEJocHNYSHJyMERSanEyZW5UU1ZJQXlEX2h5eTFFZmFmY0Z5NEUyNlJVQ1VySnR5MWNCYW51dlBvN3NkV3VURXBBcWdhMDNRVlpUOC13clN0U2FOR2x6?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-02T07:25:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "海外",
+        "資源"
+      ],
+      "summary": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "dd25688073458d65",
+      "title": "伊藤忠の岡藤会長「バフェット氏は経営の師」 商社首脳が死去悼む",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EMDJKVzhjOTh5dnhIZXdfQXAyMHhtbkJMR2k1cm5kcUV6aEtVUi04bHNaQlZCclIwNGJqaDhmZWtvdWEwMnhxcUdmczd1cWtyN2oyc2s5a2J5V0ppWjJYOFJvZDVqZ2FzNUlBOA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-02T07:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "伊藤忠の岡藤会長「バフェット氏は経営の師」 商社首脳が死去悼む 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "411b1a872609dc23",
       "title": "三井物産、ブラジルのガス供給会社に追加出資 350億円で比率上昇",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93YURLMVFaZlVHYTRaSF9iNVhCcnhaaWZpMnNZc200amhLcTBpa1Q2RDNWOXdtUWtSaFFHVE4wTVQ1b1pjNU12Skx2RjdQMGliT3pwREV0WXcxNmNHNW9Rc1ZUQlR4ZWJSV3hpRQ?oc=5",
@@ -106,6 +222,23 @@
         "海外"
       ],
       "summary": "三井物産、ブラジルのガス供給会社に追加出資 350億円で比率上昇 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "f23b540ac5d64b97",
+      "title": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPWXdTRHg3X3hRM0lveFF0SjVDUk85aW0yUFVQR2lOUi1PR1F6V1djQ3FheXhyTVNneFZoOXU3OExXNjBHVVZ4a3dWR1VraWpHbHl1RmhVZFlLcVNPU0ZNbXpjOXpZeU1WRlZPVlBFSTJONlNCNXZQelJRVzR3QjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-02T04:05:06+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "海外",
+        "資源"
+      ],
+      "summary": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -123,6 +256,23 @@
         "資源"
       ],
       "summary": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "1b0ddbead0c2676b",
+      "title": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0VDam9mc29mbjBrVEtUb3JETThCZWJZaEV5ZEU1RzhJajd6S1Myb0NET3pmaUNNQWIzeUJrQjkySVFtYWtqdnJFMjB1LWFtU0tWSzlPX2dZZzB5VHBXT1h3LXB4SmJsTVk3TWwzUkVodDFEakZpYlRJRFQ2WGppN3BEZnB2dw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-02T03:08:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi",
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く Reuters",
       "source_count": 1
     },
     {
@@ -169,7 +319,7 @@
         "投資"
       ],
       "summary": "「投資の神様」バフェット氏死去、三菱商事や三井物産に投資するなど「日本企業の成長」にも期待寄せる 読売新聞",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "479ca199e52b6a5a",
@@ -185,6 +335,35 @@
         "投資"
       ],
       "summary": "〈追悼・投資の神様ウォーレン・バフェット96歳〉投資家バフェットが伊藤忠、三菱商事など商社株買い 理由は“割安”だから？ AERA DIGITAL",
+      "source_count": 1
+    },
+    {
+      "id": "df8b0a060c85d09a",
+      "title": "96歳バフェット氏死去に市場騒然！〝お墨付き〟消えた日本株に売りの波は来るか",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9YNmhjVTN5MGJrYmJvdkZjTmFmcjNnMXVfLUlranZaQk1valNZZVFHd1ZsQ1ZQYzJWMnFRRHVFcjlYOXpVT2FBTnZYenVuOVhZLXFJN3ltdmNSTzNWckRwMUp1VTFJSjRQYUpXemU0ak1SRzJyUTdXMNIBjAFBVV95cUxNSjJhamxIVnFRLVFqMHdhMkpVLUFQRThHNXJsX0tqN2FxSlo4VzdCTDBwdjNfZnllOUk0SUFlTzBpOUxLZDU5aGxoWWVwSzhLQ1hocUVrTy15YU9NVDNaQUI5MmszNVBGUzZua0w0NHpfb2cxcFREWWdZVGJ3N1pQRkJ6ZkZEOTQ3Y0xXdQ?oc=5",
+      "source": "zakⅡ",
+      "published": "2026-12-02T00:19:54+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "96歳バフェット氏死去に市場騒然！〝お墨付き〟消えた日本株に売りの波は来るか zakⅡ",
+      "source_count": 1
+    },
+    {
+      "id": "926dd1f1ccd75610",
+      "title": "伊藤忠商事系のTOBは 1株13,000円。 伊藤忠食品を完全子会社化した",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKOGlLNHRKNlVXMTF4MTV2UFdWbGR4MUlRXzQ4NkRvNmNBYmhHWnZTdm5HZTZVekZncmtBT0ZYTC1vNmVhR1RTTjBpa0UwalRmNDdnMG9qQ1dpYnRsZnRwT3FFNE1VZlJpa1kta3ktZGtLaDZjb2UxVG5yMjhoRTQ?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-02T00:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A",
+        "食料"
+      ],
+      "summary": "伊藤忠商事系のTOBは 1株13,000円。 伊藤忠食品を完全子会社化した RAXUS INC.",
       "source_count": 1
     },
     {
@@ -273,6 +452,22 @@
         "提携"
       ],
       "summary": "広島市の中心エリアに全286室のホテル、丸紅都市開発と東急不動産が共同開発に着工 | 黃信維（コウ・シンイ） | ニュース 風傳媒日本語版",
+      "source_count": 1
+    },
+    {
+      "id": "3973138202ffcce9",
+      "title": "英Altilium、丸紅・POSCO HYCMと電池材料供給で基本合意 EV電池の資源循環を強化",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TbU1uWnE1OEJzUG95SFVSeDl1Ukg3QjRvSC1hS1RUcDhla0UtXzkwZExDWUxsS3BXdHNHYk04WG55NXhOWWkzNy1UTVJvektUWUE?oc=5",
+      "source": "電波新聞デジタル",
+      "published": "2026-12-01T06:46:28+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "DX",
+        "資源"
+      ],
+      "summary": "英Altilium、丸紅・POSCO HYCMと電池材料供給で基本合意 EV電池の資源循環を強化 電波新聞デジタル",
       "source_count": 1
     },
     {
@@ -404,6 +599,22 @@
         "食料"
       ],
       "summary": "自然由来アスタキサンチン含有飼料原料「Panaferd®」北・南米向け販売代理店業務を開始 伊藤忠商事株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "03580503487bc4fb",
+      "title": "小売りと通信のデータ連携に勝機 三菱商事が狙う広告投資の最適化",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pM0lnSXlFVnEzMnZHRzczMzR6Q2s1UGtOVHlPSnZpNEdkR2RoYVRqdlhucWNRSXowNjRsSDhUOWJSTDJXUVNwR1V3MnBwNVNFTTJiX0lTVmNiOGthLUJnSjRDRU84eC0xRF9OMHJOQ1Jpa01EVDdLUA?oc=5",
+      "source": "宣伝会議",
+      "published": "2026-12-01T01:23:35+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "小売りと通信のデータ連携に勝機 三菱商事が狙う広告投資の最適化 宣伝会議",
       "source_count": 1
     },
     {
@@ -803,6 +1014,7 @@
       "company_ids": [
         "itochu",
         "marubeni",
+        "mitsubishi",
         "sumitomo"
       ],
       "tags": [],
@@ -1284,6 +1496,21 @@
       ],
       "tags": [],
       "summary": "ナガセフードソリューションズが始動 3社のシナジー活かす（健康産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "0d44b9584cb5ef36",
+      "title": "日仏クラブによる総理表敬｜外務省 - Ministry of Foreign Affairs of Japan",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcXNtcDJ6TEpISG93NGxKdlY4OGpISktUZzB1OHA0Y09tTXprNjlUYjU4OWF5b1Jjb3MwTnM1ZEk2YzZzRHhfRkpXNWpBYmVkeGZDWW44WEJieFRXLVRXaUY0a3g4Y0g1SGRJWk5wMzFYSmZZ?oc=5",
+      "source": "Ministry of Foreign Affairs of Japan",
+      "published": "2026-11-27T08:10:08+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "日仏クラブによる総理表敬｜外務省 Ministry of Foreign Affairs of Japan",
       "source_count": 1
     },
     {
@@ -8549,235 +8776,6 @@
         "決算"
       ],
       "summary": "長瀬産業[8012]：2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） 2026年11月6日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "ee2ff6d25bf917a9",
-      "title": "長瀬産業[8012]：通期連結業績予想の修正に関するお知らせ 2026年11月6日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vSWhhYUpDcm1FckRGdXZoSFhGR3p3UmVBa2QxbHJOSTVCMEFoWjA2R2hKQ1J6U2Jvdzg0TWpMVU04eFhvcHU4Qzk3cTMxcTJreDZkRVRkT1g0LVVCaEdCN1pBZkhTYmxnUnc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "長瀬産業[8012]：通期連結業績予想の修正に関するお知らせ 2026年11月6日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "3658d1acfea6a5ff",
-      "title": "長瀬産、自社株買いの実施を発表",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMWklkUFBJSE42a0xLb2QwdGNaRzZFWThwdXZHNkZlVlJGMndlWmJfSk5jY3QxMGlZYzlLaTY5WkU3OWd2SFBqVXVXcWlKQ0V1Mnc?oc=5",
-      "source": "株探",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "長瀬産、自社株買いの実施を発表 株探",
-      "source_count": 1
-    },
-    {
-      "id": "0d0f49aed1ee6a01",
-      "title": "長瀬産業[8012]：自己株式取得に係る事項の決定に関するお知らせ 2026年11月6日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YS29XR3R5RnJwSXd4Y0RsazhDa1AyZTA5TEVZWjdEVXZFcGgwN3V3U29MTHlZekNnMUdLNVo4N0NCLXA4Skd5a2FET1dSeFZvTzRHUTRTMEF5aDRVcmsyN0JraHFyTWptTHc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "長瀬産業[8012]：自己株式取得に係る事項の決定に関するお知らせ 2026年11月6日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "4bb17ab001f500ca",
-      "title": "長瀬産",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQc2NnclA1NW5yejc2dTFSWG1weG1GSzVIbEZtUFFPV1ViQXowOEpKaGdnY3FzQ2NCWEdNSGFlbklBRlVNQ1hoQ0d2bmo0UjZwemY3M2EzT0FPZk1Mdm9aT2dpZzBqV2dXcGc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "4f32912084885208",
-      "title": "【Marubeni FY2026 Q2 決算説明会】丸紅、中間純利益11%増の3,380億円で過去最高更新 GC2027目標を1年前倒し達成へ、通期6,300億円に上方修正・10円増配",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9raU1faEJNSEpqODZKOEZrUUd4S1VOWTNQeTlxYVo2TWN5ZGhtWUt0X3N1Tm5MS0hMaEwxeGxnWFBoSE9TaXN2d2xiZmQ1MUhGUnJCNHFQV3J3V3JiWVhj?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-06T06:24:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "【Marubeni FY2026 Q2 決算説明会】丸紅、中間純利益11%増の3,380億円で過去最高更新 GC2027目標を1年前倒し達成へ、通期6,300億円に上方修正・10円増配 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b10c8f8be72cb3e1",
-      "title": "三井物産、株価一段安 ロシア事業の地政学リスクで連想売り",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBoMERmdmt1S1B3aFpmdnlRbHlUdkNaOThvUUdQcE1XMjRrRGZWWXVuRGt5OERfQU1maXFFV19aRWFLMnNMYldJVkxsemdUSkdUR3NGU0pIdHlfeGt4NGVOQ1ZEZDBPMlFTWlY1Rg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T04:54:13+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産、株価一段安 ロシア事業の地政学リスクで連想売り 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "bf91c7b82fe00521",
-      "title": "JFE商事、JFE商事鉄鋼建材とJFE商事鋼管管材の統合について発表",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1pTEIteDJZNHJtTWk4M2JxQXEwbGlsWElzcUE1ZGxGMGdrU1VTVzhRZE5RTHVzeWZjZlJpNmhfMlpqRDk0dVFFOXlKTU93VFNxOHBLaTZWb1VmNW92Q1JwTmRxTEd6aVdub3N1Sw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T03:20:53+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事、JFE商事鉄鋼建材とJFE商事鋼管管材の統合について発表 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "d197a6b10a2756f6",
-      "title": "JFE 商事鉄鋼建材株式会社とJFE商事鋼管管材株式会社の統合について",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE93anRST3J2S3hlUVdNQzRRbnVieEE2NUNwdXVVSUdWcGhZQ0NXaDI1Y0xDaWp3NWlKU1AwakJfb2V4MS1jeGcya2ZHYkh4N1paLVdBa3lGSC1EQnFaUWRVUE5qTGRGbnB2TFE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-06T03:00:02+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE 商事鉄鋼建材株式会社とJFE商事鋼管管材株式会社の統合について PR TIMES",
-      "source_count": 3
-    },
-    {
-      "id": "c0dfee368d806b31",
-      "title": "三菱商事･三井物産･住友商事･丸紅…商社大手の通期見通し、4社が当期益上方修正の要因（ニュースイッチ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE80TE50UHE5dGNmMkRtaGRHbTUtUWdLSG14Q1RNdTFmUnpoYkMzQVJtWUgwMnhoR3l0VUpralhDS3F6NjhrdjAwVE44cS1WdERkcjRjU2dpLXYxNEZ4Mmhpa0hoYTZpdHMzZnd4OUFVVHJydkxLaDZZR2laWGxLdlk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-06T02:20:09+00:00",
-      "company_ids": [
-        "marubeni",
-        "mitsubishi",
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "三菱商事･三井物産･住友商事･丸紅…商社大手の通期見通し、4社が当期益上方修正の要因（ニュースイッチ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "4f458d4de39888b6",
-      "title": "三菱商事、上限1兆円の自社株買いを発表 過去最高益予想で市場も好感",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzYndMTHgzM0dmQTVUM2Roa1k4SlFHaEVHVnZPc2xwSTNIQ0xrMGN4TVVTeE9GRUNYbF9pXy00N08ya3UxU1I3eXJDa2JvYWl4SWI0?oc=5",
-      "source": "東京報道新聞",
-      "published": "2026-11-06T02:02:55+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "三菱商事、上限1兆円の自社株買いを発表 過去最高益予想で市場も好感 東京報道新聞",
-      "source_count": 1
-    },
-    {
-      "id": "ac61ba2ab35e352b",
-      "title": "ロシアの「企業管理」措置、日本にも 商社など100社以上が拠点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IYkU2bkFpbHdzM0JoTVdaLURjX1BkTXN6aGZsQm5tZVZIN2V3SEJpa0U3ZkFKUXRja19SMjNhbTRMZEVvSW5wQU1QcVZ2dzRQTHBKemlzcWdVVTFVTGhlN3h1Vi15Z3lQVzNyWg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T01:08:03+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "ロシアの「企業管理」措置、日本にも 商社など100社以上が拠点 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "9a9858de56e52169",
-      "title": "住友商事とSCSK、SDVデジタルエンジニアリングサービスの提供を開始 グループの総合力でSDV車両の一括開発に対応",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCbnNRTXNPWTEzUmhjdTZ5QVlnWk1TQUJRTzZhVzJBTDlGOHBVOURnbjBwTFl6WmJkTGpaUHNLNTVGRVlfeUJxX2Y4dEh0bzkzSm94X0U0Y1pvTDlUVWc?oc=5",
-      "source": "LIGARE（リガーレ）",
-      "published": "2026-11-05T23:34:55+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事とSCSK、SDVデジタルエンジニアリングサービスの提供を開始 グループの総合力でSDV車両の一括開発に対応 LIGARE（リガーレ）",
-      "source_count": 1
-    },
-    {
-      "id": "4abe2a9d564397b5",
-      "title": "伊藤忠商事とソニーミュージック、「音楽に出逢える雑貨店」を原宿に期間限定オープン",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Za18weDBzTjk3MVhvQTFiVU5KLURVODRHQ1BjNWowVFBIVTJxTFhMZ0U5MzItZldiMmZidDN4ajNJR05nbW5TM3QwMnFma3c?oc=5",
-      "source": "MarkeZine",
-      "published": "2026-11-05T22:30:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事とソニーミュージック、「音楽に出逢える雑貨店」を原宿に期間限定オープン MarkeZine",
-      "source_count": 1
-    },
-    {
-      "id": "f284b65c5e664620",
-      "title": "三菱商事･三井物産･住友商事･丸紅…商社大手の通期見通し、4社が当期益上方修正の要因",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE51M2xJNDdUd1pSdUpRLU5mQWV6WWNnWFBMNWkzYlpkN1FXejRndXNLeTZFMXV1eWpZRHBPS19fbGdnUQ?oc=5",
-      "source": "ニュースイッチ by 日刊工業新聞社",
-      "published": "2026-11-05T21:03:00+00:00",
-      "company_ids": [
-        "marubeni",
-        "mitsubishi",
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [
-        "投資",
-        "株主還元",
-        "業績予想",
-        "決算",
-        "資源"
-      ],
-      "summary": "三菱商事･三井物産･住友商事･丸紅…商社大手の通期見通し、4社が当期益上方修正の要因 ニュースイッチ by 日刊工業新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "b276e3dc7aec2cfe",
-      "title": "住友商事・上野真吾社長（超短波）",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB4XzZFeUprOG8tSW5TeUhHblRSMi15MUh6OGRHVldVaG9PUUw3bmZHVjlsVTZyQ2t0XzZhNjZXam14bGpIeUtKY1lRMzdjal9WWE44?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-11-05T20:02:58+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "住友商事・上野真吾社長（超短波） 化学工業日報 電子版",
       "source_count": 1
     }
   ]
