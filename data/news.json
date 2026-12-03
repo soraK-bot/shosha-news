@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:34:12.450229+00:00",
+  "updated_at": "2026-12-03T12:11:07.478095+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,212 @@
   ],
   "articles": [
     {
+      "id": "a2c78eb733b054af",
+      "title": "インテグラル、かどや製油のTOB価格上げ 三井物産は対抗提案を支持",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUmRaTlBweVRvbnNEcmttbFJsSE03QkdNY3dKeVc0TTY4VE1xTEo1R0xOUzZtbWZ2U0FEdnU1a2hyQlA5Uk56dnFVOTd1NkZKcVgxazExRDc0V2pZSGYtM0g5SFdLTk14aGZQQQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-03T09:15:23+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "インテグラル、かどや製油のTOB価格上げ 三井物産は対抗提案を支持 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "933c819fb8e52c46",
+      "title": "三井物産セキュアディレクション、サイバー攻撃後の事業復旧に備える新サービス",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbk82Q2R6aTVRYlJ4U2pvNkZ6QnBzdFZ6NDFuR3FiaHlQbFdkOTNlMEZveXdoZmp6QUJQanMzSGlRaDJsZ0FBZVhPNm9PRjJ4MElNRmZUZ0JKM0lRM0dnM1JTMVkxTnBT?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-12-03T09:04:35+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産セキュアディレクション、サイバー攻撃後の事業復旧に備える新サービス マイナビニュース",
+      "source_count": 1
+    },
+    {
+      "id": "26bb2a34e4e1cce6",
+      "title": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YOVd3VVdya254Z0hqeE1CWlJWMFZlZnd2RlYydE1LM01iRE94c2pMd0JxdDF1UmN4QVZ0N3BYOW9JTkxzVTgyVFF6QlZDUDZRTE1WNl9iWkpLYS1wTkU3ZllmNUZjTUNiSFJWQklWOU5qdnRtRHZrNUVxWW81M1E?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-03T08:15:13+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに（ビジネス＋IT） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "d259b69dd31d7b22",
+      "title": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MZWVnLXVNOG5yTW9CRU5IZmtpckh2b0xYSnREeHEtVWdlY2FoOXVnWTVHaDVZOXhHQVN1N1JvREc2UC14VFVCdmxVdTJFNmdMWE9F?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-03T08:02:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "819c1b5ace53662b",
+      "title": "「第8回日経SDGs経営大賞」で大賞を受賞",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95RDBuNTRMZzE1bjFhMkZaUFQtZHloOGlVNllWaGQyWlZGWk9kMnFsZkZZZFo0V0s0c3RDUXp0U29xbjhDSkptSHpiUFJNVHRJQVJ0Uzlha1dOZUoteUJaSElYUkVVSndrbWhPMy01YV9UcV9nUEw5QQ?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-03T08:00:18+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "「第8回日経SDGs経営大賞」で大賞を受賞 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "20d8727211bd1378",
+      "title": "伊藤忠商事[8001]：株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hMGF0WVptSHlhdENhQmNnZEJRWThaZlhtcjAwMVRwNmdCeENHMXpyVmRBVHF5RWZ3aVQzY3ZkUEE2bmR0OWpXaWRfLVFqWUZxWU1LZmowYjJLM2tUc3ltUWVldWdaNE5qMmc?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-03T06:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事[8001]：株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "29824e124b086587",
+      "title": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaVZaYWxXR3VZTlBORGs2Z2FMR05MZmNnNzFhVUdDclFXclEzcTczdlRUaVk5S2J1OEdJblVJd2lGR3llU3BqUEVxNk9OVE5oVHRz?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-03T05:55:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準 ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "285fddbd01973ec0",
+      "title": "三井物産、350億円でブラジルガス権益拡大",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hMEJTVVZrRTRCd1VzdWVGUmlQWndZYzF3WUNJTWpWeTFocDJkU1pLRHdLTllmSVo2djNFNGJHbkZsd1lOTm5wTGVn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-03T05:32:39+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "海外",
+        "資源"
+      ],
+      "summary": "三井物産、350億円でブラジルガス権益拡大 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "8886fcb13a492d4c",
+      "title": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWU55engzWW10ZE9NRTBJQkRGZHU4dV82d3JCVE82WHQwekdWWk9kM1BoNjBnZUU5ckFBYmtHODl6aWF2Q0FSN0JSTkNudk9HNTFRWkVSc0xzTmNDRl9F?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "published": "2026-12-03T04:57:39+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算 千葉テレビ放送株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "81ce9c673c230dc1",
+      "title": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算（ファイナンシャルフィールド）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZjVHc0l2WUN1czRrZm02b2JHRDNpR0VpTnFuSk9hU3JyTjZOR3oxVTVtV1pWWjQ0T19Hb3VRV3AyR2ExakltUlpHWGVCV2Rpek5ISmZ3V2ptTF9wNXNEamljYTBJeHhBTmJuRWNRUkZwWmIzT0tHNUQ2Z25zRVE?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-03T04:50:06+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算（ファイナンシャルフィールド） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "a4cb194715c2a269",
+      "title": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 (2026年12月3日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SUWhyUlBRay1LVU54aW9nQlRhaDJZNExLUTFyaUxPU1dLS0J0a0s4a0dfNElJLWRIc3hvVzlSV0haRzFiM2FSNjk4R2FvajlIa0d3UUktcmlFSEZzelE?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-03T04:40:15+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 (2026年12月3日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "10a9a27cea9459c1",
+      "title": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Vlc29uQlZHZmJnWlpEQ0tSOUhSdDFqV3dsUUJud3hobTRkQlN3VGVLazBfc0N6eHlGVzg0ZERpcTZTSy1vMnZERk0xRGFmZW5fMWtaTmtsVDVHNXVZX3FVQmc3N2FBbHU4clJuT3ZlUU5rbnRtTjBORzFMUEFHTW9WcW1RMjg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-03T04:37:03+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "e8f79b0ff3def668",
+      "title": "住友商事社長、リースなどで「成長の連鎖」を－次期中計でも積極投資",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BeEMySEE5cUVNTjNVWUlveWlZNnZKZWZ4NXU5ZVlldnJacTdhQlJTLWczSzhPdlU1RDFrWndqYk1Uc3R4bi1zTHVLallxSXdqT05meFVlMFJ0MXBUOUtFTGJ4dVp0N190MFh3OGNfWXdKeXEzVjNR?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-03T04:06:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "住友商事社長、リースなどで「成長の連鎖」を－次期中計でも積極投資 Bloomberg.com",
+      "source_count": 1
+    },
+    {
+      "id": "e2db1667d1e84c9e",
+      "title": "環境への取り組み ３部門で最高評価 豊田通商",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE85cjVjU3J3YnhMamZCRDNLUVV6RVhZRnZBY0Q3dC1wSHAyYjR5bkV5WG1tTFlfWl9SLWxfZEtRamozWV9uYVhkNHVoRQ?oc=5",
+      "source": "47NEWS",
+      "published": "2026-12-03T01:05:30+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "サステナ"
+      ],
+      "summary": "環境への取り組み ３部門で最高評価 豊田通商 47NEWS",
+      "source_count": 1
+    },
+    {
       "id": "34b48d73c54b3eb3",
       "title": "環境への取り組み ３部門で最高評価 豊田通商（中部経済新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fQlhoOGZYLXI0Nmx1eTRIVUFnZkFZZF95V05vNFMwYjducGdYNWhiNHpYTkNEcTNoOWFvOElPN0pLdzJqa1dFUDdsbnMwRzd3VGpxZGUycVZPNVM3SVJRRE15bXlOTlRXOVJuQXVEcVFUamx2aVd5Yk1sWHVxVkU?oc=5",
@@ -164,7 +370,7 @@
         "投資"
       ],
       "summary": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」 TBS NEWS DIG",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "aa23bfc79b44341f",
@@ -180,6 +386,35 @@
         "投資"
       ],
       "summary": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "ba9aad4bb4a3b934",
+      "title": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xZWFfM0JwU3RmekZrTHVvY2k4bjYwNG43NXF0Rk10enlaU19lRXV2RkVDSU9acldrN1Nrb3JlYW1iT3RFQmpvYklTb3lFSWkwWFRaU2lEOHA?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-02T20:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "M&A"
+      ],
+      "summary": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "13a05b8f031413ac",
+      "title": "住商、バングラ地下鉄工事を受注 900億円規模",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ueFB4N09WRWRoUUE3bXJ0NVItTS1sdk5EaXJJTm5zOENKRlpNMVlZd0NRYkh6YUsxclRJSDFtYk5qaENvMVVkQjA5ZXRkNm81NGxaNC1WbTE?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-02T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住商、バングラ地下鉄工事を受注 900億円規模 日刊工業新聞",
       "source_count": 1
     },
     {
@@ -456,6 +691,35 @@
         "投資"
       ],
       "summary": "〈追悼・投資の神様ウォーレン・バフェット96歳〉投資家バフェットが伊藤忠、三菱商事など商社株買い 理由は“割安”だから？ AERA DIGITAL",
+      "source_count": 1
+    },
+    {
+      "id": "3777137ba408802b",
+      "title": "三井物産(8031) 材料ニュース",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54bF8yaEZlaGFDU0tkdUpoeGowMnZoQ0tLVGNwRXhxMVZVbm5nV0ZVaFBLcG1ydGJzQ1ZiNU9SU18xWlF6Y0pKdnBmdWNoSXZtVjdXa2tVQmlWQVp6cWhiY0pDWC1pNHI2OEF0amZn?oc=5",
+      "source": "株探",
+      "published": "2026-12-02T01:10:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産(8031) 材料ニュース 株探",
+      "source_count": 1
+    },
+    {
+      "id": "96035b8af479f749",
+      "title": "ブラジル・バイーア州におけるガス配給会社Bahiagasの株式追加取得について | 2026年 | リリース | 三井物産株式会社",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpa05Fd01XeGhFN0pSeWZ4VzZQNVBxeUJXdThZTy03YjZjblFvZHRlZ2k0OXl5NUVVQU9xenpjZjdWVzZ5MnNTM1N0UFA1ZXFTVlZoVGpUTF9EVS1zSmZoUk9YS3hrZVFpUjNHdw?oc=5",
+      "source": "MITSUI & CO., LTD.",
+      "published": "2026-12-02T01:06:50+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "summary": "ブラジル・バイーア州におけるガス配給会社Bahiagasの株式追加取得について | 2026年 | リリース | 三井物産株式会社 MITSUI & CO., LTD.",
       "source_count": 1
     },
     {
@@ -895,7 +1159,7 @@
       ],
       "tags": [],
       "summary": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手 Merkmal",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "892ad3dfd3469d03",
@@ -8526,253 +8790,6 @@
         "提携"
       ],
       "summary": "シグマクシスHD、伊藤忠商事と新たに資本・業務提携 伊藤忠の株式保有割合は20％へ Biz/Zine",
-      "source_count": 1
-    },
-    {
-      "id": "15127d97c0300f9b",
-      "title": "業績修正（大引け後）－ミネベアミツミ、メイコー、長瀬産業、関西ペイントなど(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQUNraEtDMXRNYnhKWDd6bzZpa3M0V28wYzVSWGlXT0t0eWJxUFRwbHUyVjBwaUNJMFRRRU9ZWjZ6OUM1cDRCaUxLblByS1VyM3V3ekpxaWVXZndOREZpXzhPOHpKYmprN3BnbHo4Qm1hbEhkLWZkdER5MC0tb2FicHZ6bHNQQ2M?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:36:04+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "業績修正（大引け後）－ミネベアミツミ、メイコー、長瀬産業、関西ペイントなど(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "3f0a432f07a8bc92",
-      "title": "JFE商事、鉄鋼2社統合で物流・加工機能強化",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5JZnpmclJhR3JKLVBrTmJhcjV1NlZpeGpJOU9YdzhMMmlQeE1FUG51UVBVSUZzUUFXdnJtX0hHelZ0SE9SMVUzSkZ3?oc=5",
-      "source": "LOGISTICS TODAY",
-      "published": "2026-11-06T08:31:44+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事、鉄鋼2社統合で物流・加工機能強化 LOGISTICS TODAY",
-      "source_count": 1
-    },
-    {
-      "id": "8ae74c77ded503b0",
-      "title": "三菱商事、純利益1兆2000億円へ上方修正 資源事業が支え、最高益更新を見込む",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83ZHgxcDNiNWswZ2N6NWk0akxZeVZlR2JvMEc0MFdvRzNTYVgyNmpUUVpFV01kZWRIREpIc3JFODFyZUU4SEJ6elVhdFBBRmJEUVNN?oc=5",
-      "source": "東京報道新聞",
-      "published": "2026-11-06T08:04:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "業績予想",
-        "決算",
-        "資源"
-      ],
-      "summary": "三菱商事、純利益1兆2000億円へ上方修正 資源事業が支え、最高益更新を見込む 東京報道新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a080653eb85cc7cf",
-      "title": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結 | 株式会社シグマクシス・ホールディングスのプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTno3a3pKcDVWM1J0ejZFMDI2aUhXdzl3aC1SdHZrTDV6NUNlSjRCSTVucmhOM2JwT1JaV1M3SzlZNjJaTU91clRGdERVRVVwNnJweGN3VjhXbVN0S2Z4WlVZWm9tcERfd2c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-06T08:03:31+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結 | 株式会社シグマクシス・ホールディングスのプレスリリース PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "f6b441ce61054675",
-      "title": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZTno3a3pKcDVWM1J0ejZFMDI2aUhXdzl3aC1SdHZrTDV6NUNlSjRCSTVucmhOM2JwT1JaV1M3SzlZNjJaTU91clRGdERVRVVwNnJweGN3VjhXbVN0S2Z4WlVZWm9tcERfd2c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-06T08:03:31+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結 PR TIMES",
-      "source_count": 2
-    },
-    {
-      "id": "ad2229938daba187",
-      "title": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結 (2026年11月6日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XaDJpTjR4T2ZZOTZuSzF5cWtxQWFtNmlMNVhsVzd4MnpVQ1BQbkZQa1czdE9oQlNwV1BSQ0hjT2hFUVBQV2dESmwtS0h4UndlOUZROWRQUnF3M2dRd2ZzdTB3?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-11-06T08:03:31+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "伊藤忠商事株式会社と資本・業務提携契約を新たに締結 (2026年11月6日掲載) ライブドアニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5b6b3a27ed7d4b65",
-      "title": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rU2tUeVVaaTRLTFk2WnpMTDBBS0FacXRCVkVZR0cwTm5vNjcwa3ZETVRHVFZjV1dZYkZWY1Ewdi1jYUVBZ1lRUjd3cEYzNW04VWc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f0d0959bc97789b5",
-      "title": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kYUd6UzJTWS1vY3FGcnVrT1pXTi1qU1BSMXRQUnBkekhKeTNuT3NFZmZsY2VYRlNSdFh1SnZaV2treDRfVnBQaThVNkRaN1pvY3c?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "791e29009c9f49b3",
-      "title": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oNW5tNTBZU0ppVDJlX251NG1iUlZjd0NJVTFsNzY5UzJoUGhPNF8zWllYN29RWWZwdnZ3V05ndm1IZC1lOE90M1dCRnNGYWQ2N0E?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "36cb57fc3b9dd663",
-      "title": "三井物産(株)【8031】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSUpQVHV3REM0R19MN3hGa0tpblJiOU13OU9rdDRtWHpZSU0taU5sVEVlSDQwVU9rS2t5Vjh5RzdsbUU5aUZMa2hDek1aY0pVZmxoajF1UWpxQQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産(株)【8031】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "aa6e2a2e2406a97e",
-      "title": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tV2xSMlh1eXB0dEFYdGtSU25WVlpDYVhwRnAxS282R2ctQURlVWhhcGNBRGdSc05SQzFEamc0LXFrdnVYaklrRXZjTGwxUklkLXc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "e0a46e97cee14b34",
-      "title": "丸建リース(株)【9763】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1BNm8tbHgxOXotckZ3a1JQMGtHT1J1ZjlNZGVBeWlHaVdLZF9TdEIxR2p5bXdqME9FRTNId2FXUjh6M3RNbDNqVEt2VnlBMmNnNUE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸建リース(株)【9763】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "7d02c4a34d8eedb3",
-      "title": "豊田通商(株)【8015】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBTVEJFVzZhQV9FZEx2UHByZld2UVMzVk9Jdm5YOU9TNGRUZkh3WWYzdHpUWkhuTnJLMjBTTW1DZEJ3ZjR5Zkh1UWJib0wwTXJtSDBBRzJTR3UxZw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "豊田通商(株)【8015】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2b46c85244509106",
-      "title": "双日(株)【2768】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVFhWdVQtNXV5dzV5Yzd5dHdfd2tfUXdGZnpjbXVpNDExU3JwT0dCUkZhajVXRThHUU5INGdoZTZVcGJlamctclM4UjRXNEF1NVE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [],
-      "summary": "双日(株)【2768】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "80464486e7755310",
-      "title": "兼松(株)【8020】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBRZ1lleTRRUnoyMGpEN3ktcmU0TmVrc1dBcS1NUkx6VklOMkx3WGoyOWdEaFRmSXp4LTIwd1NFbnlpUllfMmFkOTJPc04zRWExVXc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "kanematsu"
-      ],
-      "tags": [],
-      "summary": "兼松(株)【8020】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "cfa6add6f0799885",
-      "title": "長瀬産業(株)【8012】：株主優待",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N25tZjVyRXlnay1URG1XU2dRWW9lakNXMTYxakI2dmREdERpYlRLdE84RzBGS1pyN3ZRM1oyNkppQnYzZmN2bzlySkVCX0FCVEptTE9SUVRJd0tFR0xn?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：株主優待 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "c2e1c83b4ea83552",
-      "title": "長瀬産業(株)【8012】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteWZ0NlRXb3o0ZE1HWWFRaTUzSFBfdW5ZTGMyOW9CZFZVaVhBUHRCQ1l3S2JOZWtiREplQTlQY0pkMmlkNEsyRkZWWEJtaXZZUldhZGJkaXhOZw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "29154acd1aeeb0c2",
-      "title": "長瀬産業(株)【8012】：決算情報",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcXA4ZlAyMUFnYjdBZnNJdlJGaEJwZzFJWnVpZjVuMXJwLXAwMHNrSWVUTlRIV1NncVV2dG96TFhhUHJ4REd0SkNPTXl2R2JBdWxVTnNMUGtfcXBuTjZlYg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "長瀬産業(株)【8012】：決算情報 Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
