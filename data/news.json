@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T12:11:07.478095+00:00",
+  "updated_at": "2026-12-03T21:19:05.244010+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,50 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "1e65c8c7a7745326",
+      "title": "伊藤忠がマレーシア企業買収、ＤＸ支援体制強化",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpeG84TzZCTlBYTG92UEN3ZXhKNEZBX3hBRzZlcldrdmVQR1FYaTg3Z0RacE4ySHg2bmJVaENNZUxucUJXUGc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-03T15:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A",
+        "海外"
+      ],
+      "summary": "伊藤忠がマレーシア企業買収、ＤＸ支援体制強化 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "f4045502992e460d",
+      "title": "ダッカMRT1号線、住友商事が軌道・電力設備工事を受注",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fWnEyU1ZkX2ltaFhPV0lZNVBHSGNKTG9Sel9tWnE2M2hDVEVWZGtqeFluZEpSUUV4UERwQTVkSEI4RlVLZ252Sw?oc=5",
+      "source": "航空新聞社",
+      "published": "2026-12-03T12:45:20+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "ダッカMRT1号線、住友商事が軌道・電力設備工事を受注 航空新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "617a68a59c5f9fcb",
+      "title": "伊藤忠商事の電通総研に対する1株2880円のTOBが下限突破、スクイーズアウトを予定",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1ycEt0TzBwTmFBNTl5NUtDZnJYLUE3a09fYjRoZ1ZwRF9WSUYtZkk1cFI0UkV1Y3RmVnZJS1RZNHdxUE5ibzFoRVhsVXdveTJWLWJHOWdMTkdDUG9ZZVdhX21CbnF2dDJMY3Ywb3NUMWJFU3FqVmJaaDJ1S0RSRzJwbFpLWE11RXhIRnJEVEtRR0ZnMHZaLU5vdmZrdW5OUnc?oc=5",
+      "source": "Tokyo Brief",
+      "published": "2026-12-03T10:55:13+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "伊藤忠商事の電通総研に対する1株2880円のTOBが下限突破、スクイーズアウトを予定 Tokyo Brief",
+      "source_count": 1
+    },
     {
       "id": "a2c78eb733b054af",
       "title": "インテグラル、かどや製油のTOB価格上げ 三井物産は対抗提案を支持",
@@ -599,6 +643,19 @@
       "source_count": 1
     },
     {
+      "id": "dbf109cec9596a82",
+      "title": "日本株にもほほ笑んだバフェット氏 商社株は保有判明後5.6倍に",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XcFh0eTZOTnVIY09YZDNmQ2pIZ0YzWGp5Z2NkNTNSeEpNcWh2UUZxMHM4SlBvX3QxMi1EcEJXRzUta0QxSVpVNEliaW1hU1JkdlVSYnlmRC12Q1JnNjJVX0JxV0s0Z1NjY25OVA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-02T03:10:56+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "日本株にもほほ笑んだバフェット氏 商社株は保有判明後5.6倍に 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "1b0ddbead0c2676b",
       "title": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0VDam9mc29mbjBrVEtUb3JETThCZWJZaEV5ZEU1RzhJajd6S1Myb0NET3pmaUNNQWIzeUJrQjkySVFtYWtqdnJFMjB1LWFtU0tWSzlPX2dZZzB5VHBXT1h3LXB4SmJsTVk3TWwzUkVodDFEakZpYlRJRFQ2WGppN3BEZnB2dw?oc=5",
@@ -638,6 +695,7 @@
       "source": "JBpress",
       "published": "2026-12-02T03:05:00+00:00",
       "company_ids": [
+        "itochu",
         "marubeni"
       ],
       "tags": [
@@ -1203,6 +1261,19 @@
       ],
       "tags": [],
       "summary": "伊藤忠商事、アドウェイズ株保有20.43％に引き上げ 取締役1名指名権と20％維持権を確保 Tokyo Brief",
+      "source_count": 1
+    },
+    {
+      "id": "ee01e5f4f47b6c45",
+      "title": "伊藤忠商事、アドウェイズ株保有割合を20.43％に引き上げ 取締役1人分の議席と20％の下限付き",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlViYS1Scy1JUlVEeDQ0V2RNSnJaMW0xYklsSFpFbU15S1k1TUdXeXBNc183UGJFX3oxcm5jZEYzUnR5Y1ctVkRVOTYzQlZWeGhqZ2hzdUFfQkxZZzNOZmJLU0tmU0xOd2cxbWZXTzZIcDBjQTVPRGdKb1JfNF9zdVRLOHpzYTBjQUlELUNKTnMwczhSY3lhLWxGMDRyTWVJeDFDOEt3?oc=5",
+      "source": "Tokyo Brief",
+      "published": "2026-11-30T10:49:09+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事、アドウェイズ株保有割合を20.43％に引き上げ 取締役1人分の議席と20％の下限付き Tokyo Brief",
       "source_count": 1
     },
     {
@@ -6214,6 +6285,19 @@
       "source_count": 2
     },
     {
+      "id": "1783081299d2259d",
+      "title": "会社紹介ムービー | 会社情報 | 三菱商事",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUnA5OGE0Nlh5ZHZnZEQxSWZQUk5RNU5QSl9Tdk9yYmRRU25XUk1IZUpUQk9EYlc0b3g4TDZEakNMSFpMZ0ZqNkJRd2JldVRPSjd0ZGdFOUtTcmQwcHl6OTRRMUpZNDlBbm96U05CLUpnZEtwWmJEY3kwUFZFZEJ1UA?oc=5",
+      "source": "Mitsubishi Corporation",
+      "published": "2026-11-16T02:29:25+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "会社紹介ムービー | 会社情報 | 三菱商事 Mitsubishi Corporation",
+      "source_count": 1
+    },
+    {
       "id": "c32a88755a8d3fa4",
       "title": "豊田通商、車載ソフト新会社「豊通デフィネックス」を設立 デンソーが20％出資",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWWdBQlVvQ3JOYU0tdEZaNlNWQm0ydTNBcU9rekcxdGJGaW1SQWZObWV5eXdvdm50N0RIZGkwY0lWQkhfRDFYN0xaLUdMSlhic0s0YjNLdDViMHJQMUFVUTAtNTFXVWVPSlJKNGdLaFYyRk5kNDNIN0VZRnMxU0VuU3lReDdLZw?oc=5",
@@ -8698,98 +8782,6 @@
         "投資"
       ],
       "summary": "伊藤忠商事、コンサルのシグマクシスに追加出資 52億円で持ち分法化 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "7bb10ff44df9ca5c",
-      "title": "三井物産(株)【8031】：株価チャート",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE80YjhHaW9ZZ3VudVF1SC1WQVNucEt0eVU4SGxRVG9UU0Eta0RLUURvRjdheDlqMFl6Rm1wcmlNYXdYQ3NPUUlEcVNwS0Y3Y0NBTF9ibzZ4a3ZWdw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T10:32:27+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産(株)【8031】：株価チャート Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b8c9b40dd0fdbb93",
-      "title": "北海道電力や三井物産、苫小牧周辺のアンモニア拠点事業化へ新会社",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IX0VZZExLLWsxbFhHaDhyS0gwc090dk5SMW1OTzFvSUh3enNlMUZ3MGlxb0xQZ252THNkRzdKenA4ODJIMkh4ajVSV3VjVEZka1Fwb1lHTW1IdTRyZFlaTXU5WlF3SktnT0dDcQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T10:25:08+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "新規事業",
-        "脱炭素"
-      ],
-      "summary": "北海道電力や三井物産、苫小牧周辺のアンモニア拠点事業化へ新会社 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "e6c943f92133f9c7",
-      "title": "【シグマクシス・ホールディングス FY2026 Q2 決算説明会】売上高8.6%減も「実質4%減」、伊藤忠商事との資本提携で持分法適用へ―自己株式取得18億円で総還元性向80%超",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9KY251NG4yS3B5VnZCVUluV0VNRmsyNTJ2WjJ1MU9MQ0NJVVhESjZuTHM1LVRyQVJLRlI5MzJYTzhCTWNzZHRobFotbzNyaTBaLXNMOHkwZGRPeW1EbUE0?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-06T10:24:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資",
-        "提携",
-        "株主還元",
-        "決算"
-      ],
-      "summary": "【シグマクシス・ホールディングス FY2026 Q2 決算説明会】売上高8.6%減も「実質4%減」、伊藤忠商事との資本提携で持分法適用へ―自己株式取得18億円で総還元性向80%超 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "c1b442d1b6673381",
-      "title": "【決算速報】長瀬産---27年3月期2Qは増益、経常利益は75.6％増(フィスコ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQXBnTE1HV3pmc3VhbTJFQ3JTZE1zWC1PQlNSZkxpQzI0U09nbUV3WTNnSDZmZTI1a3R1Y2NoREZjVjU2U2FUaXRRS0ZOdktnNEZ2TGVTOXZ6YXVId0UwOVB0UjhyNWRuUnhlRElhb0tSQUZfR0t6bG9fOFc2RmZGcXg2eFdSMFE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T09:47:20+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "【決算速報】長瀬産---27年3月期2Qは増益、経常利益は75.6％増(フィスコ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "5a330caead1e0720",
-      "title": "米中間選挙後「グローバルの地政学リスク、予断許さない状況続く」…三井物産・堀社長",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ZVkFYd2dEczZTdXowWTJqbVg4Mkc2STE2OW5kSFBUQTVWSzRtNzVyZVcyOXUzMlNvRjN4NmJTcGVtaVZkTTVwXzljV2dWdEcxSlNWblpEZFMyaURTUkhrVU9qR3A?oc=5",
-      "source": "読売新聞",
-      "published": "2026-11-06T09:30:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "米中間選挙後「グローバルの地政学リスク、予断許さない状況続く」…三井物産・堀社長 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "2c78caa93a71f69e",
-      "title": "シグマクシスHD、伊藤忠商事と新たに資本・業務提携 伊藤忠の株式保有割合は20％へ",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9QbzVmcXZ5ZWgyaE1WT2QzS1UwLWJiNXR0RXVVU0hLOUtZTFg3Sm9DSzh5aWUzeFgtZWV3WUJRVTVUUGJKRzQyRGVzTmNXM3g0?oc=5",
-      "source": "Biz/Zine",
-      "published": "2026-11-06T09:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "シグマクシスHD、伊藤忠商事と新たに資本・業務提携 伊藤忠の株式保有割合は20％へ Biz/Zine",
       "source_count": 1
     }
   ]
