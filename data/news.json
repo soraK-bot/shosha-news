@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T17:13:25.473650+00:00",
+  "updated_at": "2026-12-03T01:34:12.450229+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,96 @@
   ],
   "articles": [
     {
+      "id": "34b48d73c54b3eb3",
+      "title": "環境への取り組み ３部門で最高評価 豊田通商（中部経済新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5fQlhoOGZYLXI0Nmx1eTRIVUFnZkFZZF95V05vNFMwYjducGdYNWhiNHpYTkNEcTNoOWFvOElPN0pLdzJqa1dFUDdsbnMwRzd3VGpxZGUycVZPNVM3SVJRRE15bXlOTlRXOVJuQXVEcVFUamx2aVd5Yk1sWHVxVkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-03T01:05:27+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "サステナ"
+      ],
+      "summary": "環境への取り組み ３部門で最高評価 豊田通商（中部経済新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3b64137e42bda5db",
+      "title": "28卒就職ブランド、伊藤忠商事5年連続首位…金融も躍進",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00TC1lM29XVWRUVkVKSmNjbTVFRW5WaWY3MEFUWlRFSmQ5UnEyU0R3YV9mc29IMF9fUDAyS0lPRlB1ZjFkQVZRTTVUR25WRE11VmtlWEszM1BudmFy?oc=5",
+      "source": "リセマム",
+      "published": "2026-12-03T00:15:02+00:00",
+      "company_ids": [
+        "itochu",
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "28卒就職ブランド、伊藤忠商事5年連続首位…金融も躍進 リセマム",
+      "source_count": 1
+    },
+    {
+      "id": "0d2bd20fcfdbf4c6",
+      "title": "寄前【成行注文】買い越しランキング 日立、伊藤忠、キーエンス [08:36](株探ニュース)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUW41Uk9uTXhKNXVmSU9wbjdwb0RqWFpoRXFyWnRqdlRmMmZIbFZvR1dmVXRaU0pYV2ZvUVJNQThCbUloMmF5bFVxV2xYa0haeU51Tnk0cWh3UkkyV3NmSXRqUGd6cUticTFDOXJLanJTbmdzQlJCdkpXWTZXekVHVnRqMlBBMUk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-02T23:51:33+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "寄前【成行注文】買い越しランキング 日立、伊藤忠、キーエンス [08:36](株探ニュース) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "a4fe184c5b5320ac",
+      "title": "バフェットが惚れ込んだ伊藤忠･岡藤CEOが描く成長戦略､非資源で頂点も｢資源やらなあかん｣",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Kc3pyZ0RfbFpWcGl0UFc4MDN3UzliSnhsVVNVZlNqaWM0bDJucXZnY3l5Z0dkRHRRS0ZmajQtdmZCUDVkenlTQlF2bl9rQm9idHM4Ny1mdk5EclFWVnhIWUhJY1BjNldMV0VETUs4YmdQWkRWR2hj?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-02T23:04:25+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "資源"
+      ],
+      "summary": "バフェットが惚れ込んだ伊藤忠･岡藤CEOが描く成長戦略､非資源で頂点も｢資源やらなあかん｣ Bloomberg.com",
+      "source_count": 1
+    },
+    {
+      "id": "ad10a1725df60fa0",
+      "title": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9LeHpxRTNMNUZZeUFXdGJZWGFNSHJ2VHlZUnNnVXgyS2g2RTNCa1BOY20wVU9Ld1J4UENPNlk0T28wWjlXRWhUTjJSV0g4UE9CdDhhSUNhUQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-02T20:57:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」 TBS NEWS DIG",
+      "source_count": 1
+    },
+    {
+      "id": "aa23bfc79b44341f",
+      "title": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」（TBS NEWS DIG Powered by JNN）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmbW9GdGdnMUF0UVE4WFk4SkFZdHA3RjJPMDRJT0ZTMTVKTm5hcWhUZnVSOUxtWHUtTGRjSlJlYzhaLWs0MUdvTFFkVC12UXJSeEFmTzhkdkNlYmxDSkwyZDZuLUJTRDR0LUVTOS1MZFMtWnJKQ2ZHTUxPd3Voc1k?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-02T20:54:36+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
       "id": "bbb23c91d17fcca2",
       "title": "3年連続でCDPトリプルAリスト企業に選定",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRVNhall4YjJETVdUNXFIX3Jod1M3c3FZUS1JMXg1aDBYdHlzZGVvWVZqQ3IyMVpjZzdJWWFvZVhGNm5qRWU5YVh2Y2ZyeEMxMi1OU0JKT0ZJNnNqS0RaTG1XX1VJUWItZkpqQ1FMaWlCWWs5MlE?oc=5",
@@ -103,6 +193,21 @@
       ],
       "tags": [],
       "summary": "3年連続でCDPトリプルAリスト企業に選定 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "8f2758672d314a76",
+      "title": "東京建物、JLFの運用会社に30％出資 三井住友信託銀行とケネディクスの全株を取得へ（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qckZlckFqd2JPb2FPWXJfcElKbzE2NU9rSE5JZUdOQTdmekUxT21HVkswWkxKYkhqZ1VDM2RUMkdROVp5Rkl3SzZSRno0TEtYWnZGVmxjVGU4NHVpeWJoSzljT2xONEQ2cEl2SGN0SEx4RDdoUGdWWm5wMjZLNlE?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-02T11:05:06+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "東京建物、JLFの運用会社に30％出資 三井住友信託銀行とケネディクスの全株を取得へ（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -273,6 +378,22 @@
         "投資"
       ],
       "summary": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く Reuters",
+      "source_count": 1
+    },
+    {
+      "id": "bd4fad49ee70a705",
+      "title": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く | ロイター",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQ0VDam9mc29mbjBrVEtUb3JETThCZWJZaEV5ZEU1RzhJajd6S1Myb0NET3pmaUNNQWIzeUJrQjkySVFtYWtqdnJFMjB1LWFtU0tWSzlPX2dZZzB5VHBXT1h3LXB4SmJsTVk3TWwzUkVodDFEakZpYlRJRFQ2WGppN3BEZnB2dw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-02T03:08:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "アングル：バフェット氏の総合商社投資、日本株の起爆剤に 世界屈指の上昇導く | ロイター Reuters",
       "source_count": 1
     },
     {
@@ -512,6 +633,19 @@
       ],
       "tags": [],
       "summary": "三菱商事の研修費70万円は高いのか――日本企業の人材育成に欠けている視点（note） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "8f71d22d381e30ef",
+      "title": "子ども靴の「IFME」、サブブランド「ifme CALIN（イフミーカラン）」として初めてのブランドサイトを2026年12月1日より公開",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Ca01TcFQwSEF2VUwwUkdFWUNFYm40c0VfSFRvTkNWbXpmWkFyejB5YkdIUTVEYlIyOVk4UHYtTzlPeXJnQnZtMWFidmtHNTJXMFBsVTVQdkczYjBuWWR6Qkl1Rm1XVmxvWnc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-01T05:00:17+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "子ども靴の「IFME」、サブブランド「ifme CALIN（イフミーカラン）」として初めてのブランドサイトを2026年12月1日より公開 PR TIMES",
       "source_count": 1
     },
     {
@@ -2894,6 +3028,19 @@
       ],
       "tags": [],
       "summary": "シーホース三河、2026-27シーズン 岡崎・豊田開催試合のチケット販売概要を決定 Infoseek",
+      "source_count": 1
+    },
+    {
+      "id": "240a017e5f2b4d91",
+      "title": "「(仮称)広島市中区銀山町ホテル計画」着工 広島市の中心エリアに全286室のホテルを開発｜ニュースリリース",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45RGRZTWlua0lRX095bGRicGhXcWxkOTAzOXRkRnlVcWZqT3RrYlNJM3FOQ04ySUtXNm0wNFRKSjMyUFFyRFpuZEpSWm9WMHFVaXRuY3VwODVzY1QwdC1J?oc=5",
+      "source": "東急不動産",
+      "published": "2026-11-24T08:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "「(仮称)広島市中区銀山町ホテル計画」着工 広島市の中心エリアに全286室のホテルを開発｜ニュースリリース 東急不動産",
       "source_count": 1
     },
     {
@@ -8626,156 +8773,6 @@
         "決算"
       ],
       "summary": "長瀬産業(株)【8012】：決算情報 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "df8ae362c0ba54f4",
-      "title": "長瀬産業[8012]：2027年3月期 第2四半期決算説明資料 2026年11月6日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWZUpxTi1pWm53MGJ6Q1pPQXota2ctSUc1YlQwTDBnMHl1Y21kU3J1akZkbW5MM0lWcktfT3JkOFBwMU9DdExHNEZtM3NvZ3RUbTRkWTBYclZmclVEeWcycGR3X2ZaV1lNenc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "長瀬産業[8012]：2027年3月期 第2四半期決算説明資料 2026年11月6日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "00adbdf6b038bd2e",
-      "title": "JFE商事、子会社のJFE商事鉄鋼建材とJFE商事鋼管管材を統合 社名を「JFE商事スチールクロス」に変更",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5oQXp2dUM3UURGbUVQZXphUHRsMU1uTF9PN1JPQ0RnalF4UUNfQmxUUDZUSHNjMFUtRFNQbUxzaWJNLXBTOF9waFdTN1Q?oc=5",
-      "source": "マールオンライン",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事、子会社のJFE商事鉄鋼建材とJFE商事鋼管管材を統合 社名を「JFE商事スチールクロス」に変更 マールオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "479c117133d27ded",
-      "title": "JFE商事鉄鋼建材、建材用カラー鋼板・亜鉛めっき鋼板加工販売の津熊鋼建を買収 株式80%以上を取得へ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5WQU1DU1kyUGNsaXJwTzJvM0VyOWFFUkEtWXlLM1VlcE9WeXhURk5MYXJBWEw1VW5TMFNtS3owdDZxODJ6Vk5BTUdDZG0zYy0ycnZ5M1ZRdE12d28tNnc?oc=5",
-      "source": "マールオンライン",
-      "published": "2026-11-06T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "M&A",
-        "投資"
-      ],
-      "summary": "JFE商事鉄鋼建材、建材用カラー鋼板・亜鉛めっき鋼板加工販売の津熊鋼建を買収 株式80%以上を取得へ マールオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "818bf00c1afba9e9",
-      "title": "株式会社シグマクシス・ホールディングスとの資本・業務提携について",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94ajFzMlFHblJ3TGdtSHVlQmRLRDg0WWN1SXJiOUEteGoyTXItZmdlQWlVYjVKb3dIUmpGcnRQTWdDYmZ4eVJTTU91WVJzZEh6MDNqUkhKakRTbWxncWQ0Q05Db0lyUQ?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-06T07:39:27+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "株式会社シグマクシス・ホールディングスとの資本・業務提携について 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "bdc7d88433952f0e",
-      "title": "長瀬産、自社株買いの実施を発表(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU3lQcm1fdGo4cEZET3V1UHAwM2tabHc2QzZRWVBWbDg5OS11Vmxnc1A3a042LV9OUWZuYXFDRzczckVyWVU1ckJNUFdMQUowTWpIRXliTDRYalhVVkROdWJpZ0hCRlJQdjVHZDQ2OHJuUkpZN1liV25Rbm5xLTQtRWs3NDBia00?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T06:31:24+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "長瀬産、自社株買いの実施を発表(株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "c5aad96eed7cb248",
-      "title": "【決算速報】長瀬産、今期経常を29％上方修正・最高益予想を上乗せ、配当も3円増額(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYnFGUzFHVDNCUWh1WHJrWm9HYU5oWk5mX2ZoeUtQZ1VoMkU3X0pSUFZHY0tpc3NpazI1ZlBwNkFUYWd5M0RZVnNXeTBGOTJIWGdfYWhjcVBNN2daam9KU1lqX3BqQXZHZEtIU29ibTlwRW53UmNnZmVLb1hjTzRrZFBIRlVVcm8?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T06:31:22+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "【決算速報】長瀬産、今期経常を29％上方修正・最高益予想を上乗せ、配当も3円増額(株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2c427a2df3b4422a",
-      "title": "28卒就職人気ランキング、伊藤忠が圧倒的な強さ 東宝、任天堂、カドカワ…アニメゲーム企業人気も健在（オタク総研）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE96ZDhYWXVtemJIMnVuUlZIUWU2a2ZZNEFqc25zYnZyYWMyM1RLRm9UdnhNaWE2UjM4c0FUY1M2LUNFRUpxUlhOU3VCUFJQVDd3clRYR0xSZ1NNaWg1Qzl2QlFaWWJlR0Z2YnpOMjBQZUJsekxGdFdxaXRtbjdwdUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-06T06:31:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "28卒就職人気ランキング、伊藤忠が圧倒的な強さ 東宝、任天堂、カドカワ…アニメゲーム企業人気も健在（オタク総研） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3a975691400b4065",
-      "title": "決算速報＞長瀬産、２７年３月期第２四半期決算は純利益２．２倍(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQN01VcnN4bnFmZXNYYkxKRUsxVzlmQXdjWFBDdU16eXZyalBTeUxZMDFoWFhkZHpxUVpocWFWSWN4MWcxV0loVVEwZGlFVS1VRzhXN0Z2aFRDZnhmWktjWjd3Z3BJSWZ0bEZlcXBDMHpJVmtGc2c0YklFRldPR3Q5dVJCY0dSMEk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-06T06:30:33+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "決算速報＞長瀬産、２７年３月期第２四半期決算は純利益２．２倍(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "5cff8d70e4951b5c",
-      "title": "長瀬産、今期経常を29％上方修正・最高益予想を上乗せ、配当も3円増額",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VZUpUVVFiX2NUQWhkTXJsbkJWZmljeUlNWjZxandpYk13bzlvc05vRy1mTzNmbERoejhLc0RxbG56Z1pvV3ViRUJYWjd5MWhiZkE?oc=5",
-      "source": "株探",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "長瀬産、今期経常を29％上方修正・最高益予想を上乗せ、配当も3円増額 株探",
-      "source_count": 1
-    },
-    {
-      "id": "07bf4975c0f261cc",
-      "title": "長瀬産業[8012]：2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） 2026年11月6日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQc2NnclA1NW5yejc2dTFSWG1weG1GSzVIbEZtUFFPV1ViQXowOEpKaGdnY3FzQ2NCWEdNSGFlbklBRlVNQ1hoQ0d2bmo0UjZwemY3M2EzT0FPZk1Mdm9aT2dpZzBqV2dXcGc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T06:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "長瀬産業[8012]：2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（連結） 2026年11月6日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     }
   ]
