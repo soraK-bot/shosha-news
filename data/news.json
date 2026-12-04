@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T21:19:05.244010+00:00",
+  "updated_at": "2026-12-04T03:53:13.403613+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,224 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "65695e69bb8991f5",
+      "title": "沢井製薬、開発センターの電力約12%を再エネに - 丸紅新電力とPPA契約",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SQXZNWmxvdXB0U28yOXp3cUZfT09FTkFZWF9wZHNQYktKQ1k4MkFlQXVPYWxaSG1Mb0szU0RNcWYwZTdCcm9KTzBKTXFuNGJDREpVSlpuZWNrR0QxWm1nZGUzS2oxUTJtRGE4U0RibnJqMjJkNG1j0gF8QVVfeXFMTVQ0NDVaMXVvajhFNmpmM0lPME1FWDY0dGpjVTRkSlB2N3IyS0dpbnFUd3VHSkdQVWNkQ2x6V3YwX3JEWWk3eHFheFZ3N0VUUG9jbkkxbUhHMFRJRFRkTWZqRmVtak1QOFdVTWJtY2lQOGhzd2hnUkxxeWlrRA?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-04T03:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "沢井製薬、開発センターの電力約12%を再エネに - 丸紅新電力とPPA契約 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "dff10434a8fe94c9",
+      "title": "前場コメント No.8 キオクシアＨＤ、三菱商、ニフコ、ディスコ、ふくおか、ビタブリット(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVjNEdkR4TFZadUxibUhVWlMxMUlrZXdqeF9pR1h2REJnR2NzcElsai1UMjVnQmp4X1FZdVp1ME50ZEtNWkU5dmpCa3JjLTdqaEtnS3o5ODRCY08zSkhEWWlzVDdPNDZQdWVOSXFvdjZISzV2SXVYUm9HckFtWW5MMWEyVk1FejA?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T02:31:05+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "前場コメント No.8 キオクシアＨＤ、三菱商、ニフコ、ディスコ、ふくおか、ビタブリット(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "7cbf3cf88052e728",
+      "title": "【アナリスト評価】三井物産、レーティング強気を継続、目標株価8,200円に引下げ（日系大手証券）(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjltSktScjlkWWt6dVhnY1ktcmF5WHdYcU13eUw3UGJxWllrYURCa2VSN3JJUFBCOWhVNTdLcDFnYU15dlNwYlpwWmUyYkJwS09odkJaeVZHRlN2bUJMOWJwRXdVczZIR1llNWdnYjdtbkhCYlVSdW9JWXBqaUp2cWxfaDNVMlk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T02:08:24+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "【アナリスト評価】三井物産、レーティング強気を継続、目標株価8,200円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "62332d90b1e339d0",
+      "title": "【アナリスト評価】丸紅、レーティングやや強気を据置き、目標株価6,000円に引下げ（日系大手証券）(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRWSkxuWFdTZWMzZWd2RkNrLS05TDZXS3ZyOUd6VWxETU5PWFlzUUlWWmt0UU1uX2MxUFJfRllCbW5hRnpBXzFoTkdRdGZnZlc0alhzVHMwRzZQdHhqOG1GR0xIX1UyUmhoZ1U2a3h0UThQV3lQMzZkY0ltX3VnUVZUM3dWbUU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T02:08:20+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【アナリスト評価】丸紅、レーティングやや強気を据置き、目標株価6,000円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "e81839c8891994ec",
+      "title": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価3,300円に引上げ（日系大手証券）(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNnFLYzNvejFvSnM0YzFJZHRwRXpBOWVWQ3dBbkQzeTR5eTVKbEoyUkptcmhMeEdyeXo0d3l0VjIwSnZhQk9QVC1yTmw4dVhIZldfcEhuMjlXZ3FBRWpxRG9NdWhqcnE1cm9oOUh1MVJieVI3YzY4eGd3ZG9BbkxfcE0tMVhOX3M?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T02:08:16+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価3,300円に引上げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "ef1c8270d0090080",
+      "title": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結",
+      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lTjBYcVhHYldncnh4MHhLUnlDWVYwVlg3dnN6TE5DTm1LajVPV215OUk2VGxEczFKWnN1bnZ1UTN0amc?oc=5",
+      "source": "Digital PR Platform",
+      "published": "2026-12-04T02:00:19+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結 Digital PR Platform",
+      "source_count": 1
+    },
+    {
+      "id": "fd1b9a8a5f9c794b",
+      "title": "三菱商事－大和が投資判断引き上げ 株主還元改善の姿勢などを評価〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVpDTGVzOUw2ZFhwcHltNXVSUFlIQWs5NUZSWWE2UktVYTROOWNDdERZTXlxVnZCb3VzQWFNRHlSbmNtcF9aREZPaGZEMXFrWUVvQnl1cjc2TVlqd1NlemtQTmdIUWtmTmZfanpOV1AzV1BKdHptUzRWSXZ4VlJhci1IWjg3WVk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T01:01:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三菱商事－大和が投資判断引き上げ 株主還元改善の姿勢などを評価〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "64b2ac214950b0cd",
+      "title": "三井住友信託銀行株式会社と三井住友トラスト・アセットマネジメント株式会社他1者が長瀬産業株式会社＜8012＞株式の変更報告書を提出",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFBwb3lzVmZISE5zNkxUTlJSaFllRGstNUdDbXVhNTUyNG5QS0E2TjVJbFFtck5nMHNXdVlHZHAwMTdSOWxPZ2xveHZYRkNUUjY1c0N0ZVBpSTNSdUl6NGpkWUZGX1JuRjJTYXkwanlibk81ZVZ2TFhxQ2xFRmlIWVRRMTVYLWJJQ3fSAYoBQVVfeXFMTzBQcG95c1ZmSEhOczZMVE5SUmhZZURrLTVHQ211YTU1MjRuUEtBNk41SWxRbXJOZzBzV3VZR2RwMDE3UjlsT2dsb3h2WEZDVFI2NXNDdGVQaUkzUnVJejRqZFlGRl9SbkYyU2F5MGp5Ym5PNWVWdkxYcUNsRUZpSFlUUTE1WC1iSUN3?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-04T00:40:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "三井住友信託銀行株式会社と三井住友トラスト・アセットマネジメント株式会社他1者が長瀬産業株式会社＜8012＞株式の変更報告書を提出 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "e51c98a9e0784e46",
+      "title": "三井物産の事業投資と資本配分アジア医療・タンパク質への出資史",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczNtbVhJVkdMWU40dld4bmtRSnBnWWlJVEVMRDVYc25mUVNEeVZWRkV4THBDUmdFUjF3V1NxaFAtYlZQdi1CS2g2Ri1BVjkxeUhqdXV3cGdHX2JlVVlFRVR1RWRtS0NXVXRyMWRSMVJRS25rT0RTc1pUUXdRYW5IU3l5UGlxLUE?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "summary": "三井物産の事業投資と資本配分アジア医療・タンパク質への出資史 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "f949b2e1731c47da",
+      "title": "住友商事の事業再編・M&A軌跡メディア・デジタル統合と不採算資産の入替",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1FCNTZzWkNTYXJlWVFwWHR5TzhrdnVyVmJsSVk2T04zM3pqUmViSjhpdWRLa2hULXhTUnJJcGRoUmVjekVFSThwQU1LZjRfa1ZqV2p0Mk1WYmFva2pLSDEzaUxlU01fc3FDMldRT3FyelpKTHI0QU1wbjNDaHJZaw?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "住友商事の事業再編・M&A軌跡メディア・デジタル統合と不採算資産の入替 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "46c73a38b9219b7a",
+      "title": "丸紅のM&A・成長投資史消費者向けブランド出資とグループPEファンドの活用",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0lPSDhKWWliZWpfbWFXMWF2Y2lUWFc0VjRwNDJiN1ZoVnZFN0lWWHU5N0dyRFNVSmI2TDdmSnRHd2RwYU1kc3dJU1NSZUpTM1hpMHJudElxTlI4MlRhSl82YmZiblk5M3VjdHRmbTF5dGQ0b2d5WWdsMGUzOVFNYnJHaw?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "丸紅のM&A・成長投資史消費者向けブランド出資とグループPEファンドの活用 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "216d0fdaf788eb39",
+      "title": "総合商社系CVC(ITV・丸紅ベンチャーズ等)の投資モデル 海外先端技術の探索と本体提携への接続",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSXR4VU1FQVVvdm1MMWE0Mmota2RLc1E1dW9xdVdySm5QRWNibDFPV1lLa3RsY0Y4TnlJQjZSdHpieGo3RmthemRlSjh4ajNNeXBKZi0xRnlndG5FN1ltU0luZk0za21CZlhlc3ZCcnZ5aDZZUEwzSWMwWmpEVmRIRzBFTQ?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "総合商社系CVC(ITV・丸紅ベンチャーズ等)の投資モデル 海外先端技術の探索と本体提携への接続 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "cac12633abcdf2eb",
+      "title": "豊田通商の再エネ・モビリティ再編史ユーラス完全子会社化と資産入替",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnFCVE1FMG1tQXFkZGdfdGJLQVlIRmUtTGlQcVBJMWJvbDlNZTdubUxzQUszN3IzTDJ2Vk5kak5EWFhwbHhXcGZsQk16VDg5TW9yMF8zRkNSTUNVQkxfNXVpZ01aX0s3cG9mUFNkSHptYmVjRmF5YzF2RlhVUVZLZVR3?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "M&A",
+        "脱炭素"
+      ],
+      "summary": "豊田通商の再エネ・モビリティ再編史ユーラス完全子会社化と資産入替 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "418ae23fba531edc",
+      "title": "専門商社大手のM&A方針転換稲畑産業・兼松エレクトロニクスに見るマジョリティ取得",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0FZbTgxRjdTODhmNjJmZktCTEt0ZXlhYUZIdUVIcTB3RDEyOUlxbVNJc2RHMEtZWkp4X1NkTFZHVThXSDJOaWxQdVZhYUwtTm5STXZzVnJFYjFnZkROQWtyWkhKaTBBZjlWVEpMaktyQmZabFRMNTRsYk5lYWdOZw?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "kanematsu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "専門商社大手のM&A方針転換稲畑産業・兼松エレクトロニクスに見るマジョリティ取得 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "9f6eaee7e4ba7a7e",
+      "title": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vei1ZVzN5elVuanZmaDBRWGVNblRNcWJjQkN0MWhLMTc5bnRTLTdzZlk4Z1JJbWxPOV84QW9hQ1VUYlhfXzROZTdEdlE4T2taUndnXzN2Q0ttWGkyU25xWGFiYk1HX3RGbG1wRDA0ZWJWLUdYekgxUXBRZlk?oc=5",
+      "source": "estie",
+      "published": "2026-12-03T21:11:08+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら estie",
+      "source_count": 1
+    },
     {
       "id": "1e65c8c7a7745326",
       "title": "伊藤忠がマレーシア企業買収、ＤＸ支援体制強化",
@@ -369,6 +587,23 @@
       ],
       "tags": [],
       "summary": "28卒就職ブランド、伊藤忠商事5年連続首位…金融も躍進 リセマム",
+      "source_count": 1
+    },
+    {
+      "id": "575cea53f11b3d8f",
+      "title": "伊藤忠商事のTOB・資本業務提携史生活消費・ITを束ねる段階出資と親子解消",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWjFVOTdlWFpXSW1kOV9teFdoTnE4TWZuLWUwZElLcmhYTmxyVERIX3FmcGxSOWJZd1BVWkdLblJBd0pxdFZkbVR3SW9QR2dCaFhOT3Z3b3A5TGJxSTYweUkyR1p1d0NWakxCeXV4QWE4S3c1M3pjc1lfUTNxYldiMFcwbUx2UQ?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-03T00:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "M&A",
+        "投資",
+        "提携"
+      ],
+      "summary": "伊藤忠商事のTOB・資本業務提携史生活消費・ITを束ねる段階出資と親子解消 RAXUS INC.",
       "source_count": 1
     },
     {
@@ -8536,252 +8771,6 @@
       ],
       "tags": [],
       "summary": "【28卒就職人気企業ランキング】男女別/伊藤忠が男性トップ返り咲き、女性も初の1位。大手電機メーカーの男性人気復活。女性トップ10は「マスコミ」が4社占める | 株式会社学情のプレスリリース PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "468bbad31519977c",
-      "title": "長瀬産業－急騰 通期営業益を上方修正 上期は72％増 増配も発表〔DZH 個別株情報〕(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZUI0REo5a0VkMzRDNVBpMkZ5TE8wVDRNTGRJcFlNX0kzajFzd1hqMWNVSWE2UzMyWXlOMDRyZUM2SDlIUXF0RlhjREo0TkFqell2NUxXeXRjMDlZWWw2WUxjbno5UEUxMks3YUwxeEd3RVk1ajZVTlpnbUdYRWE3UlAxNmZBVXM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T00:33:38+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "長瀬産業－急騰 通期営業益を上方修正 上期は72％増 増配も発表〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "ec578f93ca3d1988",
-      "title": "話題株先取り【寄り付き】（2）：八十二長野、ライオン、長瀬産など(株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQdGg1RHlqaFo0enVMckRNdlFOUW5MTG12cUlBOVk5cGZqUXNDZWNnQU13UDhYVHFESm1HY1R1aHdEMVZKUWpmMmJxc2hxQ05QUDV1TjNLRDY3Q3RIVzR4YjJuYXlqRkFBdHpSd3J5Y2pVS0FfelB5clo1RVZvM0FMRENsR19qV1k?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T00:22:57+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "話題株先取り【寄り付き】（2）：八十二長野、ライオン、長瀬産など(株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "6220048ca14a1799",
-      "title": "長瀬産業－急騰 350万株・30億円を上限に自社株買い 割合0.86％(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQmtqbUxNUDV6V3gzeUJhV2pCX2VWTkhJUU5GX2RYb2hOdUpiQ3c4MTRzVGVnVHpjb01YN1BKd2pUVVE3Y0xJcGgyZjRVd1gyclZIbTBmbG5JeDBrYXk5REJlTllhVGl3UkpFaWRacHlTNXZoM01ZU21uYW0xWnBBcHNqWm12ck0?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T00:10:03+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "長瀬産業－急騰 350万株・30億円を上限に自社株買い 割合0.86％(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "5d2828d31a8aeccc",
-      "title": "米中間選挙で日経平均はどう動く？ 億超え投資家が「キオクシア・三菱商事・三菱UFJ」に注目するワケ（SPA!）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4tOG1kZE5YbV9rclFOUWRxXzh4M0dFVzNZMVkycEtYSmQwQ09JQUNyUW5sVGl1Ym1TdzFSUE1PUDgtT1hBMDZfRVFNWkZDRHMtY2syTmlRYVByZmFZOU5UbTAtVGRyTi04UmJISHdleGk3VHg4WlFzVEZzb3FjX3M?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-09T00:02:35+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "米中間選挙で日経平均はどう動く？ 億超え投資家が「キオクシア・三菱商事・三菱UFJ」に注目するワケ（SPA!） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "7ee8fb2412e60ec6",
-      "title": "｜TVCM｜ 「商人は水であれ 世界中の心を満たすまで」篇",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1UZG9oR3pQTmNtbFNNdmdkOVhlR3NBeW82LWJPZUwzVWdjcldMM2h2TlE4TGg5U2M1MlpRTnM3VjFrUG54akowR2piUV9hbk9icnRaeXNDSjNRZEx6azFpVUFaSWtQdUdyUUlBU2hBTDdUR3A4cEE?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-09T00:02:05+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "｜TVCM｜ 「商人は水であれ 世界中の心を満たすまで」篇 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "dff4435fc107cbf9",
-      "title": "米中間選挙で日経平均はどう動く？ 億超え投資家が「キオクシア・三菱商事・三菱UFJ」に注目するワケ",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83Y09IQUxJTkRzQTlrWmsya2xvSzZQUUJnOUV4bk9keFY3V1pMVzExc1hIV1Y0WVNWOWxlUlpEb1ZzekE?oc=5",
-      "source": "日刊SPA!",
-      "published": "2026-11-08T23:50:40+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "米中間選挙で日経平均はどう動く？ 億超え投資家が「キオクシア・三菱商事・三菱UFJ」に注目するワケ 日刊SPA!",
-      "source_count": 1
-    },
-    {
-      "id": "6291034095f404fc",
-      "title": "総合商社5社がそろって増益､過去最高益も続出…資源高と事業改革が追い風も景気後退に耐える｢本当の稼ぐ力｣が焦点",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5Pa2VYRndvVzJMNkR6b0FoZVFnMzlKMkNNVG93UEJpRlB0Y21XMVBPcG5QamVMaWpzRXd4SzFtUFQzcTVhT1U4QTRwUllKUjZGYnFjWnhtWFlrbkpMdkpz?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-08T23:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "業績予想",
-        "決算",
-        "資源"
-      ],
-      "summary": "総合商社5社がそろって増益､過去最高益も続出…資源高と事業改革が追い風も景気後退に耐える｢本当の稼ぐ力｣が焦点 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "4dfe7b9b35352f47",
-      "title": "三井物産、銅の供給力強化 鉱山拡張、新規権益検討も オフテイク権拡大進展",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9lakxkSk9kWk5vRkx6b3lqd2hnZ21YRmZHdEtZUkFELU94QkU3NUFLSEY1VnV6dlQxa0Nlem90VUtsaTdjX3BqTWNfbW0yZEIxSWNvYUdyMnRGci1FX0lZamxn?oc=5",
-      "source": "WEB産業新聞",
-      "published": "2026-11-08T20:58:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "資源"
-      ],
-      "summary": "三井物産、銅の供給力強化 鉱山拡張、新規権益検討も オフテイク権拡大進展 WEB産業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "bea9dd32971c78c2",
-      "title": "【真相解説】五大商社が今年、「過去最高益」を連発している",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5xOHJqWlhlMGFTV0NkT0FmdTNrY09yNTJ4Uk9Mc24weDhfNGQwemlXVFFNLVYzSExMRWNxUEx2S3J5RVdNLTNUT2hPZjdUaUJxcVFn?oc=5",
-      "source": "NewsPicks",
-      "published": "2026-11-08T20:30:02+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi",
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [
-        "業績予想"
-      ],
-      "summary": "【真相解説】五大商社が今年、「過去最高益」を連発している NewsPicks",
-      "source_count": 1
-    },
-    {
-      "id": "4ef9939ba72a73e5",
-      "title": "来るぞ！ゴンドワナ：インタビュー「アフリカとインドと南米の3地域連携で成長力を取り込む」今井斗志光・豊田通商社長",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPNnkxSHJBZVd5Nk84RC1DVW5sNlNJNngzMHZyalpwZExIS0xIZmJ2bWFTc2hPVGdKVWVaRnhlc0V2Vkh4TTE5MFpUSzU0aWRGTmpVQjAzN2ZsbWUwdjhEWW81bkp2ZDZITDdIc0UyU1VoNzN4OFBvMFE4cFZHWnM?oc=5",
-      "source": "週刊エコノミスト Online",
-      "published": "2026-11-08T20:04:50+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "人事",
-        "提携",
-        "海外"
-      ],
-      "summary": "来るぞ！ゴンドワナ：インタビュー「アフリカとインドと南米の3地域連携で成長力を取り込む」今井斗志光・豊田通商社長 週刊エコノミスト Online",
-      "source_count": 1
-    },
-    {
-      "id": "6f012e742e63300d",
-      "title": "長瀬産業、香港にアジア統括会社を設立",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1ODZ3Qnh1U0hJQ1N2Ti1NajJ1NWtCOUZzWmdGM1E3Ry1HWDZ5OVYtVE1tdFd4Z0FIYmxyS1lYNloxV0twUFQ0N3BsZkNsdXhmSUVN?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-11-08T20:01:29+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "長瀬産業、香港にアジア統括会社を設立 化学工業日報 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "8d0a7d3811934725",
-      "title": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOFBpNlhJaExPRzlET2NoWjNZbTdvbXl6NHlWaUd4UHNPaWgtV1ZfWE5pSlh5WDFVamxRcXkwMDg5aE1pNEpWbWFXZHZEQS1iVUZmQThDRlB0R2ZiU1E?oc=5",
-      "source": "日刊鉄鋼新聞 Japan Metal Daily",
-      "published": "2026-11-08T20:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足 日刊鉄鋼新聞 Japan Metal Daily",
-      "source_count": 1
-    },
-    {
-      "id": "d8dfe3d91796ba47",
-      "title": "リーガルコーポレーション、「REGAL」のオリジナルソール「EARTH GRIP by MILVASTA」が2026年度グッドデザイン賞を受賞 ーー日進ゴム、伊藤忠商事との共同開発。多様な路面環境への対応を評価",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5LczVhVGNpMEY5MmszU3ZBNHc4TUxTSklVako5UjlMRW1tS19GbGFwX0pOeHN5Q1l0eFk3MnBvYTRVWktRdHAycUdnSQ?oc=5",
-      "source": "シューズポストオンライン",
-      "published": "2026-11-07T07:02:15+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "サステナ",
-        "提携"
-      ],
-      "summary": "リーガルコーポレーション、「REGAL」のオリジナルソール「EARTH GRIP by MILVASTA」が2026年度グッドデザイン賞を受賞 ーー日進ゴム、伊藤忠商事との共同開発。多様な路面環境への対応を評価 シューズポストオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "3892bf7858939de4",
-      "title": "アフリカ芸術家を表彰 豊田通商 ：地域ニュース",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43b1NuZHd2X2JfeXpGSDRXT3JHM3FFS1RsUk9TVnFtd3dqLUJ4eldUTFRkbjZaenBtTW8xa2RXSzRnS2hLWHJPdng5STZwTEJheGtqSFkzaHAzSC14UE84TDVYRHRYZjFaT1dqQ1cyMzk?oc=5",
-      "source": "読売新聞",
-      "published": "2026-11-06T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "アフリカ芸術家を表彰 豊田通商 ：地域ニュース 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "9c74bae92a0559ce",
-      "title": "ロシア事業、日本企業65社が継続 撤退には巨額損失伴う事例も",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1CdURlTDFFUVdHMjNsbE9YZFZ0b2ZxQ3VwbnN5bEpONnV3cDdsaXJrSWdwMU9CTU5NUy1GemUyT2UxWHRMQlFYR0FrcHRhNHZaMDZPNlk4VHRPZlVIbGw3aGExN0xFMlhQaEY0RA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T17:00:00+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "ロシア事業、日本企業65社が継続 撤退には巨額損失伴う事例も 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "77c1d62215906b41",
-      "title": "伊藤忠商事、コンサルのシグマクシスに追加出資 52億円で持ち分法化",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PR1FldjdJUVdWRUhEMzBfXzdZWktnUm13alJuNDQ0UlBLb09xakowTnp6MHRVSlpYQWxMVjdYbE9wbjI5Q2tRcElJWHFTekN3NmlCNVMxbFlSTkU1ekpzTDlSLTc5MWV4allJQQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-06T11:33:18+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "伊藤忠商事、コンサルのシグマクシスに追加出資 52億円で持ち分法化 日本経済新聞",
       "source_count": 1
     }
   ]
