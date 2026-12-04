@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:53:13.403613+00:00",
+  "updated_at": "2026-12-04T10:54:11.307124+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,89 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "646166e48094a8d1",
+      "title": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVg1Z3NYUVktNnlHTzBUaU43MjhmQzJMVklZYVVtX2l2MGlBcVpCb3FBcUQ5cC1yRjAtRDQtQjV1c0thSFYzX2I2ckMtTW9wanRqMElqRVlJWlptT21zbWxrejJFRktFODBaZ1BfRzdWcTJhVi1JWFg2cTZUcnVWZnU0aTg5R2RTYV94WmZ3?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T09:24:47+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "資源"
+      ],
+      "summary": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩 Bloomberg.com",
+      "source_count": 1
+    },
+    {
+      "id": "6b10674918ed28b1",
+      "title": "カナダからのバイオメタンの輸入について",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5eHJkQ0I0d0E4Q2FOTzVsMjRkU3BuOHV1LVBoWHV5NVA3cm9FV2ZrWXpHTnRFV1F5OUJqWmwzYkVxdl9MNVMzQjJXZ09JM3h1dzlIYVpJaF94eEFJNG4tU0lrcmhKQW5OcTYyb1BaRnVNNDR3X2JnTg?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-04T08:21:19+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "カナダからのバイオメタンの輸入について ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "546065dc19af83ba",
+      "title": "住友商事系CVC、倉庫シェアリングなど手掛けるsoucoに出資",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4za25Zcmc2YndiRHVlcmJ6Yk1MT2ZKbWxJMk5nQ1lXcWhiMnB0R0w3QWNKLXl3TlV1dXhfendfQVVlZ0xzWVFaNFZydw?oc=5",
+      "source": "LOGI-BIZ online",
+      "published": "2026-12-04T07:09:24+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "住友商事系CVC、倉庫シェアリングなど手掛けるsoucoに出資 LOGI-BIZ online",
+      "source_count": 1
+    },
+    {
+      "id": "54c4ffb2b6d950f7",
+      "title": "三菱商、大和証が「１」に格上げ(ウエルスアドバイザー)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnNRdDA5THVuRElNLWtZT3dJbzJwYmpuVGZ6ZVN6M3MzQklRYkZSNjFNZHlSMGNWdjNqS29jcng5SS14Nm8xNjdhN0pPNkExR2NMX2phRXdXTjhJOThHczkzNzQ3UDBPZC1wVk80dTJsTjl6M1dpdDdTOVZHUi04aXg1bWtMSkE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T05:05:44+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商、大和証が「１」に格上げ(ウエルスアドバイザー) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "868ee68d1c1a7425",
+      "title": "【アナリスト評価】三菱商事、レーティング強気に引上げ、目標株価7,900円に引上げ（日系大手証券）(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ253X1JvX1VVa1ZYdm9JMGQ3Nzk0VlM1anVsMm92WmY4Z2JpQ0hrbkZuOHRxTFJfTDQwQ2hJaW44c0FscnVuWnQ0TlpZcVJGZnVOQWJPVTY1dVViY1hXbFVrMGNjeU94cHV0ZG1KeEUxeXRKaDBfQmJDZHpWMUlJUG5QN05POUE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T05:05:20+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "【アナリスト評価】三菱商事、レーティング強気に引上げ、目標株価7,900円に引上げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "aaa3d701f04edaf9",
+      "title": "【アナリスト評価】豊田通商、レーティング中立を据置き、目標株価7,000円に引下げ（日系大手証券）(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFVZVW5SZkM5TVQtZHFPMmNkV0lmWGtEYmNobzU5bjZuSUN1cWtubU1rVDhmVm92Nkt5QlExV1J1RGszX3hqQmVIMWVNa3ZmVFZkaGRrY28xVXZrS0FLSWx6UGVfcGtOaXhfdWd2TmExYzJzeWlSU0RSazFBWUtuekl0Vzg3dkE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T05:05:14+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "【アナリスト評価】豊田通商、レーティング中立を据置き、目標株価7,000円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
     {
       "id": "65695e69bb8991f5",
       "title": "沢井製薬、開発センターの電力約12%を再エネに - 丸紅新電力とPPA契約",
@@ -298,6 +381,21 @@
       "source_count": 1
     },
     {
+      "id": "f8f7c1e686a97825",
+      "title": "日本KFCのカーライルTOB(1株6,500円)と上場廃止 筆頭株主・三菱商事35%売却の資本リサイクリン",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMi1EekZURmRHRjIxd2pZZUU1YmN5aWY4ZmQ0bUlWTnhUQ00tY09ERVNYVDdCZEZGbDdyNDROLVU4MzBjSVVLbzdVclRPQjdUaVI5RjRkNWNYcjVtWWZlMEZEbmVpRlVZblZZbFZ3dzZ6UHNqekhCZk9rdlJxUmhjTlFKTTNTREo2X2c?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-04T00:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "日本KFCのカーライルTOB(1株6,500円)と上場廃止 筆頭株主・三菱商事35%売却の資本リサイクリン RAXUS INC.",
+      "source_count": 1
+    },
+    {
       "id": "9f6eaee7e4ba7a7e",
       "title": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vei1ZVzN5elVuanZmaDBRWGVNblRNcWJjQkN0MWhLMTc5bnRTLTdzZlk4Z1JJbWxPOV84QW9hQ1VUYlhfXzROZTdEdlE4T2taUndnXzN2Q0ttWGkyU25xWGFiYk1HX3RGbG1wRDA0ZWJWLUdYekgxUXBRZlk?oc=5",
@@ -308,6 +406,21 @@
       ],
       "tags": [],
       "summary": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら estie",
+      "source_count": 1
+    },
+    {
+      "id": "e06cc9bb837ebfeb",
+      "title": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kS0NCLVpHd3JpR3Q2X1QyZmNUekYzOVVkX2hjSnBadmN6cEp3RERNUTNNemFheEh0OEluM1E3UHg3YXFQRmxWV2kyWDcyUFB0ZXhyampKSkh4X2RPMUdF?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-03T16:54:28+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 ライブドアニュース",
       "source_count": 1
     },
     {
@@ -607,6 +720,41 @@
       "source_count": 1
     },
     {
+      "id": "aa86a0218589da57",
+      "title": "三菱商事の共同経営と出資ローソン50:50化と海外再編",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSUtOZEtVX1doOU1XQVhVRDZuYmlmYnRjc3dmZlpWX1NNa2hXSENiVzNaOEkxYmdPS1U0NkVIcVpPTkV2N2VEZlpzU0ZBSDB2dVE1WUxqWDd5ZFFic1lqNHhUeGJfbWkzUVN6dWRGM0tQeVZMN3pBeVVGaDNXeGlIQVJlcTB6WjVZVWpoWEJB?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-03T00:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外",
+        "食料"
+      ],
+      "summary": "三菱商事の共同経営と出資ローソン50:50化と海外再編 RAXUS INC.",
+      "source_count": 1
+    },
+    {
+      "id": "272c9adb343c59f0",
+      "title": "KDDIによるローソンTOBと上場廃止の全記録三菱商事と50:50で組んだ共同経営化の設計",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcjhrY2k0c1pxdUNUNG4xTWRfLTBkbkJuTDZJNnNobjJGNFpIM1lzbDNUUlY1RkhoWmRrLTdhYW1nODNLSXlSbjhGMGtnYlNCdFFRZXY1MWw0OHZqWTR6RDViN1FEa3ZlWHNnWkgwNF9NWU1QX21sYzZLSmE5bHJVN2tzbw?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-03T00:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "M&A",
+        "提携",
+        "食料"
+      ],
+      "summary": "KDDIによるローソンTOBと上場廃止の全記録三菱商事と50:50で組んだ共同経営化の設計 RAXUS INC.",
+      "source_count": 1
+    },
+    {
       "id": "0d2bd20fcfdbf4c6",
       "title": "寄前【成行注文】買い越しランキング 日立、伊藤忠、キーエンス [08:36](株探ニュース)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUW41Uk9uTXhKNXVmSU9wbjdwb0RqWFpoRXFyWnRqdlRmMmZIbFZvR1dmVXRaU0pYV2ZvUVJNQThCbUloMmF5bFVxV2xYa0haeU51Tnk0cWh3UkkyV3NmSXRqUGd6cUticTFDOXJLanJTbmdzQlJCdkpXWTZXekVHVnRqMlBBMUk?oc=5",
@@ -694,6 +842,22 @@
       ],
       "tags": [],
       "summary": "住商、バングラ地下鉄工事を受注 900億円規模 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "3d2b5a80d45af635",
+      "title": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zRjdJMF9rOGhNOHV3X3d5U0FtMHQ2LVRGaVdIclB6enY2TUZmRHFkUnJ3YzNzVzRpcGh3dHZfUVM2OUVXc0dLWUl5N0RONzhjWXh5NzYwMDU2WDQ0NXJuSEd3?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-02T15:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外",
+        "脱炭素"
+      ],
+      "summary": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～ Sumitomo Corporation",
       "source_count": 1
     },
     {
@@ -2376,6 +2540,19 @@
       ],
       "tags": [],
       "summary": "【タイ】三井物産、顧客感謝イベントに800人参加（NNA） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3371565cca4e84cd",
+      "title": "新聞広告を掲載しました。",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDhUTVdaWjVmQU9RUVlvZ21WQjFGUjNxbXZrekZNOFhzQnRwanVqbVo1YzdSWHR4cTFWclFGandoRjBuZnpfQ0EyX1AyRGhoMVEtWFhwLXQ5S0xwUU5fQkJhZlJnbV9FQlRnV203Q0lGeDFVNXM2cnZ5aGhLNEFBRHE3TXFTdw?oc=5",
+      "source": "伊藤忠商事株式会社",
+      "published": "2026-11-27T00:03:25+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "新聞広告を掲載しました。 伊藤忠商事株式会社",
       "source_count": 1
     },
     {
@@ -8415,6 +8592,21 @@
       "source_count": 1
     },
     {
+      "id": "8d0a7d3811934725",
+      "title": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOFBpNlhJaExPRzlET2NoWjNZbTdvbXl6NHlWaUd4UHNPaWgtV1ZfWE5pSlh5WDFVamxRcXkwMDg5aE1pNEpWbWFXZHZEQS1iVUZmQThDRlB0R2ZiU1E?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-11-09T08:00:00+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
       "id": "b05b6d92658f3d53",
       "title": "住友商事とSCSK、SDVデジタルエンジニアリングサービス開始…自動車開発を一括支援",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJRkNVMXdFa3JWYmZtV3B2WFkxQVZ5eUtLMEFsY1kxS2tycnRmMm80OHRSRk1ZUTZ0ZXhpRHRUdnB5VFh4TXJKSmxzZmhNWlBCcGRzeTNBUVg5OURzWXZJ?oc=5",
@@ -8585,192 +8777,6 @@
         "提携"
       ],
       "summary": "食と美容・健康をつなぎ、インナービューティーの新たな市場へ アイスタイル、ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結 Digital PR Platform",
-      "source_count": 1
-    },
-    {
-      "id": "74e14c9b382d9403",
-      "title": "ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結 ～食×ビューティーの可能性を共創し、インナービューティー市場の活性へ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE13VXNuQTFfZWhaS0pfMy1NR3RMX1RvbFo4eVFVMkFoaldDQkdnQ2ZNVHI2TFB4UElsWlJWMmhIMEdIdFNaT2Jpd0JYTUsyTGxseV9PeFBHN1dfTC1XbVduYVQ4WQ?oc=5",
-      "source": "アイスタイル",
-      "published": "2026-11-09T04:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "ドットミー、エームサービス、三井物産が 戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結 ～食×ビューティーの可能性を共創し、インナービューティー市場の活性へ アイスタイル",
-      "source_count": 1
-    },
-    {
-      "id": "8efa2b7790549057",
-      "title": "【28年卒の就活人気トレンド】男子は業績好調な「電機・メーカー」が急上昇、女子は「マスコミ・食品」に人気集中！",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mUFk3SGdiQ0ZoUmRlZXRMSF9PaGpHX3RNbnUzRXU1LXJJaUd4WjNrTjdsdnpXNVZtZkRveDF2QjhzWlhYZVUwRVd5Wmo?oc=5",
-      "source": "DXマガジン",
-      "published": "2026-11-09T03:23:15+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "就活",
-        "食料"
-      ],
-      "summary": "【28年卒の就活人気トレンド】男子は業績好調な「電機・メーカー」が急上昇、女子は「マスコミ・食品」に人気集中！ DXマガジン",
-      "source_count": 1
-    },
-    {
-      "id": "8594139732e5fd5f",
-      "title": "警視庁、失点直後にFW牛嶋が同点ゴール",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qMkZNVXVtLUNieTdzTUF2LWc3b2JUSWJKMy1OZmZ3eWRxamFLSTU2WFFHb0M2cHB2WmtGVGVtejhxQWpSUndHSUg0Z3NxSUxqdk5qRXhMV3BaRE45bk9r?oc=5",
-      "source": "東京サッカー [TOKYO FOOTBALL]",
-      "published": "2026-11-09T02:56:33+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "警視庁、失点直後にFW牛嶋が同点ゴール 東京サッカー [TOKYO FOOTBALL]",
-      "source_count": 1
-    },
-    {
-      "id": "74dd34664539ebc9",
-      "title": "【28卒就職人気企業ランキング】男女別/伊藤忠が男性トップ返り咲き、女性も初の1位。大手電機メーカーの男性人気復活。女性トップ10は「マスコミ」が4社占める",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBDS0pXRXJkSzQ2cUlIZ3lOU0szSmh6UXNkdk53NlBjVjBTR1pGMUhBYlNWSXZzdFF0ZVBKRDBQeTVxVFJnb2Z4ZnVHUTJmU3M0UGg5cjRpTDZuR2hFbXNBbE9jbS1zQWk4WDA4?oc=5",
-      "source": "時事ドットコム",
-      "published": "2026-11-09T02:46:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒就職人気企業ランキング】男女別/伊藤忠が男性トップ返り咲き、女性も初の1位。大手電機メーカーの男性人気復活。女性トップ10は「マスコミ」が4社占める 時事ドットコム",
-      "source_count": 1
-    },
-    {
-      "id": "c14db824aeb7a611",
-      "title": "JFE商事鉄鋼建材、津熊鋼建をグループ化 12月（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOTVRQ1BZck1yeThzNXpxRnNMMGQzNEpsRWxuaDk0SUh6MWo1cnhwRDg2Ml85VVV1MEhKRXAxVktaLWhXc1E2eWV4MTZRSTNKdEo5LXA0Ynlyd253b2plWDdmV2I1cW1IeVBTSGhiWllNRHJpNENiV2lXRkRfSUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-09T02:32:35+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事鉄鋼建材、津熊鋼建をグループ化 12月（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "819b4cfc1a333577",
-      "title": "前場コメント No.6 芝浦メカ、長瀬産、ライオン、島津製、パーソルＨＤ、神東塗(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQW5BZUNDY1pNSkNGOGFtR1NSWEVaNExfNy1HdjhkUlBfUVFPaVhTRmhfaUd2dmctZFdvcFlDVTJ0dnRFLWRNcXlNYWZnWExMRTR1U2xFNTdxNmF5OW43bENOdUI4ejljbXBYQlllR25HTnRYUm1uSzRzWEpiS0NjNmdzRThrcFE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T02:32:02+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "前場コメント No.6 芝浦メカ、長瀬産、ライオン、島津製、パーソルＨＤ、神東塗(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "3aceb46924b2d4d0",
-      "title": "2028年卒学生の就職人気企業ランキング、1位は男女とも伊藤忠商事 2位も同じ企業、男女別TOP50発表",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFByeUxZcDFfWGVXR2drMm1ISFVUWkoyOFZXRXpMTllJS3NiNGFiZUxsVVpsdTNIb2tFdExhWndpXzI1WkI0Z2wtU2QtbWVDOXBZcHF3cnFocXNqODJHcEE?oc=5",
-      "source": "福井新聞社",
-      "published": "2026-11-09T02:28:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "2028年卒学生の就職人気企業ランキング、1位は男女とも伊藤忠商事 2位も同じ企業、男女別TOP50発表 福井新聞社",
-      "source_count": 2
-    },
-    {
-      "id": "cb02e4be1ffb53d3",
-      "title": "三井物産、上半期過去最高益を更新 通期利益予想も1兆円超へ上方修正 投稿日時： 2026/11/09 11:00[ログミーファイナンス]",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB3LV9TNUlUU05rS191MmNGUVQ2eGVXREhadFBIR1RSaFFuTXZPUWZwZXRxRC1FUV9YRUFURnFnUTVVZXJtUmRlMQ?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-11-09T02:00:02+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "三井物産、上半期過去最高益を更新 通期利益予想も1兆円超へ上方修正 投稿日時： 2026/11/09 11:00[ログミーファイナンス] みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "0b295cee75a0126a",
-      "title": "三菱商事、警視庁とドローも残り2試合で単独首位",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndHpPaFduZnI2ZVBKdGJqSDZiODk0aHhJeThINE5OX0tiRmlYNlpjaHRkeERXaW85emJGT2JxYmduVkc1YlBpeFYzZkZtLUxUR1dqUTRhTzZvMVFzTENV?oc=5",
-      "source": "東京サッカー [TOKYO FOOTBALL]",
-      "published": "2026-11-09T01:56:32+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事、警視庁とドローも残り2試合で単独首位 東京サッカー [TOKYO FOOTBALL]",
-      "source_count": 1
-    },
-    {
-      "id": "a903f4bb2dec03c1",
-      "title": "シグマクシスHD－急騰 上期営業益16％減も伊藤忠商事との新たな資本業務提携などを好感〔DZH 個別株情報〕(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcGVmbHBjOEtiekozclg4R2hXVWprR082empFOVJNZnNVb1R1NVJNU2I1SmhPSTRWUjY3ZUQ4bDJkWUxNaGhLQ2xfVEIyS0xqQXhTZmFzWjFlU1ZrSE82QldTV0ZlWmlBZG9MbzFTMlFOaVQ1ei1EZmZoazBXd0lOTHY4MzlEUHM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T01:48:38+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携",
-        "決算"
-      ],
-      "summary": "シグマクシスHD－急騰 上期営業益16％減も伊藤忠商事との新たな資本業務提携などを好感〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "100581296fe280cb",
-      "title": "シグマクシスＨＤ－急騰 伊藤忠商事と新たな資本業務提携契約を締結(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ2ktNkR6SEFVZ2N5M0hlS0VIOXUxZlE1X1Q0NlNqWGVZLUJ6anRYek5aTzAwRXlrN19XLTU1U2dLb1N6QWNiVmlDWUc4RHdueG5XUXdNZnJWamx1NUlSTkp6OUJJd216MHpsaTJ3X3pIMncwb3FKQUk4T3ZFQ2xYVlNNZTh4TnM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T01:21:03+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "シグマクシスＨＤ－急騰 伊藤忠商事と新たな資本業務提携契約を締結(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "614696381b8fe7ca",
-      "title": "長瀬産、利益・配当予想を増額も買い一巡後は失速(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaHZOYk5fRXZkc1pNMFFJUWdYRlotTUpSYnpwYXFESWZ5R1k2X2hrQ2Z5aHphekFFZHBaOXIzYUdBSU1fMmVKX05qQVJGNEdFY1lEXzBaNmNPM1MwbGFsNjRWZ1RXVjZBOFBaUlhMZEJsdDNRMHVMbV9DQXM2ZG8yVlJVZjJEUUk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-09T01:08:01+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "長瀬産、利益・配当予想を増額も買い一巡後は失速(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "4f3ca05b2321424e",
-      "title": "【28卒就職人気企業ランキング】男女別/伊藤忠が男性トップ返り咲き、女性も初の1位。大手電機メーカーの男性人気復活。女性トップ10は「マスコミ」が4社占める | 株式会社学情のプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85blJYcTZDMDVqbVdoUDIwMklMWm1ob3hCRlJiZzJyakU0aC04OFB5V0VUeS1iVndBYTdMMkpYX3FBZnJMU1RKbmZReWNIQXlMYTRfdS1LcHZneHhDUy1nSTEyUnM3S3VkaUE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-09T01:00:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒就職人気企業ランキング】男女別/伊藤忠が男性トップ返り咲き、女性も初の1位。大手電機メーカーの男性人気復活。女性トップ10は「マスコミ」が4社占める | 株式会社学情のプレスリリース PR TIMES",
       "source_count": 1
     }
   ]
