@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:34:16.193198+00:00",
+  "updated_at": "2026-12-05T03:18:17.123966+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,52 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "7e1fb833ee7e3d58",
+      "title": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUDlxZW9fMFZIV2Y2bi1pZFdWajlWSzdwMW5UZjk1X3psbmtnLVdKNlhSMFVobTcxeW4yWGkzU3Z4SXVQWUsxZWJxbEVFZnFBa2Q3RWtPcVNtU2Y2eFdn?oc=5",
+      "source": "コトラ（KOTORA）",
+      "published": "2026-12-05T03:05:52+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A",
+        "投資"
+      ],
+      "summary": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化 コトラ（KOTORA）",
+      "source_count": 1
+    },
+    {
+      "id": "9b6bed390c80aed0",
+      "title": "バフェットが買い増し続けた「日本の商社株」…三菱商事の配当は10年で4倍超、年配当804万円の元会社員が株を売らない訳",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sYzc1QnFsSXN3T0dOaXQ2T3RmYmp5NFdjbWc4TmNRdkdlNUh3dzg3b3d5YkJXMU43RDBLYnlXMERMT3kzbWJzMjdGUXFNU3pBdmFiNElZeE9BMmJzWTRqcWFwUjhJRG1rM0JCVk1xMXJ1Uk1KdkxfVTRua0U3bFk?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-04T23:00:40+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "バフェットが買い増し続けた「日本の商社株」…三菱商事の配当は10年で4倍超、年配当804万円の元会社員が株を売らない訳 Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "526460f96081a80c",
+      "title": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dWpybVhHUGpnTzV0dUxhUUl1Mm5US1JnYVVCalptNldrWnczNC1GTHVXS2d4bS04S1JfMXJhcmpYdHJGMHRzQ195Ym0xbVVGcFhyMXBoU0NHZUU?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-12-04T23:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 東洋経済オンライン",
+      "source_count": 1
+    },
     {
       "id": "1d1798fb0bdfe6dd",
       "title": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.3%上昇。(アイフィス株予報)",
@@ -213,6 +259,22 @@
         "資源"
       ],
       "summary": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩 Bloomberg.com",
+      "source_count": 1
+    },
+    {
+      "id": "caa9b72774e83f39",
+      "title": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTnRXVEN4ejJJcF9mMl9NTmpvVS1ubEFyTFJEME5jeGNFdmF2b3N0SXB0ZGV0RGY0czhtTVVYaFY1b0ZWMHlPcFd0Zmp3Y0MtRTAycDdnZEwtdGc3TVNWSnFuMlR3RmpDbmpFVzY1QThCM3V3S3dR?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-04T09:24:47+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "資源"
+      ],
+      "summary": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩 Bloomberg.com",
       "source_count": 1
     },
     {
@@ -547,6 +609,19 @@
       "source_count": 1
     },
     {
+      "id": "b7f8a62dcba490b7",
+      "title": "伊藤忠商事[8001]：臨時報告書 重要事項 (有価証券報告書) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4MGNwb0F4T0xWWGtTRzZXbmo1UXI0eDhIYzVlOUwySVZLMmk2Y0lMalpXd05oRi16Z0RJdzl4WjZhdjNnOWRHbXpUaUtmc3J2RFFMVm9uZzloZ3dlcWNYeUNnYjJqLTRfeW43TA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-03T13:30:26+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事[8001]：臨時報告書 重要事項 (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "f4045502992e460d",
       "title": "ダッカMRT1号線、住友商事が軌道・電力設備工事を受注",
       "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fWnEyU1ZkX2ltaFhPV0lZNVBHSGNKTG9Sel9tWnE2M2hDVEVWZGtqeFluZEpSUUV4UERwQTVkSEI4RlVLZ252Sw?oc=5",
@@ -656,6 +731,19 @@
       ],
       "tags": [],
       "summary": "伊藤忠商事[8001]：株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "1cbd20af61e962e1",
+      "title": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xUGNOcW5OTXdMVVkzd0FtQmswbUNXd29oTHVnQ2dyWU5hNzhxUWRtMmZiUnJrYkNFa1EwODA0RVFnR1RwRnF3R0E2bFJjZ1dNVnhMWVgyUVlwSVdlUEE4em5IZS0tdzVLRTB2U1c1OEE5eEQzSG15NElUNnZoV00?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-03T06:05:06+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -8683,94 +8771,6 @@
         "株主還元"
       ],
       "summary": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ 2026年11月9日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "6029e3311742dd09",
-      "title": "丸紅[8002]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5SZUFoSXBCOFJsMlZOQ2cySnVKanh4Y3dtVTBpbFNaMkc1OFJsZHZKRDNoR0FsWEh2YTdOUklrWGVLNVVWZFp1YkdJVHF0OTd1dGY2U2I5TVZneXBBRmhLRlpCU3pLQlVzWG9NRg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-09T08:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅[8002]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "8d0a7d3811934725",
-      "title": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1YOFBpNlhJaExPRzlET2NoWjNZbTdvbXl6NHlWaUd4UHNPaWgtV1ZfWE5pSlh5WDFVamxRcXkwMDg5aE1pNEpWbWFXZHZEQS1iVUZmQThDRlB0R2ZiU1E?oc=5",
-      "source": "日刊鉄鋼新聞 Japan Metal Daily",
-      "published": "2026-11-09T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "ＪＦＥ商事／国内建材・鋼管事業を再編／子会社「Ｊ鉄建」と「ＪＫＫ」を統合／来年４月「スチールクロス」発足 日刊鉄鋼新聞 Japan Metal Daily",
-      "source_count": 1
-    },
-    {
-      "id": "c14db824aeb7a611",
-      "title": "JFE商事鉄鋼建材、津熊鋼建をグループ化 12月（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEOTVRQ1BZck1yeThzNXpxRnNMMGQzNEpsRWxuaDk0SUh6MWo1cnhwRDg2Ml85VVV1MEhKRXAxVktaLWhXc1E2eWV4MTZRSTNKdEo5LXA0Ynlyd253b2plWDdmV2I1cW1IeVBTSGhiWllNRHJpNENiV2lXRkRfSUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-09T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事鉄鋼建材、津熊鋼建をグループ化 12月（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "b05b6d92658f3d53",
-      "title": "住友商事とSCSK、SDVデジタルエンジニアリングサービス開始…自動車開発を一括支援",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJRkNVMXdFa3JWYmZtV3B2WFkxQVZ5eUtLMEFsY1kxS2tycnRmMm80OHRSRk1ZUTZ0ZXhpRHRUdnB5VFh4TXJKSmxzZmhNWlBCcGRzeTNBUVg5OURzWXZJ?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-09T07:45:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事とSCSK、SDVデジタルエンジニアリングサービス開始…自動車開発を一括支援 レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "200d3f088257dd42",
-      "title": "住友商事とSCSK、SDVデジタルエンジニアリングサービス開始…自動車開発を一括支援 1枚目の写真・画像",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNkxoRWZoNG9IOGVYTzRib3RuNE53WDlyS3pKMUt5LXdVZndnTEplYWlXNWdQeFRYX284M045TElVODNfWHdyRzFYbzNFak5tQS1sWVlvOEdSaHVxRDkyRzBtbkMwQlA5TFYzdlplSHZtSERpNEplN1lJdEc4aEkyNFhGaTdrSkhwOVVkNGwzWlI?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-09T07:45:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事とSCSK、SDVデジタルエンジニアリングサービス開始…自動車開発を一括支援 1枚目の写真・画像 レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "f16a8ac7de6261da",
-      "title": "日商双日、ベトナムのタングステン工場MSRに5%出資 半導体・AI材料サプライチェーンに参入",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1nanA2UldPQzlPVkFLVTVrZVJqN0dvWFlsemF0ZHB5ajlITzlYOFpHdEgxcDRUcjNzR1J1NmYtcWt5Q3Q4a0U2UTZjZXpVcUZ5SU5GQ2gtQlNJa1YyV2VVM1NhRU1GNmlfTzk3TTNQTG5nMk5i?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-09T07:25:00+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [
-        "DX",
-        "投資",
-        "新規事業"
-      ],
-      "summary": "日商双日、ベトナムのタングステン工場MSRに5%出資 半導体・AI材料サプライチェーンに参入 BigGo ファイナンス",
       "source_count": 1
     }
   ]
