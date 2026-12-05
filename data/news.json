@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T11:28:52.257939+00:00",
+  "updated_at": "2026-12-05T18:32:14.954543+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -7396,6 +7396,21 @@
       "source_count": 1
     },
     {
+      "id": "5699a37cf93fd303",
+      "title": "文化シヤッター[5930]：伊藤忠商事株式会社との資本業務提携契約の締結、株式の売出し、主要株主及び主要株主である筆頭株主の異動に関するお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JR2tsX1Q2NXBMOGlqQkl2TGlVdWtXTE4xblhtTkh0dmVCQ0hCSmpXbnVJT0ZWbFBXVWVfWV9sVHljaUgxQk5FZzJLZFE3cnZqSHhFVmpldUttcFd6Tm0zQzhTRWgtZEcxVGc?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-13T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "文化シヤッター[5930]：伊藤忠商事株式会社との資本業務提携契約の締結、株式の売出し、主要株主及び主要株主である筆頭株主の異動に関するお知らせ 2026年11月13日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "eef98d25efcb2912",
       "title": "文化シヤタ",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQURFOWJXSWlCWG04OXp5NE9CclYtYTZJeUpVTWlsajkzcXdIbW9DakkzYnRMamdzbU4tcy1pd2dlNXdLbkNQUGwwNkNqV2Zlem9uVGNBUWVDaENvYmdwREdrQkFSNy12Uk1WVWpCWWxyNDlpbVU5ZjVVODRjWE9kbFFERWtHdXlpWHB6dGJRa2UwaHNkU3BXWHZQSVFfVF9JRl9qcm5lTm1OLS13RU4zSVBOLUVQbGRzVFZkMm8yckRKQ2thNmNSeGI0bm4?oc=5",
@@ -8757,21 +8772,6 @@
         "食料"
       ],
       "summary": "【農業経営に役立ったITツールランキング・ベスト15】AIが上位に食い込む中、1位に輝いた三菱商事や農機メーカーが出資する「農業アプリ」の実力とは…freee、kintone、マネフォは何位に？農家823人が回答 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "b747391016834616",
-      "title": "トヨタ不動産 八重洲でオフィス取得へ 豊田通商と賃貸借契約",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JN3QycWFzVUo2bGVwV1JHMVVZeGh2U0hYSEI4cS0xWE44X1lkdzRaRWlEQmQwZ2NjOFZDcFFqbG5VY3RocHJFVVNONmlLUy0t?oc=5",
-      "source": "住宅新報",
-      "published": "2026-11-09T15:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "トヨタ不動産 八重洲でオフィス取得へ 豊田通商と賃貸借契約 住宅新報",
       "source_count": 1
     }
   ]
