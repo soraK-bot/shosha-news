@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T03:18:17.123966+00:00",
+  "updated_at": "2026-12-05T11:28:52.257939+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,22 @@
   ],
   "articles": [
     {
+      "id": "72c4504e9c222fa9",
+      "title": "三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rcUdORHRwY1Y0a2JwVGxkRW9FeUtzT3BYNEpILTRTQldTcGVVX1M1YTNYWXpJdUc5T1d0TWJCTnptNHZ2MzUzSVZSOThZR1FUOE9SWktTXy05ZWxibDZDZXVibExUbW1iZC1JUQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-05T08:30:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "7e1fb833ee7e3d58",
       "title": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUDlxZW9fMFZIV2Y2bi1pZFdWajlWSzdwMW5UZjk1X3psbmtnLVdKNlhSMFVobTcxeW4yWGkzU3Z4SXVQWUsxZWJxbEVFZnFBa2Q3RWtPcVNtU2Y2eFdn?oc=5",
@@ -136,7 +152,7 @@
         "株主還元"
       ],
       "summary": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 東洋経済オンライン",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "1d1798fb0bdfe6dd",
@@ -1008,6 +1024,21 @@
         "投資"
       ],
       "summary": "伊藤忠・岡藤会長CEOが語るバフェット氏「24時間投資を考えている人」「見習わないと」（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "2668a669cd1467da",
+      "title": "画像 | バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9EMmNhRFIxdnZTdFAyRFJVR0RlUThBMjF5VGJDY3NWb2cwaFhWQnhhRmxmOEdrYXQxMWhra3pGMnJYOUtzTEV0LV8zQ2xXNTUzcjgtZ25Bbw?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-12-02T20:50:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "画像 | バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 東洋経済オンライン",
       "source_count": 1
     },
     {
@@ -8741,36 +8772,6 @@
         "投資"
       ],
       "summary": "トヨタ不動産 八重洲でオフィス取得へ 豊田通商と賃貸借契約 住宅新報",
-      "source_count": 1
-    },
-    {
-      "id": "f671d93b3fb091d3",
-      "title": "日本の総合商社である双日は、馬山ハイテクマテリアルズの株式5％を取得する計画だ。",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPaDlDTnEtRDJmZWhULVFabkdqMU50elk0QzZQUmlpSC11dk1wV3dzWkVhb2lqUWtNZ3dUaDU0emR4ay1HMWMzdzREbHlpc2gyWDA2ZExUOFU1VXE5Sm8zNko2S3ZfSUZOZFctX3Y0OUwzaVFybU5kX3hqQmFNR2FqNEVPdzdOQTh6OE9rbUdDaUZlbHRnQ1ZhSURfMUFwNU0?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-09T09:01:29+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "日本の総合商社である双日は、馬山ハイテクマテリアルズの株式5％を取得する計画だ。 Vietnam.vn",
-      "source_count": 1
-    },
-    {
-      "id": "df88deecd048cb80",
-      "title": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ 2026年11月9日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54WlhTLWo4U0pOSzNkaTJ2MVBITFR5NHk2NE5jU0g2andXbUNmWXpTSVV5Uy13U0V5azBBN2dSTk1PLVp4MEkzV1ZKaTZKaEZaYlVWdlJFdVZPWUl6bVdtdmhiUWlhVlhOQVE?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-09T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の買付けに関するお知らせ 2026年11月9日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     }
   ]
