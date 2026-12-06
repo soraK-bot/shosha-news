@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:56:21.290443+00:00",
+  "updated_at": "2026-12-06T11:21:45.275593+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,37 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "4bb370f26fcd9fa8",
+      "title": "プロ野球第16代コミッショナーに元三井物産社長の飯島彰己氏 7日正式就任",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3OXlkZVpZM1MyTExjSnZDcXhkYkxfa2JJMEJjNHBVUnpsdVBRV2I2d2FHeHBxdm4xcXVLdUZlMVBCTWZRcnl0SFpYWEozRlhQUU1pTnUyM09CbTBxQUp0RlhsMklMclpJNlNRSzExWlJnMl8yUXc?oc=5",
+      "source": "サンスポ",
+      "published": "2026-12-06T07:28:48+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "プロ野球第16代コミッショナーに元三井物産社長の飯島彰己氏 7日正式就任 サンスポ",
+      "source_count": 1
+    },
+    {
+      "id": "0635fae26d2e7e61",
+      "title": "広島市銀山町でホテル着工、丸紅都市開発など ブランド名は「未定」",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XQVl4eGpfYUs1R0ltR3VrV0hOQkpYaGpFMmVvRXRsYzZYcjhjSmdRSXNvNzZ3aUZ3S1h1TE5nZzlmWFJFTzBYbHNBOFZITFFuUlNZajJiVDV1dw?oc=5",
+      "source": "中国新聞デジタル",
+      "published": "2026-12-06T04:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "DX",
+        "海外"
+      ],
+      "summary": "広島市銀山町でホテル着工、丸紅都市開発など ブランド名は「未定」 中国新聞デジタル",
+      "source_count": 2
+    },
     {
       "id": "c7aca02706e9bc6a",
       "title": "新NISAが始まった2024年1月から「三菱商事株100株」に投資。12月1日の中間配当で6回目、手取りは特定口座といくら違う？",
@@ -335,6 +366,123 @@
       ],
       "tags": [],
       "summary": "カナダからのバイオメタンの輸入について ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "5b6b3a27ed7d4b65",
+      "title": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rU2tUeVVaaTRLTFk2WnpMTDBBS0FacXRCVkVZR0cwTm5vNjcwa3ZETVRHVFZjV1dZYkZWY1Ewdi1jYUVBZ1lRUjd3cEYzNW04VWc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "f0d0959bc97789b5",
+      "title": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kYUd6UzJTWS1vY3FGcnVrT1pXTi1qU1BSMXRQUnBkekhKeTNuT3NFZmZsY2VYRlNSdFh1SnZaV2treDRfVnBQaThVNkRaN1pvY3c?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "36cb57fc3b9dd663",
+      "title": "三井物産(株)【8031】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSUpQVHV3REM0R19MN3hGa0tpblJiOU13OU9rdDRtWHpZSU0taU5sVEVlSDQwVU9rS2t5Vjh5RzdsbUU5aUZMa2hDek1aY0pVZmxoajF1UWpxQQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産(株)【8031】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "aa6e2a2e2406a97e",
+      "title": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tV2xSMlh1eXB0dEFYdGtSU25WVlpDYVhwRnAxS282R2ctQURlVWhhcGNBRGdSc05SQzFEamc0LXFrdnVYaklrRXZjTGwxUklkLXc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "6d72b9cb6bcf2b4f",
+      "title": "伊藤忠商事(株)【8001】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QcE04SzBETGczMV9WUU5qdi13SDNBeFMxemNhRHQ2bl9YenFJRFcwdEJpWW04N0FhWTZEbEdJSW8wLVhzOEduTjlDZVA0dXZZU3N3UHpHOXRJZw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事(株)【8001】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "2b46c85244509106",
+      "title": "双日(株)【2768】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVFhWdVQtNXV5dzV5Yzd5dHdfd2tfUXdGZnpjbXVpNDExU3JwT0dCUkZhajVXRThHUU5INGdoZTZVcGJlamctclM4UjRXNEF1NVE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "sojitz"
+      ],
+      "tags": [],
+      "summary": "双日(株)【2768】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "791e29009c9f49b3",
+      "title": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oNW5tNTBZU0ppVDJlX251NG1iUlZjd0NJVTFsNzY5UzJoUGhPNF8zWllYN29RWWZwdnZ3V05ndm1IZC1lOE90M1dCRnNGYWQ2N0E?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "cfa6add6f0799885",
+      "title": "長瀬産業(株)【8012】：株主優待",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N25tZjVyRXlnay1URG1XU2dRWW9lakNXMTYxakI2dmREdERpYlRLdE84RzBGS1pyN3ZRM1oyNkppQnYzZmN2bzlySkVCX0FCVEptTE9SUVRJd0tFR0xn?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業(株)【8012】：株主優待 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "c2e1c83b4ea83552",
+      "title": "長瀬産業(株)【8012】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteWZ0NlRXb3o0ZE1HWWFRaTUzSFBfdW5ZTGMyOW9CZFZVaVhBUHRCQ1l3S2JOZWtiREplQTlQY0pkMmlkNEsyRkZWWEJtaXZZUldhZGJkaXhOZw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-04T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業(株)【8012】：掲示板 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -885,6 +1033,22 @@
       "source_count": 1
     },
     {
+      "id": "dc69f254015ae2e6",
+      "title": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HemtrMGZ3WkRwZHFOaTZXYl9TLWMzdWltYnJILVRaOE10V3Y4YW5wRjRSZ2Jyc3VYLUphUWprX0JhVWhpUU5OYTZkY1FJUEwwSDUtN3c5NC1WUnpleGI2b2swUnpMTGxuUlVwOVgwNA?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-03T04:36:20+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる TradingView",
+      "source_count": 1
+    },
+    {
       "id": "e8f79b0ff3def668",
       "title": "住友商事社長、リースなどで「成長の連鎖」を－次期中計でも積極投資",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BeEMySEE5cUVNTjNVWUlveWlZNnZKZWZ4NXU5ZVlldnJacTdhQlJTLWczSzhPdlU1RDFrWndqYk1Uc3R4bi1zTHVLallxSXdqT05meFVlMFJ0MXBUOUtFTGJ4dVp0N190MFh3OGNfWXdKeXEzVjNR?oc=5",
@@ -1214,6 +1378,19 @@
       ],
       "tags": [],
       "summary": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "299a3236753e10ec",
+      "title": "バイオものづくり革命推進事業",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSkIyQWJ6VEdFZWRGcDc5NUNYNTBnZzNxRXdrb3ItLTdxSGgyci0tX2hzUG1iT0UxRkl4cTBVYll5OUEwdEZYM1JteW1peGMyN1BBLUtIcE9MSmhHMUpN?oc=5",
+      "source": "NEDO",
+      "published": "2026-12-02T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "バイオものづくり革命推進事業 NEDO",
       "source_count": 1
     },
     {
@@ -8588,192 +8765,6 @@
       ],
       "tags": [],
       "summary": "【28卒就職人気企業ランキング】伊藤忠商事が総合・男女別で首位。男性は電機メーカー、女性はマスコミ16社がトップ50入り HRプロ",
-      "source_count": 1
-    },
-    {
-      "id": "861fdc93245c05ac",
-      "title": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ 2026年11月10日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SlJUSTNYNEc1YzZfckZfZ0Q1cERnWV8zbGtOSnlmdE16MGJKQzhjRU43R1dURTRVV05kX3I2dTZpWDE1VGhneThSRmlkNzBlRm85dlRiSHJiWVE3LVVudG5BMFJUNFI5Tnc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-10T01:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ 2026年11月10日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5a55b03fbd535932",
-      "title": "インナービューティー市場の活性へ。アイスタイル、三井物産ら4社、食と美容をつなぐ戦略的提携を締結",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE8xTmM2WTNwLXRLOVdOZE9fRURxNTlrLVg1NmhxVDRpMmZKSGNKNGhTLU5hNkdVTW5qT0VscUZ5aUFaV0JtbU12TmxvQmcybU0?oc=5",
-      "source": "MarkeZine",
-      "published": "2026-11-09T23:45:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "インナービューティー市場の活性へ。アイスタイル、三井物産ら4社、食と美容をつなぐ戦略的提携を締結 MarkeZine",
-      "source_count": 1
-    },
-    {
-      "id": "2cd9d675a5b2f2de",
-      "title": "伊藤忠テクノロジーベンチャーズ、「ハイブリッドVC」としてディープテックに照準",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tdHVBQkpycnVMZHZNSGpOMlVXdzBqaDh0NzZBUHQycEwyVUxvaFhZRnQtZ2F1TzhHZGNFYzdGQi1IVjBCSWdBTFZYZ2UtVDRXWVdjcThYblBuMWIzZWNKTFVXWW9FQQ?oc=5",
-      "source": "日経バイオテクONLINE",
-      "published": "2026-11-09T22:02:05+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠テクノロジーベンチャーズ、「ハイブリッドVC」としてディープテックに照準 日経バイオテクONLINE",
-      "source_count": 1
-    },
-    {
-      "id": "f468fec043c9eb2f",
-      "title": "住友商事CVCはファンド化でリターン追求姿勢を鮮明に、43兆円の診療市場に照準",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96MjVBVzRibnFabGU3ZkNKRmRyYTlDRTNSSVBRV0RMSG83aE0waU1MQ0NXTHc4UTBGZmpyRW5yRlJtcEs1d2pXNWVkNjl3NEFqeTdMMk1sRThyN0tiUzQxUkNPU2Z6UQ?oc=5",
-      "source": "日経バイオテクONLINE",
-      "published": "2026-11-09T22:02:05+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事CVCはファンド化でリターン追求姿勢を鮮明に、43兆円の診療市場に照準 日経バイオテクONLINE",
-      "source_count": 1
-    },
-    {
-      "id": "1d92a72d97dd5888",
-      "title": "双日テックイノベーション、丸紅の機械品を取り扱う3部門への国産ERP「GRANDIT」の導入事例を公開",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GSzc5VWx5Qm1qUUU3QWVBX3hqTFUzMXotWHk0TnFhbk5VTmQ3UEFjYm5ILUp4OTZTMWtJdkQ1S0FiYlNfSmFWYThod1ZLaUt2d2IyMUowNDA0bnh1RXlqT3kwd243UmE1bXc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-09T22:00:01+00:00",
-      "company_ids": [
-        "marubeni",
-        "sojitz"
-      ],
-      "tags": [],
-      "summary": "双日テックイノベーション、丸紅の機械品を取り扱う3部門への国産ERP「GRANDIT」の導入事例を公開 PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "8258e85518914e49",
-      "title": "丸紅株式会社の機械品を取り扱う3部門に国産ERP「GRANDIT」を導入",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TS2FiZ21yTmN2M25tSTlLbXJEUDk1WlU5VFdXMEU0cjlUT0FRdXFPSFlqWlFaeHhMa3g4YWptekV6aEVGMjN1OW54UEdzd1l6WE4tcU5kZ0MtZEhHZUUwU2RGUUUta0Y5NHNsYWJodmxZVWoxLTAzWGxhUQ?oc=5",
-      "source": "産経ニュース",
-      "published": "2026-11-09T22:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅株式会社の機械品を取り扱う3部門に国産ERP「GRANDIT」を導入 産経ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5ec0a7682e776078",
-      "title": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃 | ニュースな本",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDUHkyallfSWg1SkYzSFBIZHdSQnlyWklwNUp0bHJ0SmtjbjAwLWItM2ljVFpTU19ySTh5ajhhejlMZUxZcGxKc3hwN2w?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-09T21:30:00+00:00",
-      "company_ids": [
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃 | ニュースな本 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "ca8dfc0128917159",
-      "title": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBDUHkyallfSWg1SkYzSFBIZHdSQnlyWklwNUp0bHJ0SmtjbjAwLWItM2ljVFpTU19ySTh5ajhhejlMZUxZcGxKc3hwN2w?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-09T21:30:00+00:00",
-      "company_ids": [
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃 ダイヤモンド・オンライン",
-      "source_count": 2
-    },
-    {
-      "id": "adf77b58aea236fd",
-      "title": "金属資源で攻勢、銅権益拡大…三菱商事の強み",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82SFFYTjBzazFOYmJPSkVfV3JpeUI1dHY0YUVDc1FRR3VWNWRjZkJWOGR0RDNhbUZTRDh5QjRvWFdzQQ?oc=5",
-      "source": "ニュースイッチ by 日刊工業新聞社",
-      "published": "2026-11-09T21:01:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資",
-        "資源"
-      ],
-      "summary": "金属資源で攻勢、銅権益拡大…三菱商事の強み ニュースイッチ by 日刊工業新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "bc53543262037f06",
-      "title": "三菱電機ビルソリューションズの30代後半、係長級の年収は？【1万件の口コミ情報データ】",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1IaG1yaDZkbVcwUTdaN3FOaDhzMmlYX1ZwQTJmcHFMRFpOSFV1Sk13SC0zcUNxcVVPWUtXZ20xaG9UamlIeEN5NXNpRkw?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-09T20:30:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "三菱電機ビルソリューションズの30代後半、係長級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "01752305eeb861a1",
-      "title": "豊田通商／バングラデシュでモビリティ事業拡大／4500万ドル追加投資",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80ZkJXV2JGaFh4a1FybEVyR2hkS0pTbDcxb2pkblVYSGRiT21yTmNTODRMUlQxcDNYdkFoRFpfa3AzcGhIQUwxYkpOWHJIRWRfY1E4NWFn?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2026-11-09T20:10:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "豊田通商／バングラデシュでモビリティ事業拡大／4500万ドル追加投資 ニッキンONLINE",
-      "source_count": 1
-    },
-    {
-      "id": "c8ecc015e74fc38c",
-      "title": "丸紅・大本晶之社長（超短波）",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0ybDZTLWVSS0U0WENNTTYzTkh0YVIweklFUEIyUG5HWmVqNXBoZEk4aXVQU0g3X0FwMnhaTmpiSnNlckg3NEdwSU9jMEFiUjJjUi0w?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-11-09T20:00:45+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "丸紅・大本晶之社長（超短波） 化学工業日報 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "0b6bc4f968276b35",
-      "title": "丸紅がタイで商用EVリース コスト分析も提供、契約2倍",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LZUNJbzhHRG1EcUxJb2U4SUJERUNZSmFrWlJ1MFpYcDFZSG92OER6WXZYNE0xLWpwWjFaT1paOGJQZFpyQUU2cGFhbjdseHFvOEIyaExyMVZzOFpxbTVLTmRvYlpScy05eVVMOVBpWHJlSzN4NDhzSVFVS0dGUDg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-09T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅がタイで商用EVリース コスト分析も提供、契約2倍 日本経済新聞",
       "source_count": 1
     }
   ]
