@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T11:21:45.275593+00:00",
+  "updated_at": "2026-12-06T18:24:56.578774+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -152,6 +152,19 @@
         "株主還元"
       ],
       "summary": "新NISAスタートの2024年1月から三菱商事株100株、配当6回で特定口座との差は「6234円」に（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "e092531d677ecbc8",
+      "title": "JFE商事エレクトロニクス 物流トラッキングJiotのECサイト開設へ",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pRWxKbHVyVnpVSVlEbFVRcFFMY1VTNHd4QlhnSV9GOS1hOXA3QUhQY3JWYmtqQWZzSWc0Q3VzY1FzdF8yeHc?oc=5",
+      "source": "Dellows News",
+      "published": "2026-12-05T17:31:58+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [],
+      "summary": "JFE商事エレクトロニクス 物流トラッキングJiotのECサイト開設へ Dellows News",
       "source_count": 1
     },
     {
@@ -8494,6 +8507,22 @@
       "source_count": 1
     },
     {
+      "id": "861fdc93245c05ac",
+      "title": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ 2026年11月10日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42SlJUSTNYNEc1YzZfckZfZ0Q1cERnWV8zbGtOSnlmdE16MGJKQzhjRU43R1dURTRVV05kX3I2dTZpWDE1VGhneThSRmlkNzBlRm85dlRiSHJiWVE3LVVudG5BMFJUNFI5Tnc?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-10T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "長瀬産業[8012]：自己株式立会外買付取引（ToSTNeT-3）による自己株式の取得結果および自己株式の取得終了に関するお知らせ 2026年11月10日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "4968be09c4efa159",
       "title": "アイスタイル、三井物産含む3社と戦略的提携を締結 インナービューティー市場活性化を目指す",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ScjJEY09JZjU1MVlQLVFEMVZNVE5ScVhqZWxhVTdveFlpcjVWTnNIZjJBd29yNHI5bUVhMWdhQkZVM3IwaUVPdGYwZHFrRXl2dFpXUEwwZVBVZw?oc=5",
@@ -8739,32 +8768,6 @@
       ],
       "tags": [],
       "summary": "サハリン２のロシア一時管理、赤沢経産相「あってはならぬ」（ロイター） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "acd27d8085c68ce5",
-      "title": "【28卒就職人気企業ランキング】文理別/文系1位は9年連続で伊藤忠。理系1位は10年連続味の素、伊藤忠2位に急浮上。トップ50激変、「マスコミ」が11社",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBVOFVkUThrMGwzd1FUMjhHQW1RZWwxcHFHNkgtWTJEX3U5OUlTTlJfaW8zc3FIR2NZS0RRdEVqWXpGOUQ2TEYwcTlNYlpwVEtFQnVwdVd1OXZNRHNrdHloMFNPSzQwc2YwMEE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-10T01:00:03+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒就職人気企業ランキング】文理別/文系1位は9年連続で伊藤忠。理系1位は10年連続味の素、伊藤忠2位に急浮上。トップ50激変、「マスコミ」が11社 PR TIMES",
-      "source_count": 2
-    },
-    {
-      "id": "818b0431afa4daef",
-      "title": "【28卒就職人気企業ランキング】伊藤忠商事が総合・男女別で首位。男性は電機メーカー、女性はマスコミ16社がトップ50入り",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mMGFQZmgtWUdRaXZPM0V5ZHE0dDZRZjByQUtUQ3RrTExQaDdpZUVBajFsODl1b3B6SlNHOUVKTnRsX2p1cVNvd1dWTW0yckctRjYtZS1WMWlMN0JyZVNTMg?oc=5",
-      "source": "HRプロ",
-      "published": "2026-11-10T01:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒就職人気企業ランキング】伊藤忠商事が総合・男女別で首位。男性は電機メーカー、女性はマスコミ16社がトップ50入り HRプロ",
       "source_count": 1
     }
   ]
