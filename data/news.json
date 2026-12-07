@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T12:38:37.523715+00:00",
+  "updated_at": "2026-12-07T23:28:33.725765+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,131 @@
   ],
   "articles": [
     {
+      "id": "e52a569e52928d3e",
+      "title": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQUlFcURYOFNsMmVhTjZSZ3FtZ3BZVGxzZ2pKcU1lMkdNbW5tdU1SMkVCc0psNS1tRXo4aTlRNnkzNVQ3M2pVazNtcVEwUHJ3eVhwYi1lWnh0bGZJUWgxNTA2Z0ozaE5SS2J5NWV4bW1YbjNa?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-07T22:36:00+00:00",
+      "company_ids": [
+        "mitsubishi",
+        "mitsui"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化 TBS NEWS DIG",
+      "source_count": 2
+    },
+    {
+      "id": "f11758ad0ec91a3e",
+      "title": "元三井物産社長・飯島彰己氏、プロ野球の第16代コミッショナーに正式就任 「野球に関わる全ての人が喜びや幸せを感じられるよう」（サンケイスポーツ）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taGNxSllCTnM3MGxZZDRrcmxlLWFfcmdUbFdmVnhsNDcxN1o5bjVIZkJZMi1iNEZic3NMdjlWSUZiZDU4ekVyMkdiRk1YQVRoS1QzSXNiMkdkaWFMaDZyX1hVQnNhYm9TLS1LTTZHX2ZRYWZkeFBJM0hxT1lsMm8?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-07T21:11:06+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "元三井物産社長・飯島彰己氏、プロ野球の第16代コミッショナーに正式就任 「野球に関わる全ての人が喜びや幸せを感じられるよう」（サンケイスポーツ） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "5b20aaaf83e70985",
+      "title": "東京建物 三井物産ロジ・パートナーズの株式取得",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lT3Z4YVI3MGhUd2NOR2VYU0FBZlBGOUtLNUdkbVdIZlkwOU53azhtaTZTRXVBX2RhWmVMc2EwLTFubWFJa3dybEtPM0dOQjdWQ19ZSnpKNUZEeXlSWV9R?oc=5",
+      "source": "カーゴニュースオンライン",
+      "published": "2026-12-07T21:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "東京建物 三井物産ロジ・パートナーズの株式取得 カーゴニュースオンライン",
+      "source_count": 1
+    },
+    {
+      "id": "57ae5c224bd47d3a",
+      "title": "豊田通商、「集合知AI」開発 20年分の社内資料学習",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBaUjdGRm1QRVprQVhOOUtxSjllMFRUU25XWFZ1YTc1OGFHSEpJVXlWejU3ekc1VDVMYnhVUnlhQWFqdjRpVGdPMG5pZEI5R0RLaHlKNWFvTEU?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-07T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商、「集合知AI」開発 20年分の社内資料学習 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "3e82e6ca70d35a81",
+      "title": "独の水素還元鉄企業に出資 豊田通商、ナミビアで展開",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0xVlRNX2pfVFBvNl9SMk5HVEZMMVBreE84SXVhVHo5Q2lfLV81ZHk3ODJjRzRwYXpGVkNDVXdrTzJ3bmFDN1lYVFVBQVBpRlh6WGh3bnNBQ3FSVVE3TElmY1ZoaUd4Wm1mWjRZMXlINnVpdGc?oc=5",
+      "source": "www.chukei-news.co.jp",
+      "published": "2026-12-07T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "独の水素還元鉄企業に出資 豊田通商、ナミビアで展開 www.chukei-news.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "506a1098876e67c1",
+      "title": "住商「フジマート」、ハノイ西部で新店舗開業",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5NU2I4NWFGcFlXRHVyNEFuZWR1cWxaNXZ6VW54bENuZTlQVGw3Qk9GYmhNMlJsdkxFU0tlNENtZUYyN0pKcWc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-07T15:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "住商「フジマート」、ハノイ西部で新店舗開業 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "02a6734043f41b04",
+      "title": "東京ガス、カナダからバイオメタンを初輸入。三菱商事Gとの協業を通じ多様化へ（2026.12）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFByR1pBR3dFVklxWXk3a3R3cTk3cENySHlXeGxXbWZqZmtkN3dBZlRiYWsyRlpMZm1XVDItVEtaMXZyRE5HTUxTbDZPdzVFWTUtZEZfT3RYcw?oc=5",
+      "source": "株式会社グリーンプロダクション",
+      "published": "2026-12-07T13:20:25+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "東京ガス、カナダからバイオメタンを初輸入。三菱商事Gとの協業を通じ多様化へ（2026.12） 株式会社グリーンプロダクション",
+      "source_count": 1
+    },
+    {
+      "id": "d9865f488cf4fc5a",
+      "title": "豊田通商、水素還元鉄事業展開する独･HyIron社へ出資。ナミビアでグリーンスチール事業化目指す（2026.12）",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9PSXliMDdoQ09nQUd1b3U0U3JhcWJsVS10T1plZWhSNGFYNWFQeEJIUEh3RHQ2LXczZXpzWGJ0WHA1RmJCWHEteHN1SmltMXQ5SnFhZjZFaw?oc=5",
+      "source": "株式会社グリーンプロダクション",
+      "published": "2026-12-07T12:43:35+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "新規事業",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、水素還元鉄事業展開する独･HyIron社へ出資。ナミビアでグリーンスチール事業化目指す（2026.12） 株式会社グリーンプロダクション",
+      "source_count": 1
+    },
+    {
       "id": "c652343ebb91d6a1",
       "title": "【一問一答】プロ野球の第16代コミッショナーに就任した元三井物産社長の飯島彰己氏に聞く 「今は違いますけど、かつては巨人ファン」",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DUlVXN1VTTEpfX0tOTTVxQy1ReEVDcmVMZWFNaW9UMnh3WVFZOEZrNW5tZTZ3ODYxUE9MUkhNWmxEUnNSeFRMWHZqLTNqbHRUX3dlbzlFWFRmek5McVNtWDFiaEhMV1Z6NlVxVHdTTXpYOTVHMXc?oc=5",
@@ -135,6 +260,22 @@
         "資源"
       ],
       "summary": "丸紅、パプアニューギニアからLNG長期調達 年90万トン日本に供給も 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "f0de9892571c028f",
+      "title": "宇宙で放射線耐性を実証した国産半導体を通信・車載へ JFE商事エレクトロニクスが業務提携",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9UQl80c0pieTRZcnZlRHB4SW92TERQdURmTHdxcTFKazFxUEpTUEo3aU9iVV9RSDNHbWhtaGs3MGxhT1lCWXYwcXdpN1o3T0tKbF9mT2Y4c3VHaURiM2FV?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "published": "2026-12-07T09:38:00+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "宇宙で放射線耐性を実証した国産半導体を通信・車載へ JFE商事エレクトロニクスが業務提携 千葉テレビ放送株式会社",
       "source_count": 1
     },
     {
@@ -211,6 +352,36 @@
       "source_count": 1
     },
     {
+      "id": "12f69c6ab752cbcd",
+      "title": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EZFRJb0RFaVd5eEs2TXBoWHI0WVlqemUwOGNIQ0FGcHBxVVFxT2hkRER0WGpXa1BZdWU1eVVGbUJnUHAtbGVhQmhBa2t5OVRMcE5DM2I1RFhBWFFZbDdVbmU0bm1OZDJsNGJtNzBUY9IBdEFVX3lxTFBFY1VvWTdlMnctekszYy1xN2prLWhwWHc5d0c0VzBxdTh4Q3pJdjJsTzRYYUsyRllRYnFMLVF0Y3RBMHdzT1c3NEpRZEQ2T1ZTTmpURDd4Nzl3ZTlJUXZuUUZ5bnlNSmVHZ2VuRjBOY1lCajFq?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-07T08:20:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任 Infoseek",
+      "source_count": 2
+    },
+    {
+      "id": "895d847bbce1464f",
+      "title": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TFViLTN4d0VuSFo2MmdkLWFJZjI5ZFR3dmZkUkgtVUUzNHZNemFMcC1aYW92cU5BZGRSa0w1NV9qYy04MkhuWmdsV1F4bEZoU1M3aWNlMWc3Z3NJLUpuc0hheWNpXzBUbWI2UjVrQ2dtb0Ju?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-07T07:35:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "51cb3ad7438828bc",
       "title": "ＪＦＥ商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携、宇宙実証済みの国産半導体を世界へ",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qeUZkWWN5RFdCV2JQaWxmd0ZaTUJvTDFNRUZ2NnRzYkdFbmJCbkZUOW4wU2lBOGNuT1VJZnE4dzFleEQzNEZWTDJJeFlZbGY3eFlRMQ?oc=5",
@@ -257,7 +428,7 @@
         "脱炭素"
       ],
       "summary": "豊田通商、独HyIronに出資―ナミビアの水素還元鉄生産の事業化を支援 千葉テレビ放送",
-      "source_count": 1
+      "source_count": 3
     },
     {
       "id": "b5084e2fd9c38ec5",
@@ -270,6 +441,19 @@
       ],
       "tags": [],
       "summary": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 マイナビニュース",
+      "source_count": 1
+    },
+    {
+      "id": "1129fdb51b913584",
+      "title": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 | TECH+（テックプラス）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yNXJHT3Y5YjM3MUVlQk5zU2ZtNmhtdzFkdEJqSGs3aENVTWZGN1BDWktLNXM3MWxfZ1F3VmpGUFJaWWtzMndZTHpndFdfNVFJSEhnQXJva3NyWkFubG16dDc3Ny1xckhL?oc=5",
+      "source": "マイナビニュース",
+      "published": "2026-12-07T06:38:55+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [],
+      "summary": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 | TECH+（テックプラス） マイナビニュース",
       "source_count": 1
     },
     {
@@ -298,6 +482,22 @@
       ],
       "tags": [],
       "summary": "気候変動COP31－成果と課題、企業への示唆 住友商事グローバルリサーチ",
+      "source_count": 1
+    },
+    {
+      "id": "7a8df1af7b3c0415",
+      "title": "豊田通商、ナミビアの水素還元鉄に出資 HyIron社は年20万トン規模の商業生産を準備（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85THpfLW50MzlMWnBDaFJTN0JINnIxajFJUEVIcHl3WGZ1QzFBUXhpeXhJeFZ0akNMenpyazdRS0Nva3FIZk1hc2RPNWlwbkVDUXl5LVFKR1VhcnNxWjRDclBtd1JZR0wzYU9TZDg5b2RNQ1VudUdqQTM2aUxqOUk?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-07T04:10:06+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、ナミビアの水素還元鉄に出資 HyIron社は年20万トン規模の商業生産を準備（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -356,6 +556,7 @@
       ],
       "tags": [
         "投資",
+        "提携",
         "食料"
       ],
       "summary": "でんぷん由来の高吸水性素材「DENAGREEN®（デナグリーン）」農業用グレードが肥料登録を取得 土壌の保水性を向上、高温下での収量安定化に貢献 上毛新聞電子版",
@@ -374,6 +575,37 @@
         "提携"
       ],
       "summary": "「しまじろう」の初公式ストアをオープン 伊藤忠と提携してライフスタイルIPへ Fashionsnap.com",
+      "source_count": 1
+    },
+    {
+      "id": "63c5ca7b03cac207",
+      "title": "水素還元鉄事業を展開する独・HyIron 社へ出資～ナミビアでグリーンスチールのサプライチェーン構築を推進",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1IX0ZTQ2ljNjVibVhHcmJCWGdvcHFxbTFnLVh0dHJsLTVyVDY1U3pKTlk2Sk91VWhTR0JETG03dExiQThwVElZWVBGQ0ZuNEwyMDlfZkNKelNqaS1jMGd5dkk0SGl6anFSZkZMQkNn?oc=5",
+      "source": "豊田通商株式会社",
+      "published": "2026-12-07T02:02:28+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "水素還元鉄事業を展開する独・HyIron 社へ出資～ナミビアでグリーンスチールのサプライチェーン構築を推進 豊田通商株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "72125f92be4e6b21",
+      "title": "JFE商事エレクトロニクスとナノブリッジ・セミコンダクターが業務提携",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBJbmt5aHJ0SnFSLWpQemZFRDlaTjFtaHotd2o4SVpaUnF2bkY2V19UMHRfWnZBLVNoY09xajd5R0tHaC1kU18w?oc=5",
+      "source": "Dellows News",
+      "published": "2026-12-07T02:00:02+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "JFE商事エレクトロニクスとナノブリッジ・セミコンダクターが業務提携 Dellows News",
       "source_count": 1
     },
     {
@@ -8548,223 +8780,6 @@
         "投資"
       ],
       "summary": "Aviation Capital Group LLCへの出資参画完了について 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "7d475da4d3939f91",
-      "title": "丸紅アークログ、東北大学工学部でのBIM講義を継続実施",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE52V2w4UDFUZGNTaTJITUdpdXBQSUFodlBZZlFHRC16a2M5d19iemlrOTl2eGhYdXZINE5ZZWdrdlZyWS1qenRySGNlYVFKVjJITTU4djBpdmFpSjdFZ3UyUFFkSU9nMHdSbzY3Q1JobUF2SkJ2Ync5S09lcw?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-12T02:30:41+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅アークログ、東北大学工学部でのBIM講義を継続実施 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "148275016ff47049",
-      "title": "かどや製油TOB、インテグラルが2655円に増額 創業家・商社・ファンド入り乱れる異例の攻防",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1cjU1OXhoT0J3bEJnaWdVN05nU0pUaldMZWlQdmNpM2l2WFk5d3QwQ0xacWhJUlZVcnhIQVJFRVRyN05sOHhsSkg0OEpyYm9xalJIZHIyWmJkV2FzeGtsdDBrOTZSMDlFaGJ5UmlyYjJpS2RS?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-12T00:55:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "かどや製油TOB、インテグラルが2655円に増額 創業家・商社・ファンド入り乱れる異例の攻防 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "85079b3e325ba734",
-      "title": "｢伊藤忠の8億円｣は参考になるか…従業員持株会の意外な落とし穴",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUZmptSFhJZzI5ZlFqSl9sdTRpX3pfSTQwN0U3UG1naE5DSmxMTEJZRTZWWHl3bEFxV0ZGbjR3U2ZOYkQzdXJqUG5PSXphTGNUdXJYSmdKOXI?oc=5",
-      "source": "PRESIDENT Online（プレジデントオンライン）",
-      "published": "2026-11-11T23:09:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "｢伊藤忠の8億円｣は参考になるか…従業員持株会の意外な落とし穴 PRESIDENT Online（プレジデントオンライン）",
-      "source_count": 1
-    },
-    {
-      "id": "c28ed381b3edcb10",
-      "title": "就職人気企業ランキング28年卒【文系男子】！人気の総合商社の中でトップに立ったのは？（ダイヤモンド・オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQmxpN2JXOVFDZS1kUFdfbG1qMV9SYlJOWktUTDI3enpVZTVrWFl1eGctNDYtUjRRM3ZVTUNwZ0JVTkw2b0tmNTI2MGU3NzBxVnl0SGE0aVp1NlZfZGlEMVZDaW5jYWRfOUZuYzNWaUMySG9vV3Z4MWpwdG1nV3RXNklWS0Q2SkRZ?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-11T23:00:34+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "就職人気企業ランキング28年卒【文系男子】！人気の総合商社の中でトップに立ったのは？（ダイヤモンド・オンライン） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3c78afc556bb565a",
-      "title": "三菱商事、三井物産、創業家が前代未聞の争い…「純正ごま油」かどや製油で起きている買収合戦《TOB価格の行く末は？》",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5XbXo4RHB4LUFtamttRkFLVk5aejRhSW43MmdLOXN1NUFxUEpHZWxheFhaUjZ1bnllYWVhR3dkck1sTWNzVnlkU0lWWQ?oc=5",
-      "source": "文春オンライン",
-      "published": "2026-11-11T22:00:00+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "三菱商事、三井物産、創業家が前代未聞の争い…「純正ごま油」かどや製油で起きている買収合戦《TOB価格の行く末は？》 文春オンライン",
-      "source_count": 2
-    },
-    {
-      "id": "111df0077f286f20",
-      "title": "10年後の法務に必要な「挑戦・意志・破壊力」 KADOKAWA、三菱商事、パナソニックHDが語る未来",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9PbTlwRVJvN08zN3hFUzVjNTVUcU00ZzVaN2RTRmYyQzgwNGxNMWt1T1B3X05fNDFsbk03OU04cmR5WWNuNlFybVl3YWhIOVZP?oc=5",
-      "source": "Biz/Zine",
-      "published": "2026-11-11T22:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "10年後の法務に必要な「挑戦・意志・破壊力」 KADOKAWA、三菱商事、パナソニックHDが語る未来 Biz/Zine",
-      "source_count": 1
-    },
-    {
-      "id": "5436468607691f52",
-      "title": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃（ダイヤモンド・オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqX0FSUE9zd3R4M05iRFJRazF6TjEzc2xxUDhrOXpvSkY2RzVfbk5udVRMUDgydW1rUGVlSVBzSVAzV3p3MXRGTEFvOGVjZkh1dG1zbjFkQlRyYndSTlRaN2hXY0YwRjFVREh5V1Z4TDRwbkRaWWpzSDFLR0xod1k?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-11T21:37:03+00:00",
-      "company_ids": [
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事も三井物産も怒った！モノタロウが業界のタブーを破った「今なら100円！」の衝撃（ダイヤモンド・オンライン） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "39a4fcd2c60b29c3",
-      "title": "【JTを襲ったロシアショック】今後は減損の規模、業績予想・配当の見直しが焦点に 同じリスクを抱える三井物産・三菱商事のロシア事業で確認すべきポイント（マネーポストWEB）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZRHlIX1NOWkpqVTFWQ3c1WGx4cmROb0VVcEJOelR2UHlTVndaRktvTzEwajY4aFU1UGpmNE8walItRUI1VzJudjJGWTlMUXNFczlGOFhTTkhiLWwtbnlZaGdkSHB4QjZQUDl4dWlRTDlpbm5KNTZLOXpBS2Z3R28?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-11T21:02:00+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "【JTを襲ったロシアショック】今後は減損の規模、業績予想・配当の見直しが焦点に 同じリスクを抱える三井物産・三菱商事のロシア事業で確認すべきポイント（マネーポストWEB） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5948b614b3d17cd1",
-      "title": "就職人気企業ランキング28年卒【文系男子・ベスト200】3位は三井物産、1位は？",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFByaDJPNlRRVUh3S1lkTmxtMlBkY29rVXFWNzMzQzlRbU9BQkdwOGxNNUJfYVY5NVVNTHdmNmhLRzNuMHFZXzBVa09XYjY?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-11T21:00:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "就職人気企業ランキング28年卒【文系男子・ベスト200】3位は三井物産、1位は？ ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "89a01841700a0e63",
-      "title": "三菱商事、「LNGカナダ」連携 米ファンドに一部売却",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xejg3WkdGRDY4NmRidlFkNmVIRHpiakVEbjhTTWFfblB1SG12dGpNU2JiU0R3SGxiOFpfcnN6U21uWDJSSV94LXpDVjhYWFB4TDVCM0QxNlg?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-11T20:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "M&A",
-        "提携",
-        "資源"
-      ],
-      "summary": "三菱商事、「LNGカナダ」連携 米ファンドに一部売却 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "426ee3f7ea345d83",
-      "title": "豪州が蛍石やタングステンを探鉱、日本と連携 現地企業と住商など",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TQnNiRXdjVUczc0tBSV9TUXlJSHkyMGRNcjBGNHYtaHpvRERpY1pxU1VxaEEzSTlTcmNpUHJJZjVIdlNrY0lBS0pnRkZ1WjRpdHRWRVd3MzJQNnB6UFZwUEFkVVhlaHItckpOTg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-11T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "提携",
-        "海外"
-      ],
-      "summary": "豪州が蛍石やタングステンを探鉱、日本と連携 現地企業と住商など 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "79a71f65205ffc19",
-      "title": "米で民主圧勝、データセンターはモラトリアム 丸紅分析",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPU1d2RjRWRVlkVFl1cFFsNVRjMlF6R3JmSGE3bXRDbFduQlcxMU00S2tiNndxRWNEVVRvVjZNcm1teFdQSnI4SGJhaW1CcVlTQm5POERrcE5OYlMzTUd1WlpIb3UtRmFkbV9CazhfTDJPUkdFbW9kczNWWDZTX09jZU9UQlpsTGFxdGlOVg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-11T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "米で民主圧勝、データセンターはモラトリアム 丸紅分析 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a6d5b3ee8986b671",
-      "title": "三菱商事の不動産事業トップが明かす“半歩先”戦略、JR東と異例タッグの伊藤忠や大手デベの包囲網に挑む「独自路線」の勝算《再配信》 | 今だからこそ読みたい！注目特集",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZNnctY0FHN3I5Vm5RdnJCLUp4LXNELXlKazY4RkprYjRlaGllMUpIVXhHeDBIWnd2YkwzSmtkMlI3Zl9YZVRZekdlMnI?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-11T19:20:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事の不動産事業トップが明かす“半歩先”戦略、JR東と異例タッグの伊藤忠や大手デベの包囲網に挑む「独自路線」の勝算《再配信》 | 今だからこそ読みたい！注目特集 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "6d737cf6d09990f3",
-      "title": "三菱商事の不動産事業トップが明かす“半歩先”戦略、JR東と異例タッグの伊藤忠や大手デベの包囲網に挑む「独自路線」の勝算《再配信》",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZNnctY0FHN3I5Vm5RdnJCLUp4LXNELXlKazY4RkprYjRlaGllMUpIVXhHeDBIWnd2YkwzSmtkMlI3Zl9YZVRZekdlMnI?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-11T19:20:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事の不動産事業トップが明かす“半歩先”戦略、JR東と異例タッグの伊藤忠や大手デベの包囲網に挑む「独自路線」の勝算《再配信》 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "2899a0fe26a83579",
-      "title": "【JPIセミナー】「九州大学箱崎キャンパス跡地の土地利用計画とまちづくり戦略」11月30日(月)＜東京開催",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5HbTRlUnE5OGg5NHd3LVFLYkFEUk9zakhxTjlEd0VKbVMwUXA1eU0yei1IT18tS2FlMEN5RS1naHdqeWRfR3Npc2FjN1J3YXdSQ3AtMWFLX1NzV0c4MEJSTjhEMTZjSGtOU1JHVG05N1RZN2w5NTBQdlphTQ?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-11T18:00:19+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "【JPIセミナー】「九州大学箱崎キャンパス跡地の土地利用計画とまちづくり戦略」11月30日(月)＜東京開催 ニコニコニュース",
       "source_count": 1
     }
   ]
