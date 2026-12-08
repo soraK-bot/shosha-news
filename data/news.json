@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T13:55:18.532213+00:00",
+  "updated_at": "2026-12-08T21:39:34.176657+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,82 @@
   ],
   "articles": [
     {
+      "id": "fe128f16733f220d",
+      "title": "【M＆Aリブート】長瀬産業、林原と米プリノバの大型買収で変貌 染料問屋から研究・製造型企業へ",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EZVFmR0xNeFJ0bDNqZjEwZmJGOWRINncxbmhBaTRRcUhoRkdaY2RyalFHQW1KSUpFeV9zYXVhY2FROGhBdHNNUWtKc1pRdmp6SGhlaTRFZzZJbThMa05DN1Bscw?oc=5",
+      "source": "M&A Online",
+      "published": "2026-12-08T21:30:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "【M＆Aリブート】長瀬産業、林原と米プリノバの大型買収で変貌 染料問屋から研究・製造型企業へ M&A Online",
+      "source_count": 1
+    },
+    {
+      "id": "34d7dc24720e4c54",
+      "title": "新NISAで住友商事株を100株、7月の株式分割で400株に。2024年1月からの配当6回で「4万3050円」、特定口座との差は？",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53X0tHeDBFVWVfVnhsa3JTd1REbnByOHUyWGdkR3BrY1FKU1dDTGlVVkFFZW51LVg5OHctWnZHY0FocXE2dDNyZHFoTzYzQnV0TDR3RGJWRUtMVFJ5Z1l0ejZjSEgzWmlaY3hzTWRGcVNEb29WeE95N3Jtal9BbTg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-08T20:05:35+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "新NISAで住友商事株を100株、7月の株式分割で400株に。2024年1月からの配当6回で「4万3050円」、特定口座との差は？ Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3f6c38abd17a2dc0",
+      "title": "長瀬産業、無錫の半導体向け特殊化学品新工場着工",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CYjVQUTB1LXU5c2hjbU5TVndQTlF5bW94VGVVUGw2dkkzYkx6SW9UbURqQ2JMQ0RqWGFxSEdJVmZQb0NlZlVRN3JhNWRNSXNGTG04?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-08T20:04:26+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "長瀬産業、無錫の半導体向け特殊化学品新工場着工 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "5646d8fa4ae01cb5",
+      "title": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xaGRBXzJGUXlCNksteXZRWm1Tc280V2JBbTdJYXNfdVIxTGcxLXhzMThyUnRCTWcteUdRXzI2VklWNkhnM2lJYnM5Wnk?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-08T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "570fdb828732c4a5",
+      "title": "丸紅の大本社長「20年続く需要に投資」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yVHB3T3NiSWtoWERqWXJWZi0tVktpSFVhSXpmU0ItcVRJTzFIZDRvSUt0eTM1S0dEYTF0S1BZOG4yX2FpR3F0ODcyQTc2Rmh4Z2dCZGphRW44ZkNVNjdJNmVQWjNuYWozTThQYQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-08T17:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "丸紅の大本社長「20年続く需要に投資」 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "91cd3fbe96666336",
       "title": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.9%上昇。(アイフィス株予報)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYWhxdllwU09sMkpUS0RscDN6ZzZUSk9RYjlKQ3ExUHJWcTMxQkdFbmpESzdxNWJmRHpmTTNSVEZ2eFZLUDJEblJhSGRQczJMTWxzSG8xS2NKeHhNRVpNRGFxcEFXV19zc3lLWG1sd08yMkhLN0lGNmtRUzVrLURmZ21WSWNMWmc?oc=5",
@@ -129,6 +205,32 @@
       ],
       "tags": [],
       "summary": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.2%上昇。(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "a13e15c002eb0ac2",
+      "title": "【アナリスト予想】丸紅、27年3月期経常予想。対前週0.5%上昇。(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQTGsxclhVV3JfaWNTN0FEc0FxX2FfR3diVXJrSFZ6eEwxcEZEUjVaTFRtZ3lBMHFOaDg1a01sbHl3TWhnVXoyVldTZHZQOURJNE1GcW9lZ1FYUy10RGZTcHFyZExRSnMtMTFmSkg2WGZLUjdlb3RnYmlIYXBveUZjRWZfb0Q2QXM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-08T13:47:02+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【アナリスト予想】丸紅、27年3月期経常予想。対前週0.5%上昇。(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "6385e5f4d4d66df5",
+      "title": "【アナリスト予想】豊田通商、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR2luR2lTNGhZTUZUSXI0MjdVZVNLTzZvREVweXZ5ZWQyMF9ja3c5ZnllR2hTdW1EZWlkcTBYc0dWeFdWc2lpLWtnWmk0VzhvamlhTXRDWTBxMC1CZl9RUGVOMVUxTllZY0xLd1Q2MUFncnNha2U4Y0pHOGljWm52aXVRSXRFdm8?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-08T13:47:02+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "【アナリスト予想】豊田通商、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -278,6 +380,19 @@
       ],
       "tags": [],
       "summary": "三井物産、経営主導による投下資本の最適化 ROIC向上と財務レバレッジ拡大によりROE12％超を確実に達成 みんかぶ",
+      "source_count": 1
+    },
+    {
+      "id": "cfe1b9699df50327",
+      "title": "三井物産（8031）、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Ri1URFhOWjl1ZlRwMXE0NjRnLWI3WGpPUzg3bzNfNFBHaGs4Y2Q0ei1TU2lka3ExVnE5c0NuSHE4bmRuNVdsTDdfb2xtV05Ibmc?oc=5",
+      "source": "ログミーFinance",
+      "published": "2026-12-08T10:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産（8031）、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ ログミーFinance",
       "source_count": 1
     },
     {
@@ -3623,6 +3738,19 @@
         "就活"
       ],
       "summary": "「もう中計やめませんか？」伊藤忠や味の素も廃止！・ふくおかFG五島社長「PayPayや楽天も競合」預金争奪戦の勝ち筋・不動産会社の40歳年収ランキング【全34社・2026最新版】 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "26f0fa1ae2513efe",
+      "title": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4SW5DR3NWaExaY2Naa2ZZLW5Jb3QyRFhvTWZfU21JT212a2lnRW5ROFJhcHF3TEotWlpYaW5Rb09zRlkyQjlrWndyaHdSRHpFTFlFcVlSWUI4S05MVkRjM0NwM2JSWl83X0lNTg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-11-30T07:41:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8661,135 +8789,6 @@
         "投資"
       ],
       "summary": "伊藤忠、文化シヤッターに出資 工場や商業施設開拓 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "35a051832f0f720a",
-      "title": "【動画レポート】三井物産を辞めた「アルムナイ」有志の飲み会に潜入取材！エリートの看板と超高待遇を捨てた猛者たち、次のキャリアや給与はどうなった？",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9LSjhQN3pVTE1USDZGM24wcHk3NW1tMGNJc0FPc3QyN0RwdXFhZDJaU3BNOWxDMHJsUFYtNmh3Y2xVSjBjUlhPYnhCeFM?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-15T19:55:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【動画レポート】三井物産を辞めた「アルムナイ」有志の飲み会に潜入取材！エリートの看板と超高待遇を捨てた猛者たち、次のキャリアや給与はどうなった？ ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "386fd6128f69cf91",
-      "title": "A.P. Moller Capital、三井物産からPortek International社を買収🔒",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBfTmxZZDdxMVU2cXA2ZjlHTGhlZVp4ZWNtM2ZRQkl4Nl9xdWgteVVBZng3NlZvMFY0Unl6Y2p3ekZqeVVHYkNJRXl5X0tDazNHcEFMZUhn?oc=5",
-      "source": "シンガポール新聞社",
-      "published": "2026-11-15T15:46:44+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "A.P. Moller Capital、三井物産からPortek International社を買収🔒 シンガポール新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "03838641b12080be",
-      "title": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策 (ダイヤモンド・オンライン)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRXhqcEV1VlVHZHVxRW1DcHNseGpPb0Q1RjdOall0SlZNamthOTBjQ28zRzBhb1AwcDFrclpUbmVDZ29YVnFLQm5xX0JfYzZLdlhCbkJaRjgtS3dVa1hjWUVKQ19abFB5Tk9TdkY4WXhsbW5WdDVneFNNWmlBcHJWanJSWXJTLWVWMU01dmRB?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-15T00:52:59+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策 (ダイヤモンド・オンライン) Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "80c000647eaf232c",
-      "title": "豊田通商、「脱炭素への貢献」を事業収益に計上 従業員の意識高める",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MSGpidDVPOC03Xy13X2Z5NTNyTnBtVGlBWTh6UHZlUk5MWkNKVDFyb0dZZ0hVbnlIcnVST1FjSkZKTERQbWZyQl96dVhmN2huSlAtMHZBVWtLTUFBNnFDc1V1X3liLXppcHNCLQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-14T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "豊田通商、「脱炭素への貢献」を事業収益に計上 従業員の意識高める 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5b8c43215a19bc7a",
-      "title": "住友商事(株)【8053】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYWFpaNlFxWUxjM1p2blBFb1QxeFV4YzcyQmJEQ3UwR20yMGdJZlJuSWtyMzNNcnVsVlJHNGl0SjZPOHE5RENyb3lxNFBWRkN0SUE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-14T08:07:18+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事(株)【8053】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "5e64b6254e8c9b3d",
-      "title": "住友商事のエリート社員はなぜ米軍基地に30回も侵入したのか",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MY050WENiY1d5X3pBOFR5cXFndXljOENYRjFSM1BNZUs5dUdtZ3hLQkRmRHdPVWIyZTd1a2RxQUpoaHVVTE5xN1c3VnBIb01GR01XLVF3V1RxWDQ?oc=5",
-      "source": "下野新聞社",
-      "published": "2026-11-14T04:23:38+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事のエリート社員はなぜ米軍基地に30回も侵入したのか 下野新聞社",
-      "source_count": 3
-    },
-    {
-      "id": "c8ea326089e64f22",
-      "title": "住友商事のエリート社員はなぜ米軍基地に30回も侵入したのか 妻と犬まで同行…「スパイ」を疑われた男性が法廷で語った意外な動機",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAwbC1xQzRSS3N0Ml9xUG8ydTlYcTFYdnY2eGFyS2RFZktTRWNKTnNwMF9YUzc5YkFYck1YRG15bkVoV1IxZkZmOHQ1LUYyRFU2QXRLWW83OE9FV0NuRXc?oc=5",
-      "source": "沖縄タイムス社",
-      "published": "2026-11-14T04:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事のエリート社員はなぜ米軍基地に30回も侵入したのか 妻と犬まで同行…「スパイ」を疑われた男性が法廷で語った意外な動機 沖縄タイムス社",
-      "source_count": 2
-    },
-    {
-      "id": "f98311390cdaa88c",
-      "title": "今年も慶大4年生48名の進路は超豪華！ソフトバンク3位左腕らプロ入りに加え、バークレイズ・住友商事内定者も",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ROUlabWREdWlLNmlJclZZdUhFUjYtMDVrYVprQ0xJeGpDYXVMYW1FWEpfdVBTd2RpNW1idnVpWTdXaElyelNteFhXRHNlenctZ1FVanQtaVRab2dwTVdYRkpkQTc1Y3BvVnJMamVlb1ZCRHpzNlFuRlJ2Ylp6elE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-14T02:17:53+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "今年も慶大4年生48名の進路は超豪華！ソフトバンク3位左腕らプロ入りに加え、バークレイズ・住友商事内定者も Yahoo!ニュース",
-      "source_count": 2
-    },
-    {
-      "id": "c346acccda24c144",
-      "title": "就職人気企業ランキング28年卒【文系女子】！伊藤忠商事を押さえて初の首位となった企業は？（ダイヤモンド・オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYXhHWElNR0dLQjNLZi1LczB0cldFWWdMX2R4amhLT2NfLXY4YmZPYi1INV9OVFFCQnhnN1hlUUNNWVpoMFctUmd0QlNscDU0b1hQNzJUTjFqS1VkSklzbzAtd3lDaDh2Q2hudkdlTXBlVTM5a0RlZ3U3UGxJZ3ByMm1ocFowSFA2?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-13T23:00:35+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "就職人気企業ランキング28年卒【文系女子】！伊藤忠商事を押さえて初の首位となった企業は？（ダイヤモンド・オンライン） Yahoo!ニュース",
       "source_count": 1
     }
   ]
