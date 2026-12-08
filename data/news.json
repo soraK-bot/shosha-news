@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:28:33.725765+00:00",
+  "updated_at": "2026-12-08T07:24:03.567793+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,241 @@
   ],
   "articles": [
     {
+      "id": "0988c2f595fd8bcb",
+      "title": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞）",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXdZei1mNzlxVmRvNVJsUnVITVU0VWkxZ1hPU0VVQXhULUZydGY3NHlQOUwwaWMxd0RaYVBQbXVVZ29QYUdEd01wN2Q1Q2ZLVjJYYlZMNktuMEFRNDRqaGw3bTdUYkpnbHBBWC1VeG5nal9ZOHh3RHRrV25FakZmRm1jeFpNZkZ3RjM0UGpR?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-08T06:29:51+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "海外",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "dd747a73bf5e4fa5",
+      "title": "丸紅、ヘアケア分野で急成長するKitschの株式の過半数を取得、創業者は引き続き経営を担当",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMFNheno5TzFIM0NXWGdOSkRhRnZVMWt1MVR0R0ptRG4zV01nREctRldxVVBaNnF5SXVlRVJPMm1IMTVqVDEybHk3OHJiMGprNnlsUnF2bHdONnM?oc=5",
+      "source": "共同通信PRワイヤー",
+      "published": "2026-12-08T06:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "丸紅、ヘアケア分野で急成長するKitschの株式の過半数を取得、創業者は引き続き経営を担当 共同通信PRワイヤー",
+      "source_count": 1
+    },
+    {
+      "id": "b490521cde14910e",
+      "title": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZFMzaEtWOXllaTJyQnpKZ0FKbzVDVHdPaU8wMnJfRUExMmNGclk0WXBrNUdpamZjcVh4WFdpTEMyTVpBSkZ3VlQ2OWMzTlFPZDdj?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-08T05:54:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超 ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "199613ef158c0d90",
+      "title": "JFE商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携 宇宙実証された半導体技術の地上利用を提案",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaTHZybjFIYXVqbktERDc0TDZUZTF1YUhtQnFOcFZIRXQtU2l4RzZVRHpUMUpNaUNxa1pzNnE2RTBudTVkU1N3?oc=5",
+      "source": "spacemedia.jp",
+      "published": "2026-12-08T05:29:30+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "JFE商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携 宇宙実証された半導体技術の地上利用を提案 spacemedia.jp",
+      "source_count": 1
+    },
+    {
+      "id": "a1ab11d84d6face6",
+      "title": "丸紅、米ヘアケア「キッチュ」を1000億円超で買収 美容事業を日米韓で拡大",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYW5ET1Y1UHhSY1VQTlFCWFdKa1l1bHBGTE9SYmdEQ3NyUkNwWTVOaFRrT3RXVjRhUURNbmZWdFVQRmRadUNNYTZYaTdhQmc2SnF5MmtJTjlWMnBhMVZnZXlkQ1VBX3dRbG9SX05RT0Q4VVpM?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-08T04:55:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "丸紅、米ヘアケア「キッチュ」を1000億円超で買収 美容事業を日米韓で拡大 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "7e0fa8ab8ad6b862",
+      "title": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入（PR TIMES）",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyd2prM2dXaGVIRFRMT3RWMkt6TnA2aGY3N0x1WWVQM3g5MldRQWNxb3VUZUVuaWVEaTJLVmRqaC1wOVdGc29mY09iX0Z6dmNtNUNXQjhjWFVERGVuOUFzZjI4YXo0TGNl?oc=5",
+      "source": "毎日新聞",
+      "published": "2026-12-08T04:23:05+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入（PR TIMES） 毎日新聞",
+      "source_count": 1
+    },
+    {
+      "id": "18f9e7e245b7b0af",
+      "title": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大（WWDJAPAN.com）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSGM4MWd4cXlFR1VpRG9BOUV5Qk44YkpzYkJ0cjI3d0F0eWo1TkNWbWRfdkctT0NOenBvMVROVkVwdTNMRHh4RlJNVGRkclpfS3BWOTNsY0tjNGdaM0ZrUXRrSlNtRXBXbHJldU43ZVk0QW93RUpBcEFNaWlLRUU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-08T04:23:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大（WWDJAPAN.com） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "a0b6c035d9eb09de",
+      "title": "三井物産セキュアディレクション、「サイバー決算継続支援サービス」を提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVXF1TUVkLV9VdldmT0xXTVhCQmk0NVRKekhvcmRaWF9CXy1ISXdYWE1jOUpTWm1rNFZCQTdfSHlnZ2kxNTJIeDRrRW5IY1JjU1hkTXVRUW1CeHc2dUVDYnNCU1oyR1Zo?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-08T04:21:20+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "三井物産セキュアディレクション、「サイバー決算継続支援サービス」を提供開始 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "bd53a61540e5f352",
+      "title": "住友商事やENEOS参加のマレーシア水素事業がとん挫－補助金の問題で",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41cGpfNFUxN3ZNcjFyV3BNZ3ZvQXBMT3NkajZyQXc5UUpYdWRmM0pEclZESzI1S2JOMEN3UUtQaWRGUlJtZVY5ZUdtbi11NlN4ZV9LdGR3S2VnRW1FajN3ZU1sSDBRb1E?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-08T02:56:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "住友商事やENEOS参加のマレーシア水素事業がとん挫－補助金の問題で TBS NEWS DIG",
+      "source_count": 1
+    },
+    {
+      "id": "010db23f882faf38",
+      "title": "前場コメント No.12 丸紅、ＫＡＤＯＫＡＷＡ、ｙｕｔｏｒｉ、シンフォニア、ダイフク(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXhHeXBSMnBUMVF0YWwtc2ZwU2F6dGNmT3Z1b3h4b05UU2lMU2hzWl95QWNoSzE2UTUxWVVLWWlqMnN0dGl4N1lzU19EZEx0U3FOanhDakdOdm0yOEhVbVJVUkdtUkxVQi15SkVkOHFPREJlcWZUMW9PT3VPZno3Q2RyOFFSTEU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-08T02:32:08+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "前場コメント No.12 丸紅、ＫＡＤＯＫＡＷＡ、ｙｕｔｏｒｉ、シンフォニア、ダイフク(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "b23c5ba85c3d5ce3",
+      "title": "【ベトナム】住商「フジマート」、ハノイ西部で新店舗開業（NNA）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSW9BZUd2akJPaTl5dlNMcmNQNEZfQ2lCYkpRYm9zSndQUW0xRmxLeS1CcHkxNDY1UF84c0trQjFGZW1PSTFBcDdieWoxd1p5cmhYSkdMb2FlWWVmcXU0dmp1YktsY1ZWbTlSTGlFRXZHQ3E4TlVFejQ5T2NkcHc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-08T02:30:48+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "【ベトナム】住商「フジマート」、ハノイ西部で新店舗開業（NNA） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3a9302217a7c2144",
+      "title": "丸紅、米美容雑貨ブランド・キッチを1000億円超で買収 消費分野を強化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56MmV4UERBbkl0LWUxZlc5bHFsYnBtbDVnRF9ReEl5WVB5Ymx2SjRaYWNnZ09QaUFKSHQ3Q1Z0VFJwcDhiZTBWSUVhU3NLblNONG1NRVdtYzZQejkybzVNY2t6cHhkZ3dya0pXSg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-08T02:29:34+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "丸紅、米美容雑貨ブランド・キッチを1000億円超で買収 消費分野を強化 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "0a17a3bf045d111b",
+      "title": "【男子 ハイライト】トナミ運輸 vs. 豊田通商｜バドミントン S/Jリーグ 2026-27 高岡大会（12月6日）",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rSm9rd21HLWpESUxfUEdONk5Uc3Q1a2tCU3dIUVg1ams2TWpLUEhoREI1WUE4cnZ6QmdYeUg2YnJBZmliWUpSWFZveHRNN2dvbEo4RC1uZUwteG52?oc=5",
+      "source": "スポーツナビ",
+      "published": "2026-12-08T02:05:38+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "【男子 ハイライト】トナミ運輸 vs. 豊田通商｜バドミントン S/Jリーグ 2026-27 高岡大会（12月6日） スポーツナビ",
+      "source_count": 1
+    },
+    {
+      "id": "5bdf0a7628319088",
+      "title": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYm1SLW9hTHBla3VfVzk2cUtwTUR1aS1zTU1zdnROTTlDa00tUWxuaDR2YkZYUElISk5Ub2h6WXdsWjRuOElvdzEtUlZjOEpwdWJNRFhSWGJEVDZNS3lz?oc=5",
+      "source": "千葉テレビ放送",
+      "published": "2026-12-08T02:02:42+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入 千葉テレビ放送",
+      "source_count": 3
+    },
+    {
+      "id": "a3382439792f8270",
+      "title": "三井物産グローバルロジスティクス、AI経営管理システム「kpiee」を導入",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96aml6TWFOWU9ZbDRSRFVCNHl0eEF0RlM0eGJVcG1MVmd1bFplQjM3VkpLR1JNcy1pUTZkVmROcnFyeldfV2JpYzdHWGc5dzFwbEhDWEhjYmNkaVJDRFBQamIzcTY0STItQXc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-08T01:00:02+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三井物産グローバルロジスティクス、AI経営管理システム「kpiee」を導入 PR TIMES",
+      "source_count": 1
+    },
+    {
+      "id": "9ac50179b5efc805",
+      "title": "豊田通商、独ハイアイロンに出資、ナミビアで水素還元鉄の商業生産を支援",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55aThvWEJ6OVJxa01IOUdhSkFDSGl1UnRGcTdGeUFJbnROU3Q2Q055c2NjTDN3eXRfV1I1SnZTUnctTm1sZW9VU3FBeEpINXBYTGRIQQ?oc=5",
+      "source": "https://kabu-ir.com/",
+      "published": "2026-12-07T23:52:24+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、独ハイアイロンに出資、ナミビアで水素還元鉄の商業生産を支援 https://kabu-ir.com/",
+      "source_count": 1
+    },
+    {
       "id": "e52a569e52928d3e",
       "title": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQUlFcURYOFNsMmVhTjZSZ3FtZ3BZVGxzZ2pKcU1lMkdNbW5tdU1SMkVCc0psNS1tRXo4aTlRNnkzNVQ3M2pVazNtcVEwUHJ3eVhwYi1lWnh0bGZJUWgxNTA2Z0ozaE5SS2J5NWV4bW1YbjNa?oc=5",
@@ -168,6 +403,22 @@
         "脱炭素"
       ],
       "summary": "独の水素還元鉄企業に出資 豊田通商、ナミビアで展開 www.chukei-news.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "e817d46f2d50594e",
+      "title": "でんぷん由来の高吸水性素材「DENAGREEN」農業用グレード 肥料登録を取得 長瀬産業",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1tcWYwamxmaFhidk1nZVdTbGtQU0ZVOGxFaWVKWG9hNnNPRFprbVo0WGFPYy01RkVWQVR1bjZLNTdpc0tFTkJhMzQ0VDZ6cGFIZnJvcmhUQ3l2N3dtRzRYckJtTEQ?oc=5",
+      "source": "JAcom 農業協同組合新聞",
+      "published": "2026-12-07T16:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "投資",
+        "食料"
+      ],
+      "summary": "でんぷん由来の高吸水性素材「DENAGREEN」農業用グレード 肥料登録を取得 長瀬産業 JAcom 農業協同組合新聞",
       "source_count": 1
     },
     {
@@ -746,6 +997,19 @@
       ],
       "tags": [],
       "summary": "【28卒の女子学生が選ぶ】「就職人気企業」ランキングTOP30！ 第1位は「丸紅」【2026年最新調査結果】（1/6） | 就職・転職 ねとらぼリサーチ ねとらぼ",
+      "source_count": 1
+    },
+    {
+      "id": "720d25b250d60403",
+      "title": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？ | 就職・転職 ねとらぼリサーチ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UG1QaGkyeGRCMjgyakc5b1lyV2Z4VjRCMl9OY21BeGQwRWlFRWFHYmpreGhxUkM3MGpadlp4Q0NGWGwtZUNXZ3lxQmV3c0tXNmtLTE9hQXo1NGNiZ09pUk9tcGU0UQ?oc=5",
+      "source": "ねとらぼ",
+      "published": "2026-12-06T22:40:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？ | 就職・転職 ねとらぼリサーチ ねとらぼ",
       "source_count": 1
     },
     {
@@ -8524,262 +8788,6 @@
       ],
       "tags": [],
       "summary": "豊かさを生む北欧経済－高福祉と競争力を両立する3か国の強さと課題－ 住友商事グローバルリサーチ",
-      "source_count": 1
-    },
-    {
-      "id": "b1d528ba46d960b7",
-      "title": "アイスタイル、三井物産などがインナービューティー市場の形成をめざす戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3dicnp2WnRaZ05yU0w2MndWNUF3NVlHeEZ5MTBZaDhjdTdIZ09DNjIzY3hOdENPRmRQRVpnYlVOWWZIWEJObUpteFZtTGxKa0VHcW5vVGpGaE5KNHFEWlY0NHBaLU1RTlRWUkhiUmZuSzEwdkhHMDlTZDlJVExJVVJZUXMxTHFQek9QTlpfOWtMODBRbDUyVzFWSWttRnd2TFRTVUd1Zm5IWEdCTFg5MWxoZktwZllZdkFoQUNGenRYVUgzVEF6Y1dPaVlURE8wcXNxMGwwTjNVWGdKVjAwS1BJbmo2cWlYU2ZQbW9Wdm4wUGh4RW12QTF0czgzYzgtY0xJbdIBtAFBVV95cUxNeXFWZjYzaFd0X0lLZHU1MUZnM1BIUERLVkhXZjJ1ZDhNUzQ3eWY4bFBkS1djOVJMamR2ZVZmQmhET0gxLUZKZ19wWE1WSDFUZHBjdzdPd2Q4UWc3cUcxUkppeVp5SDJEcTV5cktQZ0dxRW1LMVZBblZuMENPMXdpVlJxSy1pZ3BVWUxsTGFqUTRPNWJPbkk5M2Zxb1k4a1NTMkpHNW5LeTA2SzQ5aDZ2UTNmYUg?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-11-13T00:30:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "アイスタイル、三井物産などがインナービューティー市場の形成をめざす戦略的提携「JAPAN FOOD BEAUTY ALLIANCE」を締結 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "237b461995c0d0b7",
-      "title": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策 | ニュースな本",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xdURoSThfLTlWcDVSYlFlZEpveWYwVEw5UWdzei1fNXZSODFyY1N1WUtPYVFrcjRHdTU4R1l5MmxUTnVIeXlzVkVaZTk?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-12T21:30:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策 | ニュースな本 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "7f6d2f92df98c957",
-      "title": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8xdURoSThfLTlWcDVSYlFlZEpveWYwVEw5UWdzei1fNXZSODFyY1N1WUtPYVFrcjRHdTU4R1l5MmxUTnVIeXlzVkVaZTk?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-12T21:30:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "「ありゃ本気だ」住友商事の株式売却でモノタロウが上場廃止の危機に…創業者が仕掛けた逆転策 ダイヤモンド・オンライン",
-      "source_count": 2
-    },
-    {
-      "id": "a3c8ebd1e3c3984d",
-      "title": "就職人気企業ランキング28年卒【理系男子・ベスト100】3位は伊藤忠商事、1位は？",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EZmVTdkd6RDhjSTZtcTRqUG0tX2ZGTkJ4dnV4QWRuX1hSaVBpNFRaQTdCNlRHbHA3cndBb3ptMVRfR1F2TUROSVhnSm4?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-12T21:00:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "就職人気企業ランキング28年卒【理系男子・ベスト100】3位は伊藤忠商事、1位は？ ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "53eb80d8c50fd309",
-      "title": "三井物産とQSimulate、中外製薬との協創で「QIDO」の製薬研究向け機能を高度化、JHPC-quantum採択テーマに参画",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zRkJCYmU1aXdaN0tSaDBCbmRabFgzV3Fid1RvQXk3SzJMNWd4RDlVRG5WWXc1VFlYU0dFdVhDS2pBajZmV1pXcDgzM2RpZFVybmJfakFsTmZEdUJfU2szbzBURjAydDVO?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-12T17:00:15+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "三井物産とQSimulate、中外製薬との協創で「QIDO」の製薬研究向け機能を高度化、JHPC-quantum採択テーマに参画 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "44ac7b65ee224cc4",
-      "title": "新井ゆたか氏、住友商事顧問に就任 「松参オフィス」を開設",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HY0NxSEV6bGVPY2lVcE05bWFuTEpxMmxPbjJNeXpWanpBS2s0bkduamw0Z0p4UkY2VFk5ZFZ4cW9HbXZWRm5ZdzRaTFRKbXBBVUlIZkdDUXNmcHotUVFjcGtucmkzY1k?oc=5",
-      "source": "日本食糧新聞・電子版",
-      "published": "2026-11-12T15:08:04+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "新井ゆたか氏、住友商事顧問に就任 「松参オフィス」を開設 日本食糧新聞・電子版",
-      "source_count": 1
-    },
-    {
-      "id": "7e5909d7c9551f51",
-      "title": "[写真]三菱商事、三井物産、創業家が前代未聞の争い…「純正ごま油」かどや製油で起きている買収合戦《TOB価格の行く末は？》",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84R2piS3R4RTJiQW9qZEtyckpOa3RsdHZjTktuc1lERVdDcWhfYTIxMWU0ZDZ2allWSVBGYmdlN0RBU25VamFvWUJwUXdyV1RD?oc=5",
-      "source": "文春オンライン",
-      "published": "2026-11-12T11:38:12+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "[写真]三菱商事、三井物産、創業家が前代未聞の争い…「純正ごま油」かどや製油で起きている買収合戦《TOB価格の行く末は？》 文春オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "9467b26e2356d11e",
-      "title": "【貢献実感・自己決定感・新規性・スピード】この4要素がモチベを上げる／累計3万人データ分析／出世する人ほど“不安症”／データと対話で組織変革／やる気は仕組み化できる／元伊藤忠・人事担当／【1on1】",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9WV1k2OHotWVMyaXpzRGZ5VDN0bW5wXzVqZ0M3QjBybTB2QkRtX0ItaEZTVTY3c1UtQWFkQUFuLVB3MS1FQVRtdDAtRXNxMkVLR2p3TEt5ZXp6NUVJMG5VaFFzUUVlNUpkTlZaMEt3c3ZMdkU5?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-11-12T10:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【貢献実感・自己決定感・新規性・スピード】この4要素がモチベを上げる／累計3万人データ分析／出世する人ほど“不安症”／データと対話で組織変革／やる気は仕組み化できる／元伊藤忠・人事担当／【1on1】 TBS NEWS DIG",
-      "source_count": 1
-    },
-    {
-      "id": "b6f6d8d98101d968",
-      "title": "相撲・ラグビー部に柔道日本一まで集結 本気すぎる豊田通商綱引きチーム 秘策の特製治具で悲願の頂点へ（テレビ愛知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xSVF2Yi1rem1uSlZqVVB2Y3JxTGh5OFhJVjJfV1VmRzlUNDlmQWhkdTRHbXdxSTMtTWRoNFMtcGlJZlNSNHBNYk9rd1lJajZxSHY3V0FlbWFMNHhpMXgwYWVsMlNZY3J5MnRQNnNCVlNDd1ctOGx4VEhVZThPRGM?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-12T09:57:01+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "相撲・ラグビー部に柔道日本一まで集結 本気すぎる豊田通商綱引きチーム 秘策の特製治具で悲願の頂点へ（テレビ愛知） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "c419cc386744fa19",
-      "title": "ＰＨＣＨＤについて、三井物は保有割合が5％未満に減少したと報告 [変更報告書No.10]",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE83bDVuYkNIV1V4YTZYVnRTNkRKcmNaWnpZODFyd1hUaFpoMUlBNUZnbDczTnU4Zk01RVFwckNZLTNua0FlUFBkM0ZEU2RLYnNOcHh6c0Jlb3VVMGlVTy1NMA?oc=5",
-      "source": "株探",
-      "published": "2026-11-12T08:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "ＰＨＣＨＤについて、三井物は保有割合が5％未満に減少したと報告 [変更報告書No.10] 株探",
-      "source_count": 1
-    },
-    {
-      "id": "ee8ac831a667b97a",
-      "title": "長瀬産業[8012]：確認書 (有価証券報告書) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XeUJBUlpCZmhxMDZ6LUlxZlFObVlPSnZteThRczZYRVIyUi1TWUsyZkFTTUs4ZWVMcXlERUt3Rk1KMVYtT3JCNXRtc2RtQnN6VTR1QXBKcTR5RFNTVTNXQ19Jc3NLazhYNEN2YQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-12T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業[8012]：確認書 (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "ac4c60493895418a",
-      "title": "エジプトで3件目、過去最大900MWの風力発電IPP事業に参画",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9STHFTS29xNU45RUlTV2s1UXRRQ2NEMHlrckhDZlVUYzd6S3kxRDR1ZXBIUTZZWXJ0amhDZENpUzhNLVI0cnB1S3ZUYU1nOTFXS1h3RWN5eGdqVkx1VlpoNTVKb3dlREtkUUVvblphY29FQQ?oc=5",
-      "source": "Infoseek",
-      "published": "2026-11-12T07:45:37+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "エジプトで3件目、過去最大900MWの風力発電IPP事業に参画 Infoseek",
-      "source_count": 1
-    },
-    {
-      "id": "b22f6ba4fc3981b2",
-      "title": "丸紅コンシューマーリンク、「イフミー」が天王寺動物園のホッキョクグマ「ホウちゃん」モチーフの新作スニーカーを発売――園内で足型測定会や親子向けエクササイズも開催",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rQ2lBNTZoT0pPR0w0RTRhMUdFSWJLdzVnOTF5Z2tKYnpXeEdEcTAtMjdLTG9wVWI4c2locWpUYjVtUlNFa3FsLUR0MA?oc=5",
-      "source": "シューズポストオンライン",
-      "published": "2026-11-12T07:34:06+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅コンシューマーリンク、「イフミー」が天王寺動物園のホッキョクグマ「ホウちゃん」モチーフの新作スニーカーを発売――園内で足型測定会や親子向けエクササイズも開催 シューズポストオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "6638d5cbe102e076",
-      "title": "イラン情勢緊張から半年後のアフリカ：(3)西アフリカ",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tcTVMVXd2OFlUd01aa01hbzFPNTF4bzhKUkYwYUoyYlQ2ME0yZlBRMTVBa0VFRm9GXzk0dUdzT2FvamtiOVJfMnpKbTFiSEVuZlVEcW1jbHcyRUtrRGFGaQ?oc=5",
-      "source": "住友商事グローバルリサーチ",
-      "published": "2026-11-12T07:08:40+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "イラン情勢緊張から半年後のアフリカ：(3)西アフリカ 住友商事グローバルリサーチ",
-      "source_count": 1
-    },
-    {
-      "id": "b50d736104f42b5b",
-      "title": "「IR優良企業賞2026」を受賞",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BUjBFbGZjb3dGclRaUWVuMkNuSVFnQXdVMGxZdlJPNDg4bEo0Ym9adjRHTUxGcTdiNHVvVWR4bzBXZWZUWnN4amdybjQ1RHRmUmdWaXV4Unp1QXRiUkRzazJHQQ?oc=5",
-      "source": "Marubeni Corporation",
-      "published": "2026-11-12T06:40:33+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "「IR優良企業賞2026」を受賞 Marubeni Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "449009f0e4bcad8f",
-      "title": "三井物産株式会社がPHCホールディングス株式会社＜6523＞株式の変更報告書を提出（保有減少）",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa0tnaEl3SW5HNFNqWlJTb0RadmJSOHRQT3JZMUt6TEphTk5xLTd0TktBTjE3RWhqQUU2MVNjelJTOGdyZU9NaS1fM3cyaEs3R3MwRHVZX3otRUhUeDVuZjFZeWFFdUhWb21aWmJrTng0QVJsSFF3RURQLVZUdExtMlpvX2PSAYoBQVVfeXFMTk5QNm9JU3lmSVpNRFc2QnlhcVRyMmd3M21sQTFxdG45cXd4TVNhYm51cWd3X1RiZHF4OGFqRDdPcUhZZEo4U2E4T0FoemU3Tmt6MnFoX1J4bThhWXp0UldJRmxndy12bGpxSmItbFoyWmliLU1SbUFYemRjc2F1SWZLSEItV2V0OXZB?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-11-12T06:30:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産株式会社がPHCホールディングス株式会社＜6523＞株式の変更報告書を提出（保有減少） ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "1974ef70c45e4f1e",
-      "title": "豊田通商、エジプトで過去最大規模の風力発電所を建設へ",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1iNFhCQlZMdnN4blA0SHZVQmNMX0pxX2dWOVlaT0VMRjJDclZZLW52Z2tQTjFmaXUzWkdVaFFJQk1ZNDdoekFTd0hzS2Z6QjJQWW5B?oc=5",
-      "source": "ニュースメディアVOIX",
-      "published": "2026-11-12T05:06:24+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "豊田通商、エジプトで過去最大規模の風力発電所を建設へ ニュースメディアVOIX",
-      "source_count": 1
-    },
-    {
-      "id": "0590b659ddbc93cc",
-      "title": "Aviation Capital Group LLCへの出資参画完了について",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RMDZpYTcwd3pobENuLXFxSWhYUDVxa1VPUEE5TDRJR2U4cFQ5RXlfU1Z4SE1yV0FpQmpEV2pxUncyVndKeWNrMFJCbWRpck1HYTFTOHNRb05QNTcycWV5R3VaOWRTdw?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-12T04:01:07+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "Aviation Capital Group LLCへの出資参画完了について 伊藤忠商事株式会社",
       "source_count": 1
     }
   ]
