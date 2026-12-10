@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T10:08:16.327264+00:00",
+  "updated_at": "2026-12-10T17:41:36.666856+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,137 @@
   ],
   "articles": [
     {
+      "id": "81b88033be6a9f0d",
+      "title": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZMHZvMW1NUXVvakwzTlRZTWFDVFdhRUQ3QWtJTmowbF9ZUkc2cmdoblhGYkc5NUJNNFV6M3k1LUt2Mlh4ejl3dFhvV3phcGNYOVJzX1Jxa1JSVDJ4NHNnUS0tQkdXMGllbTVPMw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-10T17:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携",
+        "食料"
+      ],
+      "summary": "三菱商事、ベトナム食品のマサングループと戦略提携 成長市場を開拓 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "17f94004b5a936f2",
+      "title": "エア・ウォーター、再起へ頼った伊藤忠 オアシスとの対峙なお",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBrb3BodUx1UC1FOXpVblNtLUFqVDFDUW5sQ1ZSZjZuVHg1RlBuOFY2VEdjbXNOeDZLNnJudGd3S2tLa2QtLWNDZG5MNFBPV1VKOWItVktMcG4xdHM4VDB0OU9aVzk4eHJnREFiag?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-10T16:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "エア・ウォーター、再起へ頼った伊藤忠 オアシスとの対峙なお 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "726f76dd8cb37749",
+      "title": "画像・写真：伊藤忠から出資受け入れ ：時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBtMWJ2OV9XTERqQkVnWFlMVVdzbm1NZWwwejZPdV9aOUVjVkxxeTJnS2dEZ21TNU9VNzFMZWdoQjJ6Y1JVQ09QbXkyZmstVmUyM3h5M09KdW1obElIbnpNSklxWVU?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-10T16:12:22+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "画像・写真：伊藤忠から出資受け入れ ：時事ドットコム 時事ドットコム",
+      "source_count": 1
+    },
+    {
+      "id": "109ec3783fcdc428",
+      "title": "ゼロトラスト・ネットワークサービス「Cloudflare One」およびWAF、CDNの取り扱い開始",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0xMEFOblRpeDJuQ2MzSnphWFptVXVEcW5lMGpSVTd5Qm9HT3RwYUw2TkVPY1cyRmNvTF9CcnNrMDZXWlVud1JsYVdnRHVkZFF2UVA5UDFNTHpkSWtoMzBGOUFQREZGZ0FJM0tiVkRvdWNqYVdkS20tclh1QQ?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-10T11:00:33+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "ゼロトラスト・ネットワークサービス「Cloudflare One」およびWAF、CDNの取り扱い開始 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "ce5b6c05ee25e3da",
+      "title": "東ガス=カナダからバイオメタンを輸入、三菱商の子会社と共同で｜クリーンエネ｜マーケットニュース｜マーケットニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PNFo0dUNTdFhNb1M2eC1DaVBBY0pabXRaNFh4Wk82bDNaVkQwMk9tVU5SR21hajhGYlBDS2JuQ3lHUG50cnBleUNRak11X0JzVEdVdUlIdHNOTG1ZdElYWV9ZSFBRNWc?oc=5",
+      "source": "リム情報開発株式会社",
+      "published": "2026-12-10T10:51:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "東ガス=カナダからバイオメタンを輸入、三菱商の子会社と共同で｜クリーンエネ｜マーケットニュース｜マーケットニュース リム情報開発株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "29955f8b8dfe9cbc",
+      "title": "東電・住商、グーグルへ再エネ供給＝収益で水力発電所改修(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSXJWVERIak9jSEtjWmFSN2pjbl9VTkZKMjNhZnJ2Yk1lTWZoTURNbjd4SHFMWkQtYXphTG44Yko0cTRnVlRTXy02Yl9XcEtVVTVrSXI4NFcxZjBId2k4b1RTcVJQOHFaYUoySUtpZDlqTHFTZXV0c3RaQjFfc2laa1N6YzZxMlE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-10T10:09:31+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "東電・住商、グーグルへ再エネ供給＝収益で水力発電所改修(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "c61228330eda9d28",
+      "title": "伊藤忠商事 – ページ 2",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObjZwZjIwR1g0NWNDTlJnVTlQeERYSVkzclZXZ1ZodDR2eTJFeHFabDJSX1dqOTdyWFpyYVRNM01EN2tyR3QwYWJsc0Z4czFZeV95NTVmX01URFl5blFTQ1RtS29vdjk2U2lVbnNYTWpsTVpPWTNnT2czb2Z4dTlZdk9R?oc=5",
+      "source": "c-eye.co.jp",
+      "published": "2026-12-10T10:07:37+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事 – ページ 2 c-eye.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "9b98f4b7e46e7f90",
+      "title": "伊藤忠がエア・ウォーターと資本・業務提携、将来の持分法適用関連会社化も検討",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5JNWJlNkpfaHBaLWNFdGVDTGM1cWxnLS01SlJzZUl0a2lCNzJiRmhMRGd0NUoxa0JrSmJlRWYzSFZaNjItTU52X1hjcw?oc=5",
+      "source": "LOGI-BIZ online",
+      "published": "2026-12-10T09:54:55+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "伊藤忠がエア・ウォーターと資本・業務提携、将来の持分法適用関連会社化も検討 LOGI-BIZ online",
+      "source_count": 1
+    },
+    {
+      "id": "a6e210d3329a510d",
+      "title": "豊田通商=独水素還元鉄メーカーに出資、低炭素鋼を生産へ｜クリーンエネ｜マーケットニュース｜マーケットニュース",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9oZGZmdURMZ2FkYTdVdG1FRGludUtMT0ZkWWkwREFHaG9Tb0gxcy1Fb3M2WGJNRGZWRG1WNGxtcnVtZXJVWjcyem9hNGtiZ0FoZzBhZG40a2J2TUtRZDRncnQ1MnFXRjA?oc=5",
+      "source": "リム情報開発株式会社",
+      "published": "2026-12-10T09:31:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商=独水素還元鉄メーカーに出資、低炭素鋼を生産へ｜クリーンエネ｜マーケットニュース｜マーケットニュース リム情報開発株式会社",
+      "source_count": 1
+    },
+    {
       "id": "58c71a38ee911a67",
       "title": "エア・ウォーター、伊藤忠が筆頭株主に 約1千億円で13%を取得（朝日新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1FbFd0QTVDbGhYNkREVnlMTUNmQW1fMEN3a2d0dXhSTGd1WkUzWnhRbFZNWjdkQUlnalVHNDc1N0NoRXpSQUdGT2FfTW9JVmhfM1czdmtZQWV0NkFhMU9DakVOX25kREZtbnpWVjZONWRsQ2pCbEZzQXZnNHFsNE0?oc=5",
@@ -108,6 +239,21 @@
       "source_count": 1
     },
     {
+      "id": "fed61a18b780b0eb",
+      "title": "エア・ウォーター、伊藤忠が筆頭株主に 約1千億円で13%を取得",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42OUwzWkhuTHpwQ0MyUmFLYk1uaEliSmZNTG12c0lZcTVQR2lubmozLURheUdHU0tfblBvUVB6cFNoY1I5Q3pnM1NSSEQ3cHdRcHp3OE9FYm8tVjZ4MTBiT0FHOE5sREU?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-10T09:19:48+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "エア・ウォーター、伊藤忠が筆頭株主に 約1千億円で13%を取得 朝日新聞",
+      "source_count": 1
+    },
+    {
       "id": "95207ceb554d7bcd",
       "title": "伊藤忠、エア・ウォーター筆頭株主へ 1000億円超出資で議決権12.6％",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yQkNLSzFRQ2RjcEZNV3lEY0FtZndxY3A2clVwcEFJOHU1VlhHVEFZQ3puM3drdldjRzZOdGtvbTFrTFBzT1JsSkhJLXhTekRndHExMUc1VXk4OTJjcXJxbFNfYy1iaDN2dzZnZlJSN2owVE1D?oc=5",
@@ -120,6 +266,36 @@
         "投資"
       ],
       "summary": "伊藤忠、エア・ウォーター筆頭株主へ 1000億円超出資で議決権12.6％ BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "6bb2dfec32cbe615",
+      "title": "伊藤忠、エア・ウォーターに1000億円出資 筆頭株主へ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1yQkNLSzFRQ2RjcEZNV3lEY0FtZndxY3A2clVwcEFJOHU1VlhHVEFZQ3puM3drdldjRzZOdGtvbTFrTFBzT1JsSkhJLXhTekRndHExMUc1VXk4OTJjcXJxbFNfYy1iaDN2dzZnZlJSN2owVE1D?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-10T09:05:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "伊藤忠、エア・ウォーターに1000億円出資 筆頭株主へ BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "06e09c439e673d7d",
+      "title": "伊藤忠商事、エア・ウォーターに525億円出資 野村絢氏の株も取得し議決権最大18.5％へ（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yWlZtTktKYVVYODhDT1NoZzV3OTZGS2NraXFGTGVqcUJKeVd3TFZhSURhZWJrazZFLXJiZWQzMWtYdVljc3gxblhXOE1fb0s2czNJTE51VDNXU0dIWWFpRWtuSDdjZHZVSzh4UTdPcWVlM2hMaW41cTBibzQzUWc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-10T08:55:06+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "伊藤忠商事、エア・ウォーターに525億円出資 野村絢氏の株も取得し議決権最大18.5％へ（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -151,6 +327,21 @@
         "提携"
       ],
       "summary": "エア・ウォーターと伊藤忠が提携 筆頭株主に、産業ガス事業を強化｜全国の記事｜京都新聞 ON BUSINESS 京都新聞デジタル",
+      "source_count": 1
+    },
+    {
+      "id": "6313bcd5d2277377",
+      "title": "エア・ウォーターと伊藤忠が提携 筆頭株主に、産業ガス事業を強化",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nX0c3bW85VGhHQ2UxZTFfX3oxRFVLdW5KSFNqSmhtdUpBLVlmQ0xWcFdLNWZLNWxMZmtNenZXNUZWa2kwakpjYWVhMDNXWHpiQ0d1b3pn?oc=5",
+      "source": "西日本新聞me",
+      "published": "2026-12-10T08:51:45+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "エア・ウォーターと伊藤忠が提携 筆頭株主に、産業ガス事業を強化 西日本新聞me",
       "source_count": 1
     },
     {
@@ -262,6 +453,21 @@
       "source_count": 1
     },
     {
+      "id": "c95bab59cbe42688",
+      "title": "東電・住商、グーグルへ再エネ供給",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzNVlDaGlRVmVTTWd2aS1ZQ0s0am5zTFlGa01mdnE1dG0za0hxZ1NKaHFha0ZVcFd6NlEyWDhleVdlZ2Jqck5TeE9ycDlVMjhRTXhmWTFNZGJSd2NlVHMtaW9CUEJYXzNfaEVRcDRyNHh6bXBfYi1xRldzNNIBgAFBVV95cUxPUWwxaWlsb3YyanJ3WXBCRFpQS1lXaTF1bkEzZUJGYWhjenNhWXEyOHJFUkZoVnJQb0MwRWRnTGhoVzN5M3ppTi01Unp5YXFaVWZzWFFaSUdLMlRfQmstOTVhSFdVcTdZLUJxdFNUeWxyY05KUDN6OFVVeW9Qa3hVZg?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-10T08:08:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "東電・住商、グーグルへ再エネ供給 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
       "id": "12a3cd8b1312a5de",
       "title": "伊藤忠、エア・ウォーターに950億円出資 12％超保有の筆頭株主に",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3VEZWdDUFl3TVNHTzUySE1FVkszOERrQVU2UTM3VVR1M2s1anZQdmVsN3NsZUJtNThScWxSc0hSUU0zaVhCSkFWOG5iYUhENHpuMDZOazhBNUM4eURnb3RZRzNINldtRHBRYl9sT3BTcnYxMndKOERfTXRIVU9LZkU1aGE5a28xeVZCcGRkTHA5Zw?oc=5",
@@ -337,6 +543,21 @@
       "source_count": 1
     },
     {
+      "id": "f42ed3e1588e42db",
+      "title": "エア・ウォーター株式会社との資本業務提携について",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qT2JhWTk3eWxocmNYWFBZM3NrbmlXbjRoUjBHZzhfRDBZNWMtUFp3R1hGbTBtdHZwRk1EVEtpejhJNWR5Y1Nha2tERWZaSVNVWEp5MENIS0I4eUp5SnJ5TmlWdUlkQQ?oc=5",
+      "source": "伊藤忠商事株式会社",
+      "published": "2026-12-10T07:03:38+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "エア・ウォーター株式会社との資本業務提携について 伊藤忠商事株式会社",
+      "source_count": 1
+    },
+    {
       "id": "b2cb318c0281d85a",
       "title": "三菱商事株式会社がかどや製油株式会社＜2612＞株式の変更報告書を提出",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaHlEeXgwZDhJT3FGVzRkYnFzUHM0REpWRnZVQ0szTHNnX29kYUQ2czRXT2ZVWXk5aVRlTW9HZzY3bllna0dja2FBZ1FHdmlSZkkzZFV0RXNzY21IN21qUUY1blJ0LVRYRDZFbVlOT0hnWVI2VzBpcWQ4UHNPUnV5SWc2MUnSAYoBQVVfeXFMUFpyRUU4ZlVqZXZ2UDdGbFh6QXNlRTlUVHAtZUU1M1g3Y3ZkRUtmNmE3UTdfNXFJZG85bzVRTjdfbkVrTnV4VmNWUFBZNktNeU55MjMtS2dnbUszUlJVbWw4WFRlSm90cWoteklKSXlacUQxVG4waW5GMF93dkJlcWdiX2RqWHY4UVVn?oc=5",
@@ -379,6 +600,22 @@
         "脱炭素"
       ],
       "summary": "豊田通商、水素還元鉄の独HyIronに出資…ナミビアでグリーンスチールの供給体制構築を支援 レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "105f18c009dd4095",
+      "title": "豊田通商、水素還元鉄の独HyIronに出資…ナミビアでグリーンスチールの供給体制構築を支援 1枚目の写真・画像",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE41UGp2SUFYY043VXg3TElkT2R3RzhHaWJmcmp4SjFqdzBvc1VYM1NYUE5lQUJYeEZNdzJWamltbklGWFlza1Q2a08zR3BuaXcwY0hEcko5Wk9lMnJUMzZkZzJRRHRvWXRqSTNMOGh4ME9VQQ?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-10T05:45:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、水素還元鉄の独HyIronに出資…ナミビアでグリーンスチールの供給体制構築を支援 1枚目の写真・画像 レスポンス（Response.jp）",
       "source_count": 1
     },
     {
@@ -525,6 +762,19 @@
       "source_count": 1
     },
     {
+      "id": "1b4a621303e63b62",
+      "title": "“天才たち”の起業に伴走 京都大学で挑んだスタートアップ支援",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWEFVX213Z0RDNjRYcXJJT2k2QmE2QjhWcWNObGY2R1BfSk5WVEJxc3R2TXo2NFlja3IySTRHeDF2Q2FWdDY2T1BCNk1wdw?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-10T01:19:50+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "“天才たち”の起業に伴走 京都大学で挑んだスタートアップ支援 朝日新聞",
+      "source_count": 1
+    },
+    {
       "id": "47f1478883c21e4c",
       "title": "【速報】三井物産流通グループなど23社、自動運転と次世代燃料で国の物流表彰の優秀賞を受賞",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aWWZSclB4QVdwTGNjMDdacnYzN20xOXNLR1k4YUpfcHhpYWRJd01ublBLMXpwa2V5TFl2WlM5LXNEMWF6TlFsOXBwOTVULXROTFhn?oc=5",
@@ -548,6 +798,21 @@
       ],
       "tags": [],
       "summary": "伊藤忠－東海東京が目標株価引き上げ グループ全体で収益力強化が加速〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "06790c37655413e4",
+      "title": "三井物産（機構・人事）",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5aTNpcGs2MnlXVElkeGJWVmdiQUFDaXdnX2Fqa2NGWHhEenlUd0R2OWVrc194RjBSV19TMV91MjMtTHM5OXRvYmJpMUFHVzRBYmxZ?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-10T00:32:34+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産（機構・人事） 化学工業日報 電子版",
       "source_count": 1
     },
     {
@@ -1396,6 +1661,21 @@
       "source_count": 1
     },
     {
+      "id": "bca5cee69c8c781f",
+      "title": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％ (ビジネス＋IT)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjdlbVQwbVF5R25QVXA0TWc1V2UxNkYySXVuOXROVEg3V3NkNllNa29FOTlUYkI0T0VLb2tFYTRxTWRMQTFMdDVkbFlLRWlRUy1hYzROT1VSM2dMc1cwU09DUUI0eUhubF9NUldoaEJoRHRjT21YemlXaXRQa2tVZll4bXJXaVhZYl9pVFVn?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-09T00:05:06+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "資源"
+      ],
+      "summary": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％ (ビジネス＋IT) Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
       "id": "c0ded65255f7e00c",
       "title": "丸紅が米美容ブランドKitschを子会社化｜対価・比率は非開示",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZmxSTi0yV1RwbjVyTkhvNk9NTmZfYTd5Mi1PY3hFUkNmUExuQVBHcS1relRvV29oNGY1TVBIRzVwYUduQUlIa21haXByVGNibThnSlpfZEZ0TjdCLVluNEF2Vk1kNGZpcGJxTnNRWjFtaVFFc3dvWjc3dEs0SGlPdg?oc=5",
@@ -1754,6 +2034,19 @@
         "DX"
       ],
       "summary": "三井物産（8031）、データ・AI活用を全社で加速 事業創出力を高め、非線形のCombinatory Valueでさらなる成長へ ログミーFinance",
+      "source_count": 1
+    },
+    {
+      "id": "bac5fce7f0c429ad",
+      "title": "三井物産（8031）、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YS29jVktZLUo5LW8yMm10V2hPNjNvc2hJQms5eHRCTWE3czI3RDhGSHBoUFJONnBTOWlObDhsdXhZbHJEQUlHWGlwZDhKdHMzVVE?oc=5",
+      "source": "ログミーFinance",
+      "published": "2026-12-08T10:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産（8031）、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ ログミーFinance",
       "source_count": 1
     },
     {
@@ -8513,297 +8806,6 @@
         "新規事業"
       ],
       "summary": "三井物産、個人向けデジタル社債に初参入 年1.8〜2.4％・10万円から BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "eec5fe0e6ddb35a7",
-      "title": "金利ある世界で「個人向けデジタル社債」の可能性、三井物産が第１号案件を発行(サーチナ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSjJJMlpsaS00dGtfS1dsd2VjRDZpMjhKdEVNMVh5bk9Na2tEdTd3Yk5kenRqb0RTaFFyY19fQ1Rldk81LVVITDEyb0NtM1QxbG83NmE1UkNLenJQdVMwV2RBQTNPSXM4SUd5X0laWjFCOXlKQW1QTDNFeFdsRjlObFBzNm92RHc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-20T01:02:31+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "金利ある世界で「個人向けデジタル社債」の可能性、三井物産が第１号案件を発行(サーチナ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f107cbce24107f25",
-      "title": "【丸紅ロジスティクス】タイ王国・アユタヤ県に物流センターを開設 ～ペットフードを中心とした国際物流拠点として、サプライチェーン全体の最適化を支援～",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16UlpRc05oekVtb1JYeVhqRkZMaHkzdWdZT1FlNURvOUJrOUl3eXRCSEVaVlFkZkc1NG9yTHRRZXVvazRJejlRaHpwcHZfdWswRngtRVpYY2w0SUdtdC1nTlpzbHR6OFVDRVE?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-20T01:00:03+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "【丸紅ロジスティクス】タイ王国・アユタヤ県に物流センターを開設 ～ペットフードを中心とした国際物流拠点として、サプライチェーン全体の最適化を支援～ PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "2ab72dae35e6f941",
-      "title": "宇多田ヒカルなどのコラボ雑貨も！ソニー・ミュージックレーベルズ×伊藤忠商事の雑貨店オープン",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPeGxhei1iWnFkUzUtTEM4NUpMV2FtMWMxelhNNzhZNzk4VThaM2V3QllDcFoxMlZQRVpDSzVqM2J4bFkxYlZ4ckJDN1BicE01THh5SVlfTTRaNFd1SDlLNDMwN2VreHc5YkduVXhvLU9XSktJRWFHOVdzNmxfWkpTRi11ZmdBdXpQRE9kQkl3TGh4alk1bXlVdVZCMTdjMm_SAaQBQVVfeXFMTV90emtMTEd3V0pCdC1oU3NYRmR6VFFOcTdHQmE4ZGRoQWdPM2RCU2VOTUVxVFVmNVU0VUlxYW9qYkV2QXU1QmNjem0xMURKcHA0TlpGZjR3TTk4TUZjb3NBNUtIbTZocnlXVWo0QzdtM2hvSTBtZkNoZElYN2hBREVkWnBTNms4dmxaZzBwOTY3bmdGT3o1YjdPcVJZVllKLTBBbTA?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-11-19T22:00:59+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "宇多田ヒカルなどのコラボ雑貨も！ソニー・ミュージックレーベルズ×伊藤忠商事の雑貨店オープン ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "9e39ebcdcc1a1f23",
-      "title": "「経営に貢献する法務」をどう築くか／三井物産GC高野雄市氏が実践した、法務変革7年の軌跡",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNRnE4eUxvaER4dlo2cG1Wc2lOcm9PN2F4SHlLOUw5ZnQ1RUlQQ0s4cVlQVUNfRHNXdXlMTnR1bVQzcGRDT194bEVOa0t2VUFH?oc=5",
-      "source": "Biz/Zine",
-      "published": "2026-11-19T22:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "「経営に貢献する法務」をどう築くか／三井物産GC高野雄市氏が実践した、法務変革7年の軌跡 Biz/Zine",
-      "source_count": 1
-    },
-    {
-      "id": "615a01c3c6075c78",
-      "title": "伊藤忠が月1.3万時間削減、数千件の「二重業務」解消へ AI推進で経営陣を動かした「定量の匂い」とは？",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUmZyMlRLbVB6Rzhfbl85cHJwTWFxem1KVlVBV2t1aWVXVXJjd0FmRlVXYXFVc0thaHVCXzZnRF9LeEhMOWFTTjYxNkZHQVVFTHRVOVg5aldNcVIwRUdtMXByNThlVWNNZmtNc2EzbDFPQQ?oc=5",
-      "source": "ITmedia",
-      "published": "2026-11-19T22:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "伊藤忠が月1.3万時間削減、数千件の「二重業務」解消へ AI推進で経営陣を動かした「定量の匂い」とは？ ITmedia",
-      "source_count": 1
-    },
-    {
-      "id": "77c4d7f6908a84d7",
-      "title": "伊藤忠が月1.3万時間削減、数千件の「二重業務」解消へ AI推進で経営陣を動かした「定量の匂い」とは？（1/2 ページ）",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5nUmZyMlRLbVB6Rzhfbl85cHJwTWFxem1KVlVBV2t1aWVXVXJjd0FmRlVXYXFVc0thaHVCXzZnRF9LeEhMOWFTTjYxNkZHQVVFTHRVOVg5aldNcVIwRUdtMXByNThlVWNNZmtNc2EzbDFPQQ?oc=5",
-      "source": "ITmedia",
-      "published": "2026-11-19T22:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "伊藤忠が月1.3万時間削減、数千件の「二重業務」解消へ AI推進で経営陣を動かした「定量の匂い」とは？（1/2 ページ） ITmedia",
-      "source_count": 1
-    },
-    {
-      "id": "b5dfc565c3360894",
-      "title": "お互いに刺激、新事業創出や風土改革に効果…卒業生とつながる住友商事の「アルムナイ」戦略",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5Hd0gzSGlUczhhenRQZ0RYUDVreGE5UlNfZFdjTWJ4TXU2YjlnaWdIME91dHFWb0RnTUpqeTFhXzlXN3BYel9ubE1TR2RoQUJfTVhsbm1UTng1QnM1LW5ZSnV5eUg?oc=5",
-      "source": "読売新聞",
-      "published": "2026-11-19T21:30:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "新規事業"
-      ],
-      "summary": "お互いに刺激、新事業創出や風土改革に効果…卒業生とつながる住友商事の「アルムナイ」戦略 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "6204c840d2e3caad",
-      "title": "三井物産、個人向けデジタル社債 新たな投資選択肢",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WYWg5ZWJpYmJkdzVIQUEzVFQtaFgwS1FsTmRPTWxqQnk5RTZPbFpzcEhiV2s5VXhYN0FmaFJnUzI0a3lmUHFMcmdXQnNOYUZsbnVPS1ZpQjk?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-19T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "投資"
-      ],
-      "summary": "三井物産、個人向けデジタル社債 新たな投資選択肢 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "e8ba15fbdd8cff32",
-      "title": "自社での大規模投資を伴う「換電」から「プラグイン商用」へ転換！KYMCOが豊田通商と電動二輪車の日本総代理店契約を締結",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9YX3piLTF5TlVBMmtreVFKQU9SYTdhNkVGdVhpSW52aVNRd2Y5UzFTbWwyc1E3RVRWUmlyNTZEMkI0RHg3TXhQX2lMdU4xQ0cyaHY3N0hqdmdTU2JhSnBHMXNTWVpVX0VzYTgtU0ZhZ2ZvTXFCUTNBQmtYSzU?oc=5",
-      "source": "Mashdigi",
-      "published": "2026-11-19T16:03:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "自社での大規模投資を伴う「換電」から「プラグイン商用」へ転換！KYMCOが豊田通商と電動二輪車の日本総代理店契約を締結 Mashdigi",
-      "source_count": 1
-    },
-    {
-      "id": "aa50aca0a34e999e",
-      "title": "三井物産ら4社提携 「食」と「美容」接近 強み合わせ市場創出",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wakMtZGJiZnF1VmdYVUpBUWZOelZndl9kSi14cTNYNEJWOHhFVEFldk8tM19rS18tcENPcjdEY2xEVkZ6Y3VmUU9DeS1FOHg2eDM0cmZCdFZlWGdRaWdHZjdSR1hwejQ?oc=5",
-      "source": "日本食糧新聞・電子版",
-      "published": "2026-11-19T15:13:28+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "三井物産ら4社提携 「食」と「美容」接近 強み合わせ市場創出 日本食糧新聞・電子版",
-      "source_count": 1
-    },
-    {
-      "id": "99833ca54de34441",
-      "title": "「本社から来た女性課長」の警戒感をどう乗り越えたか 伊藤忠商事執行役員",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOWlZRcTdZbHJHZG9ORElaZ2FxbXB1Qk9MWl9JQXZuM0tVeVVjeW1wWFdCc3VrRHJIeWl1UENBRjhpTWxaWkw3UlBDVFdJdjRHcFRvcUJaZHdjSm03am51MTM2ZlVBczNEUTdKdDlIa1pDV3RUQkJyaUlLeFR2N1VOVWRLLW9iUVpGVXVrbg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-19T15:01:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "「本社から来た女性課長」の警戒感をどう乗り越えたか 伊藤忠商事執行役員 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "16b72975f6a36a0f",
-      "title": "アーティストとコラボ雑貨 伊藤忠とソニーミュージック",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5nU1NEdFBoOU55X0VZUHMtQ19KbWZmZ3FoaGdOZXlNN0pRWEFteVNHelpZQWl0Rm5jMmdxbnNFTGlZaGRUY0twS1Rhc3dyNTFoZFB1TmRxMFk5ay1FeVdaZzhzYw?oc=5",
-      "source": "テレ東BIZ",
-      "published": "2026-11-19T13:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "アーティストとコラボ雑貨 伊藤忠とソニーミュージック テレ東BIZ",
-      "source_count": 1
-    },
-    {
-      "id": "76717584e64d01b0",
-      "title": "光陽、豊田通商と日本向け電動二輪車代理店契約を締結 来年は飲食デリバリー物流に参入",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51bkFsV1VUM3dFWWo2RkJCcFVwcXA2TGV2LTNvWVhjUjRRQnFWR1hCQnpkVExHcEUzREVWMF9Dd29BUk9PcVBEVkhoZ2FxRGx6TUNJeXJFdlNZZ0V5cjZEOWk4TXV3ejVXM1ZSTUFRS3U5aHVz?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-19T11:35:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "新規事業"
-      ],
-      "summary": "光陽、豊田通商と日本向け電動二輪車代理店契約を締結 来年は飲食デリバリー物流に参入 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "467cc4d18f05f1b8",
-      "title": "三井物産、個人向けデジタル社債事業に参入（時事通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1RSEtMZFhwWC0ySl9xaVphcjcyZUcxVnJReVM4Q2NUcDAzTVdlQzlETnVtQ2NWVkQySVJnbzQwcGVRVlRtbENxRWNLdFFkNjhhNHdDeDNOZVRveGdNZERzR3pDb2piWWxyb25oNVVfRDJBblBnM295WFo0aHVIdUE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-19T11:00:45+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "新規事業"
-      ],
-      "summary": "三井物産、個人向けデジタル社債事業に参入（時事通信） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "fd87c9364abf7dd0",
-      "title": "【日本株】株価上昇の余地がある実力派の｢出遅れ株｣の2銘柄！ 5期連続の最高益更新でも割安の｢三井不動産｣、3期連続の最高益を見込む｢伊藤忠商事｣に注目！（ダイヤモンド・ザイ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBaNU9wenJ1bFMtUGhLcE44dm4yYWM3bjhFOTkzd1dDOWk2MUxhX0c5cUNOYVRESUtOV2JXUTlZM1ZsdDBOb1NRSHZCM3FqUWRVV0JKcW16eGlyWnJ2Y1RQMW5hMDRjSUtmWlI2VlN5YmcxMVZoSDc0alQ1ZF8wMDg?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-19T10:25:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "業績予想"
-      ],
-      "summary": "【日本株】株価上昇の余地がある実力派の｢出遅れ株｣の2銘柄！ 5期連続の最高益更新でも割安の｢三井不動産｣、3期連続の最高益を見込む｢伊藤忠商事｣に注目！（ダイヤモンド・ザイ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5f513aea98b75981",
-      "title": "三井物産の個人向けデジタル社債はどこで買える？仕組みやリスク、優待、申し込み方法も紹介（2026年11月）",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1aUjRlQUdRVE9VX3RJTTR5LWppR2hDZGpxbWJtOEtiM3M3c2FtUFRvWVFwWmV5OVFFZHd0XzFRc09BWU9DdmNncXRoaEl1TllNcDM3bDcyZTJqd3ZJRmc?oc=5",
-      "source": "やさしい株のはじめ方",
-      "published": "2026-11-19T10:13:04+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産の個人向けデジタル社債はどこで買える？仕組みやリスク、優待、申し込み方法も紹介（2026年11月） やさしい株のはじめ方",
-      "source_count": 1
-    },
-    {
-      "id": "3d2801109657fd74",
-      "title": "【三井物産のALTERNA（オルタナ）】口座開設キャンペーン｜紹介で特別優先券・購入で現金3,000円がもらえる！",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SVURsbWk3b2xwNGY0d0xSUlRGaURBYzE5LTk5OWh3VlVCY0J6cDVqSU5WZVNyODhrU1lFd3BPZ1ZaQkpiYUJXdlp4dHdrTGs5NkVKZktqaHZMUHNtdzBxMWRyRVp2QQ?oc=5",
-      "source": "やさしい株のはじめ方",
-      "published": "2026-11-19T10:03:01+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【三井物産のALTERNA（オルタナ）】口座開設キャンペーン｜紹介で特別優先券・購入で現金3,000円がもらえる！ やさしい株のはじめ方",
-      "source_count": 1
-    },
-    {
-      "id": "228eb1649f027185",
-      "title": "三井物産、個人向けデジタル社債事業に参入＝数年で累計販売1000億円目指す(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdUxLZllfNmtlcjRTTFgtTEpYVS1IcU1QcmV0UFR0dFBnbnhDeWV4TW80bVZSS2tIQ1VkWjNnUDNuTUtiWlZId0ZiVlozTGFJUnZtX01yUEJBVnlRTjc1SXMzS3loLV9vUzE1OUJnWUd4RU8zWXo1QUFRWkI5cGpSUHNHb2lwVnc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-19T09:26:15+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "新規事業"
-      ],
-      "summary": "三井物産、個人向けデジタル社債事業に参入＝数年で累計販売1000億円目指す(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "83bdb3114597eae9",
-      "title": "スパイ疑惑の住友商事元社員、米軍基地侵入の動機は「憧れ」だった？",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BRDdDb002cHpPQnJpUW8tajZUajI2UWU2TnNnS3FIN1dmUTlHTnphZVBvR09DTnJwTFNhVm1LYWdqQmQ4ZTVKb255anVmaVFBeWJEdThTS0JaTTg?oc=5",
-      "source": "アゴラ 言論プラットフォーム",
-      "published": "2026-11-19T09:00:23+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "スパイ疑惑の住友商事元社員、米軍基地侵入の動機は「憧れ」だった？ アゴラ 言論プラットフォーム",
-      "source_count": 1
-    },
-    {
-      "id": "fe104701c55e8442",
-      "title": "三井物産、個人向けデジタル社債を発行 資金調達を多様化",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlU0pNMXE4Ul9VU2lQWUFjQUxNaE9JOWp4RWxMOVBvZ3NUdG9OTDFhWklXOE5UU1N3c0ZMX1I0anRYSkdXeEtZTVZRaU1MTVJwZ3hPbEJDdVg1ZTFwekdtTXRBYTdyMk5zUlphRg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-19T08:08:51+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産、個人向けデジタル社債を発行 資金調達を多様化 日本経済新聞",
       "source_count": 1
     }
   ]
