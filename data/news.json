@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:55:09.518690+00:00",
+  "updated_at": "2026-12-10T00:28:53.235258+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,157 @@
   ],
   "articles": [
     {
+      "id": "c4fdc210d1eb709a",
+      "title": "東京電力ＨＤ－底堅い Ｇｏｏｇｌｅが東電・住友商事からAI電力＝日経(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaDhBYWZsbzlyc1lPQ1FRQm5KRmdSd29DSEtxYzRCb3J4RnBGOTVaQjU4X2YybFFtWG93YzJicVY0Y0pVN3k5VWFVd0FjSWhhbUhoQmEzQjVrenJ6ZXphcTFrMFkxRklHWjNQVGhLVG14ODRfZXRvS2JJbDZ1ZlZRSmJidnRDQ3c?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-10T00:05:03+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "東京電力ＨＤ－底堅い Ｇｏｏｇｌｅが東電・住友商事からAI電力＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "2f33854dc4e51a8e",
+      "title": "三井物産社長に山口賢一郎氏 ６年ぶり交代、堀健一氏は会長に―来年４月",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1I0YTlzTnhDQUFtUE1KbzVQMERiZHNubGFkTDBMNk5idEpFOXpzUjdwWXE2a0hmN1BiUC1IdmdoNGhZUExnM2tIWndLTzBxeGdkd0JRTmtGaVZtdXpTd1lIVEJSQ0oxZTF6TmV4cjNqRno3b3RXRTlnZ1VKXzFmSWV3?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-09T22:46:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長に山口賢一郎氏 ６年ぶり交代、堀健一氏は会長に―来年４月 時事ドットコム",
+      "source_count": 1
+    },
+    {
+      "id": "8be5f63a03c4c114",
+      "title": "三井物産社長に山口氏 エネルギー部門出身で初",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VTlHN1lFdUhjWjlMaUhiV2lNdjBoTnFSWkZLdjFQQUpFNUgybXA2Z0Y4a1owbTQwYWp1Rl9tOVNrRF81NlIwcTVNcnFWV05XTHlLelN2NzM?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-09T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長に山口氏 エネルギー部門出身で初 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "5f8449ed7b77d5c3",
+      "title": "三井物産社長、山口氏が昇格",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRXppRjN3RXR6YzhkLWVRb20tRXZ6RG80a0k2UUZibWVsV252aFMxNnpyNWQ5NThQMlNlbHY5dTF5enZBSUVqSmlYZGZPMVN0Q3Q3dEdTQTZyMVZ5?oc=5",
+      "source": "朝日新聞",
+      "published": "2026-12-09T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長、山口氏が昇格 朝日新聞",
+      "source_count": 1
+    },
+    {
+      "id": "3a8c6cdd1c7e3b10",
+      "title": "三井物産社長に山口氏 堀氏は代表権ある会長",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iRlc1VU10NzhTYzVIMmNnZUdobURXR3JRUE5oZ0xKT2hvNDF3aHJscFpxR0hWZUk5Vmg5V2lPY29Vb2NXVFBnMDViYnNUSlJhTWt6NzJEREg4UkJmcjRvMm5HUTB6R0ItRkhVUC04aG5sUUk?oc=5",
+      "source": "www.chukei-news.co.jp",
+      "published": "2026-12-09T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長に山口氏 堀氏は代表権ある会長 www.chukei-news.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "d646786bbb5a6bec",
+      "title": "三井物産社長に山口専務",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PV0FOb0dROG9ETWdHQVBBSVdNRk5UTDhsQmVDcGx3SW1wM1poMklOWV84T2swSVlSemZWeFNyRF9WemhZWUxjWUgtY1BOa2dQWEFiaDQzS3I0bjA4V2c?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-09T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX",
+        "人事"
+      ],
+      "summary": "三井物産社長に山口専務 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
+      "id": "1a9e1741f6138b97",
+      "title": "［登場］初のエネルギー畑出身…三井物産新社長 山口 賢一郎氏 ５８",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zWWVDQkJPenRpdzNTWkJ6MEJGYURpcE1WZ1RUUFJReXp2T3Brd3cza0gzcHJnZ0NQSFBJVDJPRjYzYTh6a0Iwc2pZUmozRHVvZFQ4UVVwdkd1dU1fM1J2ZVo3akI?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-09T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "［登場］初のエネルギー畑出身…三井物産新社長 山口 賢一郎氏 ５８ 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "27579ed3c19ae749",
+      "title": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GX0M4ajE1eVFOYUpLWldTUld1VXZlcTZZMjBISVJHdUpWZVh6X3FIaWVNQXpZRXlkOGRxM3g0dDlNQWFtS1l0ZzB0d3VCdUIweFlVZURtVzY0N0k?oc=5",
+      "source": "note",
+      "published": "2026-12-09T19:56:18+00:00",
+      "company_ids": [
+        "sojitz"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター note",
+      "source_count": 1
+    },
+    {
+      "id": "d29cf612b3a848cc",
+      "title": "三井物産社長 山口氏が昇格 堀氏 代表権ある会長に",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83aWJCSFdCWDFsS2RwSklsSUlOQmdVN0d6Snk1bGxKQXFVQ2szcHRFN2VWbmxuMlh4WHozMWtadTQzVGVCWWdVampRXzcyOWxPVHFudUswYW1WZjVxR3c?oc=5",
+      "source": "沖縄タイムス社",
+      "published": "2026-12-09T18:57:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長 山口氏が昇格 堀氏 代表権ある会長に 沖縄タイムス社",
+      "source_count": 1
+    },
+    {
+      "id": "ab29842db4722b58",
+      "title": "丸紅、米ヘアケアブランドのキッチュ（Kitsch）を買収",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxZ2VteWRqd2N4SzU1ZlphRlhSeERwVHROZmlJQlNLX2NRbXJLR093TlctQzF4cG5zOUZXY01kVGJHV1RzeDNJTmVDR0h0Yk1sNU92SWc4MHlLaEtId2xEeDlhaXIwMHlSSnRpSm03MmtmNlQxdkREQTBhSWtZSFU?oc=5",
+      "source": "Oui Speak Fashion (OSF)",
+      "published": "2026-12-09T15:44:47+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "丸紅、米ヘアケアブランドのキッチュ（Kitsch）を買収 Oui Speak Fashion (OSF)",
+      "source_count": 1
+    },
+    {
       "id": "ba14d53c0970bf5d",
       "title": "三洋化成、豊通と合弁で印に販売会社設立",
       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52ZDdHa2t1bnlEWHUxYk11dHdFSEpwNFZ2LU5MSUIzRjhWSnhFVzQ5T1VkYjJRTHpFWWZDMk1xMUdlbUFVc3c?oc=5",
@@ -119,6 +270,21 @@
       ],
       "tags": [],
       "summary": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "26a680b928dcd73b",
+      "title": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPRkNoTk1PSnZJVmxiV3ZzRG9WZ2FydnM1a0tzXzdyVF9PT3FsUmFVTEdtS1lraEtfb3dWd3dIMGVTdWZFVzNwYkdOclh2Vk55LUQ2NkE0SQ?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-09T11:57:25+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表 TBS NEWS DIG",
       "source_count": 1
     },
     {
@@ -8628,169 +8794,6 @@
         "人事"
       ],
       "summary": "【ＮＰＢ】元三井物産会長・飯島彰己氏が新コミッショナー就任へ １２球団オーナー会議で正式承認 スポーツ報知",
-      "source_count": 1
-    },
-    {
-      "id": "ede14262815eeeab",
-      "title": "彰化沖洋上風力発電、全73基の接続を完了 27年商用運転へ 三井物産ら投資／台湾",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Oa3k3NFpXWjlYZ0p2NlJnRHhTX2RIYkFuUi1hM2RKLWQtVDZOSXk0S2FIbm5zbUVWLUN4YWg2NzUwV1J2LUNrdUFHUzdlNS12azRlcDc1ajd1bG9TXzRJ?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-11-18T04:05:17+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "彰化沖洋上風力発電、全73基の接続を完了 27年商用運転へ 三井物産ら投資／台湾 ライブドアニュース",
-      "source_count": 2
-    },
-    {
-      "id": "c3d1140e5ae5b0d8",
-      "title": "慶大野球部、卒業生の進路発表　住友商事、三菱UFJ銀行、日本航空、日本テレビなど",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmpiWFFESUdIQ0p3X2F3R3R5YnNfX0hPU1hoYmpPN0NyUVJrTGMtVktDZWlBNXBjSDJ2a05QV2NzUUdOWFhyWTROVEVSZTFKS2JmTjJqaEwxMjEyVVFCZW1YcEZlT0lEbE0tTzdILTQyb09BZmpnSExuUHBySXFnbTBfX241SDBjWDBKVFFNUk1XSVJENjBVcHdOYmw0d9IBigFBVV95cUxQOEI2RUNETnltYWJRMHoxQUlIU1RXUVpObm1BakpTVGRodXYwU0RkUnNrc1BGY0wwUFktdE5UeGluQWdnSC1GVnBDdk1BRU1UVHBZLTVuYnBHQXYySGk3ME5aeWxUZ09fNlFXQU1uTlE3bEk5RUotblFKVjM0UUlrSU1fRTRQMEFyTGc?oc=5",
-      "source": "サンスポ",
-      "published": "2026-11-18T03:59:06+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "慶大野球部、卒業生の進路発表 住友商事、三菱UFJ銀行、日本航空、日本テレビなど サンスポ",
-      "source_count": 1
-    },
-    {
-      "id": "027d12b379624e6f",
-      "title": "日本のグローバルコングロマリットがベトナムのファッションブランドとの協力関係を強化。",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXhodXRkVjdjb1drdDBZV1VJRmlEcjJHaDBYOW5MbGxJRmhFN25GMVNDc3d1RkNhY3RuTFlEaGFvOGdrb1lGeW85SUk2QUNLaVJtWnZCVG5lcU1ZQnRZNVlIbGYxUGhDbElxT0pnc0p0dUFtcnpyLUlIR3dmU3BEUzl1N2I2c2hxbkFfdE8zRVRhMjNjY2FPaU9VSzh3OU1rLXNmOEdB?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-18T03:47:53+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "日本のグローバルコングロマリットがベトナムのファッションブランドとの協力関係を強化。 Vietnam.vn",
-      "source_count": 1
-    },
-    {
-      "id": "fa07408a2eaef078",
-      "title": "彰化沖洋上風力発電、全73基の接続を完了 27年商用運転へ 三井物産ら投資／台湾（中央社フォーカス台湾）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1VSy11NS1OZlRScnQ2U1RMMkVlZTJXMTNvRTFIcEE1UlJGMjE3aHFRNVJ6NlJ0NnZvdlBMek1VYUJJbU5ZMFgzQ2w1M3hJMGRUMWZZSGdpVlZpTDlwSTZyQmk4U1VGbDA5N29wSXR5SnNYaUdLZmRxRE01V2h5bVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-18T03:05:17+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "彰化沖洋上風力発電、全73基の接続を完了 27年商用運転へ 三井物産ら投資／台湾（中央社フォーカス台湾） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "c85f5751db31bc1b",
-      "title": "網屋と丸紅情報システムズ、OT環境向けセキュリティサービス開始",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1RZG8zZmp5WU1EOFpIUTViWTVncEpvX1lTRlNGeTBBNy15T1pDaXhycDY4cXNEN2Q5TUtZOW55MUZPeHM1ZVlqbmp4bF9lSWFEQWx3?oc=5",
-      "source": "ニュースメディアVOIX",
-      "published": "2026-11-18T02:11:43+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX",
-        "サステナ"
-      ],
-      "summary": "網屋と丸紅情報システムズ、OT環境向けセキュリティサービス開始 ニュースメディアVOIX",
-      "source_count": 1
-    },
-    {
-      "id": "2a6a5ed087f27563",
-      "title": "AI×OTセキュリティで製造現場を見える化し、対策実行まで伴走する「OT SecurePath」を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ORGFnenZIV21YSlZwaER4bE55dEN6R0ZwVmdXOUFsVU0wVVZzYTVGekVxeWd1U0otXzlJZWMzbGtwOThsdFg3ZjdQQlJ6anQxMEhqbzZ3YUh1bUpiaUxKNlBCTFMxTlFKSnc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-18T02:00:02+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AI×OTセキュリティで製造現場を見える化し、対策実行まで伴走する「OT SecurePath」を提供開始 PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "120fe6703e3b8cf2",
-      "title": "カルーザＣＯＯ兼ＣＣＯに聞く／小売り向け基幹業務基盤で三菱商事と協働 –",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5oV3hfOTBhaHEtU19jQWdnSTZlUWU0bllxTk1pS3BweW9uTGRZWmY1Ti1ZY01ONUYwMll0b3BRUGhlMGxVRlptMXIzaEJlR3BjcGg2Y0RmRQ?oc=5",
-      "source": "電気新聞ウェブサイト",
-      "published": "2026-11-17T21:02:02+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "カルーザＣＯＯ兼ＣＣＯに聞く／小売り向け基幹業務基盤で三菱商事と協働 – 電気新聞ウェブサイト",
-      "source_count": 1
-    },
-    {
-      "id": "9b8a0002a0f8845b",
-      "title": "メタルワンのインド厚板加工事業／「ＩＭＯＰ」の第２工場完成",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1zelJBbm9valhWMnowdHpORHFIM3FuUWVOVkM0NjdEeWM5ZDZCaVlTZjhua1E0UnBkckpXcWNqY2pLMWljT0ZjTkk5aFR2WjJTRkppUWloRHdGbWotS2c?oc=5",
-      "source": "日刊鉄鋼新聞 Japan Metal Daily",
-      "published": "2026-11-17T20:00:00+00:00",
-      "company_ids": [
-        "metalone"
-      ],
-      "tags": [
-        "DX",
-        "海外"
-      ],
-      "summary": "メタルワンのインド厚板加工事業／「ＩＭＯＰ」の第２工場完成 日刊鉄鋼新聞 Japan Metal Daily",
-      "source_count": 1
-    },
-    {
-      "id": "ad7683127f12c2af",
-      "title": "丸紅情報、工場のサイバー対策支援 OT領域、網屋と連携",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FaVc5c29ob0J0OERrRkJoUGViZk5uNi04bElSTk9QbmlzaDlmMEtJb1ZrMV85Rmg4cmtGZDgwSXAtZGhHRzl3SllCOUV3MW00TWYtOUZidU4?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-17T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "丸紅情報、工場のサイバー対策支援 OT領域、網屋と連携 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a8e6114ca90f1d12",
-      "title": "長瀬産業(株)【8012】：株つぶやき",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UOHZSMFEzckxMVTdPa21XV1ctMU1wSUxRSVo2UWttYXFCYzlJTXpSWmdGcW90a2Rocm95QjY1VFRlWERXM0R3QWc1WkxWek9VRHkxYkxtTEc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-17T17:12:53+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：株つぶやき Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "71083542db562497",
-      "title": "豊通とデンソー、ソフト協業で新会社設立",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZZkU0eUgzSjBEODhJdjlfN0FhZG1lOXY4Y2Z0UXhKYUNNQW01X2JmYWdYTGw0Yk1UWWVlSUM3dFRUenZMZGc?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-11-17T15:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "提携",
-        "新規事業",
-        "海外"
-      ],
-      "summary": "豊通とデンソー、ソフト協業で新会社設立 NNAアジア",
       "source_count": 1
     }
   ]
