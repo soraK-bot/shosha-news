@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:58:40.956611+00:00",
+  "updated_at": "2026-12-12T11:41:36.436045+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,66 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "f68dca8057ec74f6",
+      "title": "「ゼロリスク信仰をやめよう」 元三井物産・川﨑佑馬さんに聞く、インフレ時代の生き抜き方",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BaXFJeXNQV1lqTWp1SkNmNFVBeEdIbXNEeHNPVk1sYk84YkNBakJRSnc5ZUtlcGo1Um9CdGxFb2xoZzdsTXdwdGxNNGFfZWdR?oc=5",
+      "source": "www.jukushin.com",
+      "published": "2026-12-12T11:03:05+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "「ゼロリスク信仰をやめよう」 元三井物産・川﨑佑馬さんに聞く、インフレ時代の生き抜き方 www.jukushin.com",
+      "source_count": 1
+    },
+    {
+      "id": "c901f590b39ee4af",
+      "title": "【就職人気ランキング上位3社の平均年収】はいくら？1位の伊藤忠商事は約1991万円、住友商事と大和証券グループの年収や平均年齢も（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tMzhlMHpLdmU2elBOU0g0YjV2YVExQmFQTEdIZjlfZmRBalE3SzVvb1JSbHY3UXE5OHc3NUN0T09lUjY0bDR6ek9xTFYtTUZBSXFzSXozVzdlU2pmUmpQd2N4TmFQd1dWc19pQk9zZkEzd0xrdFBXdWxyMS1zUWc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-12T05:19:00+00:00",
+      "company_ids": [
+        "itochu",
+        "sumitomo"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "【就職人気ランキング上位3社の平均年収】はいくら？1位の伊藤忠商事は約1991万円、住友商事と大和証券グループの年収や平均年齢も（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "47f70486e0b28668",
+      "title": "就職人気ランキング「上位3社の平均年収」はいくら？1位の伊藤忠商事は約1991万円、住友商事と大和証券グループの年収や平均年齢も",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yQjN4NnB1Y3FYczNtdGVHQjF6eXF4bGhkSGg1OVUxVnBnbnI0Wk9UZnktMDZLeTUxVHp0U2pGN1FORnhXMnlnZ3d5N0I?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-12T05:19:00+00:00",
+      "company_ids": [
+        "itochu",
+        "sumitomo"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "就職人気ランキング「上位3社の平均年収」はいくら？1位の伊藤忠商事は約1991万円、住友商事と大和証券グループの年収や平均年齢も LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "c57c2bd1b907e0a0",
+      "title": "2024年1月に新NISAで三井物産株を100株買っていたら？ 配当6回で6万5500円、評価額は90万9600円に（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9PRVJUcTBfRlR1emwyYktodzBtd1RMc3pQYm5mS05SNXJ3UFRWZUpPU0ZvWkxyc3JZZl9abGhwUlZWQzRpd0M2eXM5UDVDVm9FVnVUMHVoSGRKT2tzeEdvc0RudDdZaVRxcXVJSjFjZ2s2VmlOSi15UTExamEzemc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-12T03:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "2024年1月に新NISAで三井物産株を100株買っていたら？ 配当6回で6万5500円、評価額は90万9600円に（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
     {
       "id": "e69ff5e6865a8adb",
       "title": "三菱商事エネルギーと上野輸送、バイオディーゼル燃料使い物流領域のCO2排出削減へ",
@@ -481,6 +541,21 @@
       "source_count": 1
     },
     {
+      "id": "500b3a3d2ff20c1a",
+      "title": "エアウォータが急反落､資本業務提携で伊藤忠が筆頭株主に",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TakxmaG9yRV9pSVhnekJlUGRKTHByMHU4UXNfa2tqaXR3T0JLT0pnN0lXekp2VFNlMlJnOHp4dXRIX3M1WXM2NHZXclE5aGttTG9uSGxaaw?oc=5",
+      "source": "四季報オンライン",
+      "published": "2026-12-11T05:11:50+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "エアウォータが急反落､資本業務提携で伊藤忠が筆頭株主に 四季報オンライン",
+      "source_count": 1
+    },
+    {
       "id": "0c008ff0681fbec5",
       "title": "#49 | Phillips Pharma | Scope | 丸紅株式会社",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PVzMtSndfeE15d0xJRWl1M1JTcWVSV1BFWjBQVDlJdFB1ZkFNMElFTVVxN0RqTEFaZWdISElsR3FsUldKSFJJbVVmWkkxcy12WGNuOXpvZTFhLTlBYThvWmF1MmFLUjdqT2tWV3FSZDVpbjVVeEJUa2JqUQ?oc=5",
@@ -564,6 +639,21 @@
       "source_count": 1
     },
     {
+      "id": "39512db096987da7",
+      "title": "エア・ウォーターと伊藤忠、ガス供給網強化へ提携",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5xTEM0RFBiWTZjTVZqQ1VfajlySWw0TGoyR3RodWFhd2F0WWRlXzlYbV92Z3h4MUhNWDBEaXJtVmVncll3bXJjdnlR?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-11T03:34:48+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "エア・ウォーターと伊藤忠、ガス供給網強化へ提携 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
       "id": "4c47b179d804177d",
       "title": "伊藤忠など4社、東南ア海運を1000億円で買収 エネルギー輸送網拡大",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KcThqdFFoS2JYOVVsV2dtdnpwMndzZk9MeFVBWG9zY0lQeWVyLUlvWVN0WGtsZnhsZG5GSWNtRDdkUUJDVjRIeFVScVRYSlVCR0Yyc29hLXlzQzZUTXUya1A3WjFabmdyRTFMdA?oc=5",
@@ -591,6 +681,21 @@
         "人事"
       ],
       "summary": "三井物産新社長に初のエネルギー部門出身者・山口氏が選ばれた「3つの理由」、“堀路線”の継続が鮮明に | クローズアップ商社 ダイヤモンド・オンライン三井物産の山口次期社長「新たな勝ちパターン見えている」 日本経済新聞三井物産社長に山口専務 来年4月1日付人事（日刊産業新聞） Ya",
+      "source_count": 1
+    },
+    {
+      "id": "60f4f2b78fb58eb8",
+      "title": "伊藤忠商事、デジタル戦略の要は川下に",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclBBdTItTVFCaExudkh4TFRTTmU2UG9WNy1fZGlpMHNDLU45WTNnbkJyY2RneTlCUEFhN2pBSzRHNWJhUktiRV9CZWVUUWtGQnRUUnp2RGdLakQ5RDZrZWY4YnIxMmZwWG9fZUFBTzZ0c2pfRHEtXzlJUFlveXYzNlh1WXhfbnFBMkpHRzBTaUFGMzZxbEdQZzA2azFjazA2d0lheVVXQ19DRzhVZXc?oc=5",
+      "source": "日経クロステック",
+      "published": "2026-12-11T02:38:56+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "伊藤忠商事、デジタル戦略の要は川下に 日経クロステック",
       "source_count": 1
     },
     {
@@ -760,6 +865,21 @@
       "source_count": 1
     },
     {
+      "id": "045b5db69e52dbc1",
+      "title": "エア・ウォーター、伊藤忠から出資受け入れ（時事通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkVVlkMjBIYWt4NE1nRThPd2huZGxEbm1TVFpJTjlVRFRJSWk5eUx5R0RfMWQtMDJxd0poa2xLUUF4bWlQUDdXZ3UzUWRVdUlBZDdlNjZFcGNWbFc0SFRfZVFfRDRDeGxsaUk3M3kyYTgyZGZhT3BEYU8xeHNRM3M?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-10T21:00:16+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "エア・ウォーター、伊藤忠から出資受け入れ（時事通信） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
       "id": "120879f41515fa26",
       "title": "エア・ウォーター、伊藤忠と資本業務提携 印産業ガスに300億円",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mRWtETUdjWC1Db09HMWdlc1VSbVNzTjFKWkpYRDdUaHZVaE9EOFhscFdKeTJrc3VMRHpZWC1ZSVo2S0R2TXRzVlpVdll6RU1mZFVRRWd3ZHM?oc=5",
@@ -820,6 +940,21 @@
         "海外"
       ],
       "summary": "三井物産、ブラジル社に追加出資350億円 ガス配給拡充 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "c453d6fc7df28581",
+      "title": "不適切会計のエア・ウォーター 伊藤忠と資本提携 経営基盤強化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yZzg4cU00TWo1dHRNeFRneGJaMjU2QUVOcGc5LUtYQl94UUVBWXZLazdCdzJCSkJoVEo5SWJYVXlLbzZ0VWdwX01CR3BWX3JzQlF1NW1iSXlLVE16N3RR?oc=5",
+      "source": "NHKニュース",
+      "published": "2026-12-10T18:05:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "不適切会計のエア・ウォーター 伊藤忠と資本提携 経営基盤強化 NHKニュース",
       "source_count": 1
     },
     {
@@ -1303,7 +1438,7 @@
         "投資"
       ],
       "summary": "伊藤忠、エア・ウォーターに950億円出資 12％超保有の筆頭株主に(ロイター) Yahoo!ファイナンス",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "b3cedeb02ad17e93",
@@ -8700,139 +8835,6 @@
         "投資"
       ],
       "summary": "ザライ省は、約10年にわたる土地利用の低迷を受け、外国直接投資プロジェクトに対する是正措置を講じた。 Vietnam.vn",
-      "source_count": 1
-    },
-    {
-      "id": "bbc8e7acb8cb9a62",
-      "title": "【配当利回りは五大商社で最も高い3％超】三井物産の年間配当金は今期140円の予想、11月の中間決算では通期の利益予想を上方修正 今期予想の配当性向は37.6％、2027年3月の権利付き最終日は3月29日 | LIMO | くらしとお金の経済メディア",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE53UzdLYWVyNVZ6a1BCWHNnU3lyaDVQaFpGNFMtVTAtTXZHdHloazVPR0c0X3R4ZHYwWXJoam5GMjZLU0cycUI5ajhEazQ?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-23T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "【配当利回りは五大商社で最も高い3％超】三井物産の年間配当金は今期140円の予想、11月の中間決算では通期の利益予想を上方修正 今期予想の配当性向は37.6％、2027年3月の権利付き最終日は3月29日 | LIMO | くらしとお金の経済メディア LIMO | くらしとお金の経",
-      "source_count": 1
-    },
-    {
-      "id": "4efd171283a19290",
-      "title": "兼松が航空機エンジン部品販売 延びる機体寿命、交換需要を開拓",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xSzg5dVdXZUE5bXRsQmRMSHB4UTlrMk5kemVMdVZJVlgyY2hvUExiR1ByczMwa1JYTEpFTnpsdjM4eGxqZW1Kcm50NVlSWk11RERpREgtRVU1cG0yU2ZLV011dnpIaU1LQ3Rhcg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-23T08:00:00+00:00",
-      "company_ids": [
-        "kanematsu"
-      ],
-      "tags": [],
-      "summary": "兼松が航空機エンジン部品販売 延びる機体寿命、交換需要を開拓 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "d2f6b038d11f7da5",
-      "title": "住友商事が中小企業投資の新ファンド 450億円、出資先にAI知見注入",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pU3gtNDlRY2RBQnEzbnlLVXg4MzdMdjZSMkFKaURCQ2V6Q21LSWk2UG1sX3pOYXlzU0QxUzN3ZXp1MGhVV0hldERvTFFCWnBDZTd4aU14X1dRUk5ITjU2UUkyRXhBX0NiVW9FaA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-23T07:15:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX",
-        "投資"
-      ],
-      "summary": "住友商事が中小企業投資の新ファンド 450億円、出資先にAI知見注入 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "26a5955986836175",
-      "title": "【タイ】丸紅ロジ、アユタヤにペットフード向け倉庫開設（NNA）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMNnM3UWtvQ2RwazVRNTVSTWhiR0VDQ3E4M21XSUN2eVBlX3dhWU1BcElQU1N6U2ZTc2Q0QkdhbTEwS2VNZ3dnQ1d2T3RLWHlYWk5PNXlsR0ZMY00teVBaMXE4SjNLZk5JeWhydDd5VW1KVW9BM2pDUVR4LVZNQk0?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-23T02:30:46+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "【タイ】丸紅ロジ、アユタヤにペットフード向け倉庫開設（NNA） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "c21b733c0baf7b1e",
-      "title": "三菱商事が設立した財団が岩手県復興基金へ1億2800万円寄付 これまでも奨学金、事業者への資金援助など支援 盛岡市",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EbTNhcHpfOUl6bjNYaGNpR29LV2hyTUV4bGNQYmpsQWJTbURVQWR1MlZiQUpSX0w5RE8tNnlQSGR0RzRvRlFsNnJGLXllVFJzUW1rQzM4aGs4RUJfbWxqLTNEOGVOX1BWY1lQbzg4TnJGaDdVZXdFazVDWHNYanM?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-23T02:27:17+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事が設立した財団が岩手県復興基金へ1億2800万円寄付 これまでも奨学金、事業者への資金援助など支援 盛岡市 Yahoo!ニュース",
-      "source_count": 2
-    },
-    {
-      "id": "e4746773d4383a30",
-      "title": "「五大商社」と呼ばれる5社の平均年収はいくら？三菱商事は平均2112万5472円、三井物産は2058万9000円に（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQXhrYmZNN196ZDBMN0lzd2ZOSTRnRTIzT2FpemxQcFRJTWFXSDZfYU4yWmNsNXYxU05wTnl6ZURKN3BoMGNweGdvN3JFOUw5b21ZWklUdUYtZE9PX1NtMjdFT3RWTEJ2OGMzR25GYmNWT3hMWXNaRW16d0wzc1FGWThqcjR6SjdaX0JrYlRB?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-22T23:37:32+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "「五大商社」と呼ばれる5社の平均年収はいくら？三菱商事は平均2112万5472円、三井物産は2058万9000円に（LIMO） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "47561ec7322ee6e7",
-      "title": "丸紅ロジスティクス、タイ王国・アユタヤ県に物流センター開設 ペットフード中心とした国際物流拠点",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWTc4dUhnZkwxS2pURnhxbFZUb1FHR0FIZzZQNWhmdUNMbGxRT2ljZ2R0dUU0SVYwNE14SnZ6ZFNUMDR0T29UdUhWRHcyc2xjNFA5aVYxQnVrbTFxMWZjUjB5bmdfaXhQcWtBb3pab3QzQWtfWHpvTnNzRkhqa1hGTVdvc3VmUQ?oc=5",
-      "source": "月刊「事業構想」オンライン",
-      "published": "2026-11-22T23:32:44+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅ロジスティクス、タイ王国・アユタヤ県に物流センター開設 ペットフード中心とした国際物流拠点 月刊「事業構想」オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "acb19acb3f6318a6",
-      "title": "「五大商社」と呼ばれる5社の「平均年間給与」は三菱商事2112万5472円、三井物産2058万9000円。伊藤忠・住友商事・丸紅はいくらか",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5YVFhLWnRsdW0xMFJPU0hvRkI0V1ZhdU1zUjBMblgzb2UzeHh3ZDduV3FCcF81ZW82RG4zblZha2thYmc5SGZRSXhZRl8?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-22T23:19:00+00:00",
-      "company_ids": [
-        "itochu",
-        "marubeni",
-        "mitsubishi",
-        "mitsui",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "「五大商社」と呼ばれる5社の「平均年間給与」は三菱商事2112万5472円、三井物産2058万9000円。伊藤忠・住友商事・丸紅はいくらか LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "5eb5c31358da9876",
-      "title": "伊藤忠商事、文化シヤッターと資本業務提携、建材調達や新商品開発で協業",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBvLUlVRkhIZUwxWFhmN2dfWkYzbW9kaHFHcDZhdWs5QzA2ODEwaFN6NzdTOU1ER0pVdV9aNUg1bm00N2x6X2NkdjY0WmM2NDZOeExLM3pXcE8xamczaXpNT1M4aGpOcDA?oc=5",
-      "source": "リフォーム産業新聞",
-      "published": "2026-11-22T23:03:19+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "伊藤忠商事、文化シヤッターと資本業務提携、建材調達や新商品開発で協業 リフォーム産業新聞",
       "source_count": 1
     }
   ]
