@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T18:59:06.108226+00:00",
+  "updated_at": "2026-12-12T02:58:40.956611+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,64 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "e69ff5e6865a8adb",
+      "title": "三菱商事エネルギーと上野輸送、バイオディーゼル燃料使い物流領域のCO2排出削減へ",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE03TGNQMWc1R1Nycl9lNnlqSWlMREZNaEFrWFZwaEJEOXdjdldGcFloRzlVQzVwUnpWYm1leTFoZ1NueTI5TVM1Ry1tWQ?oc=5",
+      "source": "LOGI-BIZ online",
+      "published": "2026-12-11T21:00:28+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "三菱商事エネルギーと上野輸送、バイオディーゼル燃料使い物流領域のCO2排出削減へ LOGI-BIZ online",
+      "source_count": 1
+    },
+    {
+      "id": "66dd00e3a4c16783",
+      "title": "世界アルミ需給、27年はバランス／供給増も在庫回復困難か／丸紅予測",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBTYzAwNXNCNzU3ZFRtRHJjdmgxcGduaHh2SE1HaVEwckZaTm5Ubk9xSThzOUZjUmR4akI3alIzYldLd2Y1dkJlRzk0dmJ0UF9ZdlZ6Zmp3?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-11T20:10:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "世界アルミ需給、27年はバランス／供給増も在庫回復困難か／丸紅予測 ニッキンONLINE",
+      "source_count": 1
+    },
+    {
+      "id": "093502dd2c86d19e",
+      "title": "三井物産新社長に初のエネルギー部門出身者・山口氏が選ばれた「3つの理由」、“堀路線”の継続が鮮明に",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1obDN1bEhGVFJJWEg1UWZNSXVuY2xtcmNnUU1YTmtOMXBrMWpTS05feUJKVHJjVTVfSnRwV0lXdGJ4anFXbjBCOEJQYnQ?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-11T19:35:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産新社長に初のエネルギー部門出身者・山口氏が選ばれた「3つの理由」、“堀路線”の継続が鮮明に ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "d96176f39342f80f",
+      "title": "双日は過去最大規模 商社による買収 相次ぐ背景は",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DV0hLempiaTFIRlZJN3czTHZFOXdTamF3QXF2WHpwLUdSMXdYSzZwZmV2Ql93X3lqUzM1cXRvUlJWLVpycXp1b1IxcnZMNWxhdldxSUttMXZoRjllaDcw?oc=5",
+      "source": "テレ東BIZ",
+      "published": "2026-12-11T14:00:00+00:00",
+      "company_ids": [
+        "sojitz"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "双日は過去最大規模 商社による買収 相次ぐ背景は テレ東BIZ",
+      "source_count": 1
+    },
     {
       "id": "98de3823f5e1ea55",
       "title": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週2.1%上昇。(アイフィス株予報)",
@@ -8775,66 +8833,6 @@
         "提携"
       ],
       "summary": "伊藤忠商事、文化シヤッターと資本業務提携、建材調達や新商品開発で協業 リフォーム産業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "e8ae1db7402815ee",
-      "title": "【豊田通商・今井社長】「地球を掘らない」商社の戦い方",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE52aDFmX2g4d0Iza1lEcTRET1EwWFdpQkZWYVRJQy1IdTJGVTFfbzB4ajVtcFgyeTNkRFZMMnRPXzZtbHdFUUFnLUZLdzNWTUlhUTEyU2RwSWVDVElOZFo3QWg0TGdnRXY3?oc=5",
-      "source": "NewsPicks",
-      "published": "2026-11-22T20:30:02+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【豊田通商・今井社長】「地球を掘らない」商社の戦い方 NewsPicks",
-      "source_count": 1
-    },
-    {
-      "id": "c0e37176f931e5c2",
-      "title": "丸紅、インドの工作機械５割増員 車向け強化",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01T05xNVpscHg1UnFieVlrV2RYU216Tnk1Q0tPczJrXzRSSGFJRmo3UHY1LUE5Y01HbTdDQjFHdjNBTXFwZmotWGNxMThZeF9vX2FINjFVWkY?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-22T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "丸紅、インドの工作機械５割増員 車向け強化 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "bceb87fb65c06482",
-      "title": "丸紅ロジ、アユタヤにペットフード向け倉庫開設",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5aUEhGQUliMExOcXJVNG1aVlFHc2NaR29UTElYc2VEbWY4ZVRZTF9MSVZKdk0tMld5RDFfeGNSbDNVdTZyRVE?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-11-22T15:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "丸紅ロジ、アユタヤにペットフード向け倉庫開設 NNAアジア",
-      "source_count": 1
-    },
-    {
-      "id": "adbb523e8181da15",
-      "title": "光陽、豊田通商と日本で宅配用電動二輪を展開",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45S0M3dlRzUFlyaWZCNjhUdDVZTjVOVVZYUGxJb1d0eHU2a0xtUUhBTlNMQmRwODJZTG9rU0RSWmp3ZXFyeHc?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-11-22T15:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "光陽、豊田通商と日本で宅配用電動二輪を展開 NNAアジア",
       "source_count": 1
     }
   ]
