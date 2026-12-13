@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:43:40.339580+00:00",
+  "updated_at": "2026-12-13T01:41:37.501634+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,23 @@
   ],
   "articles": [
     {
+      "id": "b2226d7adefa16a6",
+      "title": "【日本】30%クラブ投資家G、DE&I開示好事例2026年版公表。ANA、NEC、三井物産等6社 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZaXpuZ2l0RzNQYXBlTEtBZ1VmMWFuQXYxMkZDWUVObl9OQmtuaEhFVVVVZlhsc0VjTEFVUzZHTVlHQW1PU3UwaXZJUUNrMTBkMW5Fd1FHSG1wNFR6YXdoQmN1N3dIZFd0Z3FhY2pWTU9lTGc3UUHSAXtBVV95cUxNZXB0aVBmc2xTYXFSNVNoZUNhbDdYU2U0Z2xvYTYtampSVkZZNmRScW9yTDNhR0VfS3ctVlBwd2Nvdmt6NWJFakV4MVkzYl9SZnhQeTExWmFDMUV1V2tULURMdWRTV2RHT3NMXy15ejV5bWpNa1kteVhGUVE?oc=5",
+      "source": "Sustainable Japan",
+      "published": "2026-12-12T22:20:34+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX",
+        "サステナ",
+        "投資"
+      ],
+      "summary": "【日本】30%クラブ投資家G、DE&I開示好事例2026年版公表。ANA、NEC、三井物産等6社 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs Sustainable Japan",
+      "source_count": 1
+    },
+    {
       "id": "f68dca8057ec74f6",
       "title": "「ゼロリスク信仰をやめよう」 元三井物産・川﨑佑馬さんに聞く、インフレ時代の生き抜き方",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1BaXFJeXNQV1lqTWp1SkNmNFVBeEdIbXNEeHNPVk1sYk84YkNBakJRSnc5ZUtlcGo1Um9CdGxFb2xoZzdsTXdwdGxNNGFfZWdR?oc=5",
@@ -135,6 +152,21 @@
         "就活"
       ],
       "summary": "就職人気ランキング「上位3社の平均年収」はいくら？1位の伊藤忠商事は約1991万円、住友商事と大和証券グループの年収や平均年齢も LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "bbf9ce1c20c3aba7",
+      "title": "2024年1月に新NISAで三井物産株を100株買っていたら累計配当はいくらになった？ 分割で200株、1回の配当は8500円から1万4000円に(LIMO)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeG5YQzVONHR3VWd4QWxaRFB5MFdPVVdHaTFRQ1VELTYzTHVub3A3ektQRVZNMWx2ejNrbWtDMVJOV2tPZ0xzWG13MmtFek5rbWJFalhDZXByUzhuQXJRWU9MSWg0NEI2NkszUEVZbElZb2ZaaE4xNzlXd3I2S0RxSVlBZTAwcjg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-12T03:35:36+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "2024年1月に新NISAで三井物産株を100株買っていたら累計配当はいくらになった？ 分割で200株、1回の配当は8500円から1万4000円に(LIMO) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -443,6 +475,21 @@
         "DX"
       ],
       "summary": "［独自］伊藤忠、情報・通信部門が「AI倫理憲章」 システム開発に哲学の知見 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "8f1e22dee7a9161e",
+      "title": "＊丸紅－SBIが投資判断を「中立」継続、目標株価5300円→5250円",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CcnpQQUZoNllEQlB0S1hET3RvYnU4bUtfa3hta3ByR295U2JsNnhXdjVaOGk1V1lsWE9jak55U283bmJudFRubjFRM3NOc1BlczJoYTZSdVZxWkFyUFNwam1vUTljQTNnb3pMcS1Waw?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-11T07:50:03+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "＊丸紅－SBIが投資判断を「中立」継続、目標株価5300円→5250円 TradingView",
       "source_count": 1
     },
     {
@@ -1756,6 +1803,21 @@
       ],
       "tags": [],
       "summary": "伊藤忠－東海東京が目標株価引き上げ グループ全体で収益力強化が加速〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "a035d6aa299c5606",
+      "title": "三井物産社長に山口賢一郎氏 6年ぶり交代、堀健一氏は会長に 来年4月（時事通信）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yZDJMdVRxVVUzVXpqaHJWQjVKbmgtalJRYmJEaDk2bkdZcVJmdmRfNGNQbzRneXZFb1hVNlo4ZWZSZ3hubXBoSFJ2LTIxRl9DMmpTWXZHN24zbWNOTUhVYUFpR0REdTMyemlPb1o5eXB3ajRJZjd5R2N2TVY1b2c?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-10T00:38:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産社長に山口賢一郎氏 6年ぶり交代、堀健一氏は会長に 来年4月（時事通信） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -8773,68 +8835,6 @@
         "就活"
       ],
       "summary": "総合商社5社の平均年収、1位は三菱商事の「2112万5472円」。伊藤忠商事は1年で186万円増え、5社とも全国平均487万円の3倍超 LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "21a018151d8a2d96",
-      "title": "三井物産、今期配当140円へ 5期で2.6倍、累進配当を29年3月期まで継続",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5oMFNDSWp4QXRYa2Ztc3ZxTUNuQUEwd1g0UGlTVXltX2FEelFBQm16YXJMTE1Pd1Z2ejZMd3dTVmVhZ3ZFZTNGWU8tb2VPUTlXYjR0UWNuNEp6LTY4bWxXc1JiOVlfZ09SLUpud21OV1pBdFB0?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-23T10:25:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "三井物産、今期配当140円へ 5期で2.6倍、累進配当を29年3月期まで継続 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "c7324c56558a4455",
-      "title": "【配当利回りは五大商社で最も高い3％超】三井物産の年間配当金は今期140円の予想、11月の中間決算では通期の利益予想を上方修正(LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUGQ3eEtsME5INGpFVWZodnhCTUJxclpzTExfZXpvTjRpTy1ubl9udURwQTc0UTBlblBKVDROZG5LRmt0Rjc4anVnZ1BTbkhoMVVIWEV6WFBnNVhub3NyekI3MkFtWWZQa2pMMHZiRU5ETkZNZXcyQVFRd09wSFYzOVhyTV8tY1k?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-23T10:05:33+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "【配当利回りは五大商社で最も高い3％超】三井物産の年間配当金は今期140円の予想、11月の中間決算では通期の利益予想を上方修正(LIMO) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "74a50987b6ec9bd4",
-      "title": "中期経営計画で「累進配当」継続の＜三井物産＞年間配当金は5期で52.5円から115円に（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSGUzd0Q0U0pwU2JhVjRrc2h2SXMyWlFGclJLT1hkTGJ5eDNBekJwelAyVWdZYzNQaEhMNS1XdGVyd3ZCMHdUNndfSWpweGlFenVBQmdkcGlDMk1XOVZqaTl5c2d5aEVfREdhVW5kZVNWRWVZZlZLTHE4djZsRWVKUzRiUHZ0UzBf?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-23T10:05:33+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "中期経営計画で「累進配当」継続の＜三井物産＞年間配当金は5期で52.5円から115円に（LIMO） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e9481f74e7f89c77",
-      "title": "ザライ省は、約10年にわたる土地利用の低迷を受け、外国直接投資プロジェクトに対する是正措置を講じた。",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlgxSTlFVHRfYjl5TEdaUno5em9fQV9wOGZyVDdMNkRVOVN5MnFzWXFuR2tYWkZzRWhJeFgyVjJXSlFwcXhya0tDalpVdnZ1bzRnbktIS3BLX2FBd1FkRWFpa0lTZ2ZZWTE3ZUdFMWU2MDdsaUt4NVZyRDFLRzZwckZ1Ti1GbmZDQW0taFlBUUE1TWZGRzNLT01TNXBWMnRHNU5R?oc=5",
-      "source": "Vietnam.vn",
-      "published": "2026-11-23T10:01:30+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "ザライ省は、約10年にわたる土地利用の低迷を受け、外国直接投資プロジェクトに対する是正措置を講じた。 Vietnam.vn",
       "source_count": 1
     }
   ]
