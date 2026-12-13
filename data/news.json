@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T01:41:37.501634+00:00",
+  "updated_at": "2026-12-13T09:25:11.602853+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,19 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "9513572e681b1515",
+      "title": "伊藤忠と社員70人の岡山のメーカー、「滑らない靴底」で世界最大手の伊ビブラムに挑戦",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5xeHU1OUw1cmx6OGgxaW1NYW5md2dnaFJWWUZNRTRxZk9hTmx1enJGUm1naFhicU5rbzR6V2MzekRrNkpuN1FZNkYycEV6ZS1ZWVhmR1czb3lSNW9EUDVwNEZFM1g?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-13T05:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠と社員70人の岡山のメーカー、「滑らない靴底」で世界最大手の伊ビブラムに挑戦 読売新聞",
+      "source_count": 1
+    },
     {
       "id": "b2226d7adefa16a6",
       "title": "【日本】30%クラブ投資家G、DE&I開示好事例2026年版公表。ANA、NEC、三井物産等6社 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs",
@@ -478,6 +491,19 @@
       "source_count": 1
     },
     {
+      "id": "e81507a641e9e5dc",
+      "title": "丸紅(株)【8002】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xZFppc1ZoZl9WRUNSV1VQRVpSM0ZHLWQydnBGSExJUmp5QTR3Ml9nM3NBdmlfMlpIUVBzOUF5N2NsMWV4UWdXNWlkc1IzZ1hkMnc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T08:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅(株)【8002】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "8f1e22dee7a9161e",
       "title": "＊丸紅－SBIが投資判断を「中立」継続、目標株価5300円→5250円",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CcnpQQUZoNllEQlB0S1hET3RvYnU4bUtfa3hta3ByR295U2JsNnhXdjVaOGk1V1lsWE9jak55U283bmJudFRubjFRM3NOc1BlczJoYTZSdVZxWkFyUFNwam1vUTljQTNnb3pMcS1Waw?oc=5",
@@ -642,6 +668,21 @@
       ],
       "tags": [],
       "summary": "伊藤忠丸紅鉄鋼グループ 大阪藤紅会に240人出席（日刊産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "f4c383f67384c567",
+      "title": "エアウォータが急落、資本・業務提携で伊藤忠が筆頭株主に",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5fYnZ0bTNNOTZhb2VNVnR0YnlKaHVMdHBKN3otUTJaRmdmTTd1TGpzMGd1Ri1NV1pfX2xwUXlKV0pkVV8xM1R3emZJTTc3M1ZNdVBNVVE0Y0pCWHFBalk3dw?oc=5",
+      "source": "株探",
+      "published": "2026-12-11T04:20:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "エアウォータが急落、資本・業務提携で伊藤忠が筆頭株主に 株探",
       "source_count": 1
     },
     {
@@ -987,6 +1028,22 @@
         "海外"
       ],
       "summary": "三井物産、ブラジル社に追加出資350億円 ガス配給拡充 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "9bd982f86d0b4a3e",
+      "title": "豊田通商、水素還元鉄の独社に出資 ナミビアに供給網 - 日経GX",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56dmZCanlyTkctSko1aUJENk10MEswNktOQl82UHc1eGM1aHlLdFNEdXRaeXVWYVVPajROYkN4eHc5RXVhdVQzc3U0cXdwWVBIYlh4ZHFUNm50NzYxVVlFRW9FZmVyZ1cwbi13MGhCMm5hSlJULV9R?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-10T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、水素還元鉄の独社に出資 ナミビアに供給網 - 日経GX 日本経済新聞",
       "source_count": 1
     },
     {
@@ -2510,6 +2567,21 @@
         "提携"
       ],
       "summary": "三井物産社長に山口氏 堀氏は代表権ある会長（共同通信） Yahoo!ニュース三井物産社長に山口氏 ６年ぶり交代、堀氏は会長に―来年４月 時事ドットコム三井物産社長に山口賢一郎専務執行役員、堀健一氏は会長に 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "fda04230879441a8",
+      "title": "三井物産、山口賢一郎・専務執行役員が社長へ昇格へ…堀健一社長は代表権のある会長に（読売新聞オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lWk9rUjloaFJoLURNTTEwNHYxZ0ZFcVlVcnFGdU9iT3dKaWN0R3hYSG1VU3o4MlVLbmplWjVTbC1yYXBsWHpkajFoS0NaM0FBaE9ObEplcEZvQzVuOHNzV1ZENFRaVFJTTWRBcnVqTDBFYVdGbl9aY1oyd0Zrdmc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-09T03:10:22+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産、山口賢一郎・専務執行役員が社長へ昇格へ…堀健一社長は代表権のある会長に（読売新聞オンライン） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -5694,6 +5766,19 @@
       "source_count": 1
     },
     {
+      "id": "f2bc748cd923bcd3",
+      "title": "長瀬産業[8012]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZFExMDZway1JVThfejE3OVBEaU9ZY3I1SU9LUUJ4VFloVERoQlFoT2M4VjV5b1phUGl2b2w2dWtJcWpsdzVRcGFRU01WRUVSWlVSV2ptYzFZOUFuWC0yYXE0dG9yeXZYbGE3bA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-02T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業[8012]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "b8c99fcb81245d7e",
       "title": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpTUpEd21aN2NvY0dpSjdFU0xIYzNuTEJocHNYSHJyMERSanEyZW5UU1ZJQXlEX2h5eTFFZmFmY0Z5NEUyNlJVQ1VySnR5MWNCYW51dlBvN3NkV3VURXBBcWdhMDNRVlpUOC13clN0U2FOR2x6?oc=5",
@@ -6014,6 +6099,22 @@
         "DX"
       ],
       "summary": "繋ぐ力－作戦術から読む伊藤忠のデジタル戦略 株式会社伊藤忠総研",
+      "source_count": 1
+    },
+    {
+      "id": "a966a16b98f91478",
+      "title": "三菱商事[8058]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4ZC1HR3FlaF9ybDhqXzNiMlZ3Uk84d2NFdFc1U214ZmpULWhEU1lkY2tma2xfdjNsTGx3US01MkNVeUNFczJOXzBRSlozN0tNdDRjLUZNdWRiaDRtMm1jMzRmUVBzQkFkZ3c?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-01T08:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三菱商事[8058]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8733,108 +8834,6 @@
         "DX"
       ],
       "summary": "丸紅ロジスティクス タイ・アユタヤに物流センター Daily Cargo電子版",
-      "source_count": 1
-    },
-    {
-      "id": "0c7a253e91bba9e7",
-      "title": "【豊田通商・今井斗志光】人を伸ばす「越境」のつくり方",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9tY2I3cW5taG54dEV6WHFZNndadjlYY1otekxxem11UnJtSDdpenVyajFsUGprc2NOZTFPYXM2aTVwRVByRjdzendiZ05Ia2x6UHlZ?oc=5",
-      "source": "NewsPicks",
-      "published": "2026-11-23T20:30:03+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【豊田通商・今井斗志光】人を伸ばす「越境」のつくり方 NewsPicks",
-      "source_count": 1
-    },
-    {
-      "id": "f06e0b01a481ee28",
-      "title": "2027年に上がる株：インタビュー「AI投資の過熱で27年は調整局面へ 日本はAI活用モデル国に」今村卓・丸紅経済研究所社長",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBlQkdqLWZ0ZW9IbnB4UXA2WGtNdlFmU0VIY2wxMEdkQ2ttUVdpRG9yRC0wZG1LRnNYNEdhdGQzdEstTzdxZFpCTmlLdmhxNGxDVmVlM1FTb3p4OUZnTlVBeHBnMHFLaXJQamtoSUMzTzhiQXBRdDBocnYtaWFFbDA?oc=5",
-      "source": "週刊エコノミスト Online",
-      "published": "2026-11-23T20:00:51+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX",
-        "人事",
-        "投資"
-      ],
-      "summary": "2027年に上がる株：インタビュー「AI投資の過熱で27年は調整局面へ 日本はAI活用モデル国に」今村卓・丸紅経済研究所社長 週刊エコノミスト Online",
-      "source_count": 1
-    },
-    {
-      "id": "f8fa22d953abcbfd",
-      "title": "三井物産、与信コンサル本格化 海外企業の格付け拡充",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qR0FHNmhYNnJ0dEVDU0x6TWNleUlRSHhPOXhFNFd2Nzc0cngyRlRBSV9yZ2dVX1NYbkNMQm9XYXgyaU13ZlM2MmFnVUlkMFF1VE5mS1FyOFE?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-23T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "三井物産、与信コンサル本格化 海外企業の格付け拡充 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "231af146ba951aa4",
-      "title": "伊藤忠、ファミマ無き「第8カンパニー」 近づく縦割り打破の本懐",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5PWDJ1Y1hkTEF1RnNBcFZoSGR3TzhFS1pVS01HYnc2dmxpV0xMTVA1WUNjMXM3VlN6eXc0QW1PUncwc2FaMTNCamJFWE8zdDJfZDU0Wl9CRjhCVHV3TFdhcGsyZkFFZUYySDJzSA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-23T20:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠、ファミマ無き「第8カンパニー」 近づく縦割り打破の本懐 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "79252c03d59e4d6c",
-      "title": "SDGsへの取り組み評価、豊田通商やソフトバンクなど上位",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zRG4wcjhldUVDRnhsbzNtWk5HWnYwZFVYWGQxZVlKendHME1CQUxfeGNsbUhjMkRiQjREbkNaeW94bzY4T2VPSGVFbzd4bWd4aVo0NHo2RFBlb19sZzhjeTlpR08zaVp1MHJacA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-23T17:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "SDGsへの取り組み評価、豊田通商やソフトバンクなど上位 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "8888cc1254ed86df",
-      "title": "伊藤忠商事の平均年収は1991万1534円で1年に10.3％増、総合商社5社はそろって上がり2026年3月期の5社平均は約1957万円（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EX1pDWjBvYnJXYTJsaTFkT3E0T09yZ2ozZ1RoQkFGdzMwUFRHUjQ3cncxMkVGVHZ1TUdEVmJNS2pGUDd2UDlkSWZzX0ljWWlCeWNkVzJvemhpWjl2VkdNRjF5dlNaajJpV1EtTUpCQUNEN1RxdTZMeGlaTmJGUVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-23T12:05:33+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "伊藤忠商事の平均年収は1991万1534円で1年に10.3％増、総合商社5社はそろって上がり2026年3月期の5社平均は約1957万円（LIMO） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "6d6e6cb2de946c32",
-      "title": "総合商社5社の平均年収、1位は三菱商事の「2112万5472円」。伊藤忠商事は1年で186万円増え、5社とも全国平均487万円の3倍超",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JTzRGNXRwWVRhYXE3dlJvQmdzcnlFaUtkNi1wS0ZNOWlkcHFzbzdkaXNGVlBOTm5oOUl3X0FNNUNuNlBmaWdQeEdCdDE?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-23T12:01:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "総合商社5社の平均年収、1位は三菱商事の「2112万5472円」。伊藤忠商事は1年で186万円増え、5社とも全国平均487万円の3倍超 LIMO | くらしとお金の経済メディア",
       "source_count": 1
     }
   ]
