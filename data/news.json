@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:25:11.602853+00:00",
+  "updated_at": "2026-12-13T16:59:45.819276+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,23 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "fda672ecb0cf84f8",
+      "title": "伊藤忠商事／エア・ウォーター 資本提携、インドで物流拡充 | ロジスティクス | ニュース",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSVlZZzc5Q3FDTzhVUWVrNlVQdG5URnVENHNNRUxFMGVlN3JIeV9IZjIwLTVQLXljNDNnVEQ5ck9ISldEcVJBQUFUU1QtclFzYXBqX2VRWnFtTmNKQUNXaENoTDRkaXRCMGc?oc=5",
+      "source": "Daily Cargo電子版",
+      "published": "2026-12-13T16:05:58+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携",
+        "海外"
+      ],
+      "summary": "伊藤忠商事／エア・ウォーター 資本提携、インドで物流拡充 | ロジスティクス | ニュース Daily Cargo電子版",
+      "source_count": 1
+    },
     {
       "id": "9513572e681b1515",
       "title": "伊藤忠と社員70人の岡山のメーカー、「滑らない靴底」で世界最大手の伊ビブラムに挑戦",
@@ -504,6 +521,60 @@
       "source_count": 1
     },
     {
+      "id": "5b8c43215a19bc7a",
+      "title": "住友商事(株)【8053】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYWFpaNlFxWUxjM1p2blBFb1QxeFV4YzcyQmJEQ3UwR20yMGdJZlJuSWtyMzNNcnVsVlJHNGl0SjZPOHE5RENyb3lxNFBWRkN0SUE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T08:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事(株)【8053】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "fcc4881ed007646c",
+      "title": "住友商事(株)【8053】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB4VldINUJtVDdIbEhDWUYxai1QcEN2N2FobDBnVHBESlpvM2d2clhUZDI1WmNOdTZnd0Q4SGVVNWt6dHhDanMtMkNOS1hVZ2d6YmxoWHlMSkpEdw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T08:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事(株)【8053】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "f161de30446aca2e",
+      "title": "丸紅(株)【8002】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jWnppbk0yMWJjc3JLMmxZaktJUXlfS3NyZ3RDY0hkVWVyd1FXSFZ2OW51UHZWNEZMY2hBN1VYNzNIUURFN19IVk1JNkxxeU9WNVo0Um9Bc2Rsdw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T08:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅(株)【8002】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "29154acd1aeeb0c2",
+      "title": "長瀬産業(株)【8012】：決算情報",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zcXA4ZlAyMUFnYjdBZnNJdlJGaEJwZzFJWnVpZjVuMXJwLXAwMHNrSWVUTlRIV1NncVV2dG96TFhhUHJ4REd0SkNPTXl2R2JBdWxVTnNMUGtfcXBuTjZlYg?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "長瀬産業(株)【8012】：決算情報 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "8f1e22dee7a9161e",
       "title": "＊丸紅－SBIが投資判断を「中立」継続、目標株価5300円→5250円",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CcnpQQUZoNllEQlB0S1hET3RvYnU4bUtfa3hta3ByR295U2JsNnhXdjVaOGk1V1lsWE9jak55U283bmJudFRubjFRM3NOc1BlczJoYTZSdVZxWkFyUFNwam1vUTljQTNnb3pMcS1Waw?oc=5",
@@ -559,6 +630,51 @@
       ],
       "tags": [],
       "summary": "三菱商事エネルギーと上野輸送／バイオディーゼル燃料活用の取り組みを開始 トラックニュース",
+      "source_count": 1
+    },
+    {
+      "id": "d475a1de3cfc775a",
+      "title": "丸紅(株)【8002】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94M3NCN3B4aktIMXhJWUZncEY3VUNlZTNUVzNwenJqUWhIX3BqNlJHLWZkd0FXQ1hSY0NERWU5Zng5cU5nLThQa1BDRkYwbVdObllWYlh4b2lTaHhYbU00?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T06:55:21+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "丸紅(株)【8002】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "cd31dc264340f398",
+      "title": "住友商事(株)【8053】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1cHZLYjFzTmFNc2VuYm9rNGpENnl4M3E4N3EzejRRSTVaVkE0UE5TcjRORVQwNEJFRko3anhUcXJSVVpPenJ0Nzg3T1RfYi1ocUZib19LLUF6aUJDYi1J?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T06:55:05+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "住友商事(株)【8053】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "dd4d4baf9e7bd5b5",
+      "title": "伊藤忠商事(株)【8001】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45VUdkaVA1ZURmNk5mclBtUkZhTkMzenhiQ0dOTkE1OE01T3BXVHhYUWQtdDkxS1BkcVZVVkVDVzlMSHhxenFEdHNMWnB5eWptcHZYZWpnZFFrdEJDQzFr?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T06:54:08+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "伊藤忠商事(株)【8001】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -1310,7 +1426,8 @@
         "itochu"
       ],
       "tags": [
-        "投資"
+        "投資",
+        "提携"
       ],
       "summary": "伊藤忠商事、エア・ウォーターに525億円出資 野村絢氏の株も取得し議決権最大18.5％へ（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
@@ -8723,117 +8840,6 @@
         "食料"
       ],
       "summary": "「食べてキレイに」が新市場に 三井物産や＠cosmeなど４社が提携、食品メーカーの技術を美容へ（日本食糧新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "f42529d4fcef750e",
-      "title": "1/27（水）教育格差シンポジウムVol.５『学習支援がひろげる子どもの未来－支援ノウハウの実践と持続可能な活動モデル－』三菱商事ビルディング（東京・千代田区）にて開催",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNQnJIbHFfMlFwR1V5VHBMN2FxWmxEbWdEZmpmQlRvLTljTlI3U2dmVEZhYXBCck5Sc0kxbk9uZ1ZXeXE3SGtYRzVzbnRHaG1veDlfWmhQWlFId0VCNkdxUG42ZzB1eUxxV3c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-24T04:00:01+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "1/27（水）教育格差シンポジウムVol.５『学習支援がひろげる子どもの未来－支援ノウハウの実践と持続可能な活動モデル－』三菱商事ビルディング（東京・千代田区）にて開催 PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "635dddc72e997a71",
-      "title": "所沢市小手指にNSC(近隣型ショッピングセンター)が誕生 「マチノマ小手指」竣工",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1jZVFFb3dPV2tId2JDbVpkQmpaWTgzS0twUzZqZmtLMlNIMGdBVU9wVHpabGk4NjJXOFZyR0I0NXAtQ29Ka0NOS0hYcUVEQQ?oc=5",
-      "source": "アットプレス",
-      "published": "2026-11-24T04:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "所沢市小手指にNSC(近隣型ショッピングセンター)が誕生 「マチノマ小手指」竣工 アットプレス",
-      "source_count": 1
-    },
-    {
-      "id": "c837b86d3bc7fe40",
-      "title": "台湾KYMCO、豊田通商と日本向け電動二輪車の販売代理契約",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvaWZHT3lJUjBSU3hHYU9rTjBZcWlJUnV4VjFQcHRpdVo1em1kdmJiakFqZ3V6V1oyZnQ0TzhRdUZwMmlPZ3dfWDlIZXY2aURfUmJ3M2xINWNVSDlrdENJMUhVZlpQVU9n?oc=5",
-      "source": "ashu-chinastatistics.com",
-      "published": "2026-11-24T02:51:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "台湾KYMCO、豊田通商と日本向け電動二輪車の販売代理契約 ashu-chinastatistics.com",
-      "source_count": 1
-    },
-    {
-      "id": "5c2bcebeabbcb306",
-      "title": "伊藤忠丸紅鉄鋼、鋼管・鋼材販売の大日鋼業を買収 : M&A速報 : M&A情報データサイト | レコフデータ運営のマールオンライン",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPeXVuTlVqUExTV0YydDZKd05odUZSUXBiM1dwTnJ3NjNjQnU1TzdFaDQ2TXByaW81bzQtTnF5cmxMUUxWakZmSnpuYW5SNk1zUXh4a29TZw?oc=5",
-      "source": "マールオンライン",
-      "published": "2026-11-24T02:43:00+00:00",
-      "company_ids": [
-        "benichu",
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠丸紅鉄鋼、鋼管・鋼材販売の大日鋼業を買収 : M&A速報 : M&A情報データサイト | レコフデータ運営のマールオンライン マールオンライン",
-      "source_count": 1
-    },
-    {
-      "id": "c95c8858b51d85db",
-      "title": "家庭料理テイクアウトの「マチルダ」、三井物産本店オフィス内社員食堂に新ステーションをオープン",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9weF9wWlZGTG84WnBFUlphaTZFb0V5YmdHYXFjZHVPLXJ4alBBWlRoMFh0VlpyaVZxUE5zNDU4bFREOVRIR0VaXzRQNGxGZGs1X3RjRVZjemhPdDhjaTdydUlVOXFWTU5zZHc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-24T02:00:02+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "家庭料理テイクアウトの「マチルダ」、三井物産本店オフィス内社員食堂に新ステーションをオープン PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "702ea34bd9e3b9b3",
-      "title": "寄前【成行注文】売り越しランキング ソニーＧ、日立、伊藤忠 [08:35](株探ニュース)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQ0R5cGV5dWIzenVWQ2RsVUhTY25GMDdRMGJKaThHUnl3LVdhSXpxWDVVWUdldHRUdnpSUFp3M04zbTg0YXNHZm5rVHJabTBpd1ZoUTNCVVE5NUFpWWVYZy1BLV93U1RvakhwV1d1dG9LNVZXMWpuM3ZTUi1QOGVuQlN0czlHTEk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-23T23:51:05+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "寄前【成行注文】売り越しランキング ソニーＧ、日立、伊藤忠 [08:35](株探ニュース) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "ed4c30bd5c9e1620",
-      "title": "三菱商事、最終節に敗れ暫定4位 昇格の可能性は残す",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5RNVA5d0Uwcndnc3BNTVpZQWdVb2s3b0o2V0lvR0R5Wk1CVWdaVnpIdXJrS2pYd29FdU82MVhoUGIxb01kelFUcnpDMzQ2YUI4Tm0wNGFOaDc3RDhIcG5v?oc=5",
-      "source": "東京サッカー [TOKYO FOOTBALL]",
-      "published": "2026-11-23T22:02:28+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事、最終節に敗れ暫定4位 昇格の可能性は残す 東京サッカー [TOKYO FOOTBALL]",
-      "source_count": 1
-    },
-    {
-      "id": "c438b7f089e13bab",
-      "title": "丸紅ロジスティクス タイ・アユタヤに物流センター",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaUtzRDdkMXNBenVZajRpMVoyaGlfVEhQNlU2OTNGRDNlX1AySEFfSUJxbjFiSG5xZWswYXk0Q0pnVTJIb0Zsd2dMWjRXZkI4UVN4bldteUo0RDZETlUwaWtMb0xla0lXeGc?oc=5",
-      "source": "Daily Cargo電子版",
-      "published": "2026-11-23T22:01:04+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "丸紅ロジスティクス タイ・アユタヤに物流センター Daily Cargo電子版",
       "source_count": 1
     }
   ]
