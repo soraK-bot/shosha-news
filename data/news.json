@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:59:45.819276+00:00",
+  "updated_at": "2026-12-14T01:29:26.805865+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,82 @@
   ],
   "articles": [
     {
+      "id": "52135f3696e00395",
+      "title": "商社の経営戦略 ＡＩ時代を迎えて／ＪＦＥ商事 祖母井紀史社長／国内再編で付加価値高める／ＡＩ活用、「判断力」が重要に",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBISkVwWmhXcjZ2MkR5bm1fd3VDSmlDSW1iTER1Q0hjSEpwRGd1NTdQZE1oRlRJcllxbFhtNVdxX3JEMEhGSV84d0kxMEl5RGVEekF1bmNFTTZCZEZGYVRkbFJoTQ?oc=5",
+      "source": "WEB産業新聞",
+      "published": "2026-12-13T20:00:31+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "商社の経営戦略 ＡＩ時代を迎えて／ＪＦＥ商事 祖母井紀史社長／国内再編で付加価値高める／ＡＩ活用、「判断力」が重要に WEB産業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "d73b9f5657289f4d",
+      "title": "三井物産・堀健一社長（超短波）",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE54ZHBPX0JTbVdabVBsY0lrRnhPYnhQWE02UlJvbmZoWFB1R1oyODlZUFVNN0FzU0Z5MG9zYUtDYlR4em9KY0ZfbWNVUkNSaFlRMFQ4?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-13T20:00:24+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三井物産・堀健一社長（超短波） 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "ebad91d30aebc805",
+      "title": "エア・ウォーター、再建へ伊藤忠商事の出資受け入れ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fUDZqMmM0ekUtdlFxVldleThBSUFUNkJzcjFZY1l4aHlybW1EdEZsRFZaTUx6UGZacmN3ZjZ1eEVNX1RqbEdhZ2I0ODI2RGtnWm40?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-13T20:00:24+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "エア・ウォーター、再建へ伊藤忠商事の出資受け入れ 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "7c0d5a0b62027ed9",
+      "title": "丸紅、牛のメタン9割減らす海藻飼料 Jクレ創出30年に",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Ed3dFZEotY3dYZzdtQlh2aVdmSU9pRmRxVzVzOEllZjRXWmVMcjc1X2lYQlIyQVFFdnhSR3JveHo5WjBmYU1mQ1ZzX21DeHBhXzJUbkJLaHp2MEExaWJFcHVUelIxWEY3V0ZUTUFkbmlyaUdvOXQ0?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-13T20:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "食料"
+      ],
+      "summary": "丸紅、牛のメタン9割減らす海藻飼料 Jクレ創出30年に 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "cff477774b2ac8b1",
+      "title": "ＪＦＥ商事／中計折り返し、今後の施策／祖母井紀史社長に聞く／「ＪＦＥ商事スチールクロス」発足へ／「リソース生み、川下へローカルで展開」／造船向け「全分野にアクセスできる強み発揮」",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFNm9DbG4tOU41UFRuU1NrMzFEWUlZRVU2OGV6YVAtNWJfRDNZV3JDNGNEUE5Zb2pRamxXVHFfM0xtTmpzNTZDRzZiNVltNTFua2RsRWhFMll2R0p1d0E?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-13T20:00:00+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX",
+        "人事"
+      ],
+      "summary": "ＪＦＥ商事／中計折り返し、今後の施策／祖母井紀史社長に聞く／「ＪＦＥ商事スチールクロス」発足へ／「リソース生み、川下へローカルで展開」／造船向け「全分野にアクセスできる強み発揮」 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
       "id": "fda672ecb0cf84f8",
       "title": "伊藤忠商事／エア・ウォーター 資本提携、インドで物流拡充 | ロジスティクス | ニュース",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5nSVlZZzc5Q3FDTzhVUWVrNlVQdG5URnVENHNNRUxFMGVlN3JIeV9IZjIwLTVQLXljNDNnVEQ5ck9ISldEcVJBQUFUU1QtclFzYXBqX2VRWnFtTmNKQUNXaENoTDRkaXRCMGc?oc=5",
@@ -137,6 +213,21 @@
         "投資"
       ],
       "summary": "【日本】30%クラブ投資家G、DE&I開示好事例2026年版公表。ANA、NEC、三井物産等6社 | Sustainable Japan | 世界のサステナビリティ・ESG投資・SDGs Sustainable Japan",
+      "source_count": 1
+    },
+    {
+      "id": "66da04c940cf8b5a",
+      "title": "【売買】三田駅近くで開発用地を取得、住友商事",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KNXNpTHpRcXRMN3NjLUVSbGFPYmZjR0tqYW5SWFRUUENBUl9hTkpka3p2Rk1FUXdVTk9TV011eVdic0pmQUxHMHkxQWlRTTlqeEdlOGJteFk5cTJFNkFlRlV3?oc=5",
+      "source": "日経不動産マーケット情報",
+      "published": "2026-12-12T21:01:31+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "【売買】三田駅近くで開発用地を取得、住友商事 日経不動産マーケット情報",
       "source_count": 1
     },
     {
@@ -633,6 +724,19 @@
       "source_count": 1
     },
     {
+      "id": "71b56bd57daeb8ad",
+      "title": "三菱商事(株)【8058】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE41MHNNbmFfMHhUVTR2NmNOSkU0VlNjMVlWMmtrcUM3UnpXOWpxN252Rmh5SlB2Vjg1bG40NVBpaDBldEFCNzVKMHlZWGU4bndUQVJ5bjVPOTVfZw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T07:09:22+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事(株)【8058】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "d475a1de3cfc775a",
       "title": "丸紅(株)【8002】：今の株価の理由は？値動きの背景をAIが解説",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94M3NCN3B4aktIMXhJWUZncEY3VUNlZTNUVzNwenJqUWhIX3BqNlJHLWZkd0FXQ1hSY0NERWU5Zng5cU5nLThQa1BDRkYwbVdObllWYlh4b2lTaHhYbU00?oc=5",
@@ -931,6 +1035,21 @@
       "source_count": 1
     },
     {
+      "id": "030ca96cbe644649",
+      "title": "エア・ウォーター---大幅反落、伊藤忠の出資受け入れを発表(フィスコ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNlk4S2NGSUFWX0drak1HdHE0SWV5cl9CbUtubXdTcUNfcDhxMUtCYWlqSnVvOXktbTYtUXBLY281endIeURubmo1M1BTZEd6a0lCTlBfbEtCaEt0VTBKNHE1bU9JVWRxTS1pY3F6WjRldzRjSnJ0eVdDWUNhdlJVODZJOVk3OGc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T01:43:28+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "エア・ウォーター---大幅反落、伊藤忠の出資受け入れを発表(フィスコ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "930f723e0b9f7e8f",
       "title": "エア・ウォーター---大幅反落、伊藤忠の出資受け入れを発表 執筆 Fisco - Investing.com",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZMHM3YU5sNUNkWXp0dERzNVBVOW4ycm5URlQxRHBjTkFnS2stYkNINEpQTlY3VXJKUXI3LVkxaC1Xb3JEY3kyZTRUTUJ5QUVVYTh5OEVtcWtfMkcwb1UwR3c3M0JrckRSTld4bS1rb0M?oc=5",
@@ -1081,6 +1200,19 @@
         "投資"
       ],
       "summary": "エア・ウォーター、伊藤忠から出資受け入れ（時事通信） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "c37b48a2434af52d",
+      "title": "伊藤忠、エア・ウォーターを持分法化へ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9IdjBNbTZBbjZEMXNaSmlOdUpoMjg1VHB2WU93RXh0Rk41Q3liNXdmNVJzdHl6YXJvM3gyMGJPWkJ3QmhHWi1WLWpPcEJ0ME5yZUIw?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-10T20:05:16+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠、エア・ウォーターを持分法化へ 化学工業日報 電子版",
       "source_count": 1
     },
     {
@@ -8715,131 +8847,6 @@
         "脱炭素"
       ],
       "summary": "伊藤忠、アンモニア燃料への挑戦。「ゼロから1生み出す」。生産・供給・運航 一気通貫。脱炭素化 道筋拓く|日本海事新聞 電子版 日本海事新聞 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "b013040511606953",
-      "title": "住友商事、バングラデシュ初の地下鉄工事を受注 900億円で線路整備",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0TVJNdFl3em1NZmdjQUtXWUoyLTd0RnhwMU1vM1JXd2NNZTVTdFdlS0pfbkhVZUVGVWUwbzA4Qk1hNEhzYS1sZ0MyeTFBVUxLdlBRN0FwQjREVHJHSFpPYm5acE5ibmY4UlNZOA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-24T08:30:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事、バングラデシュ初の地下鉄工事を受注 900億円で線路整備 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "cd8cbf7f3e1391ed",
-      "title": "シーホース三河、2026-27シーズン 岡崎・豊田開催試合のチケット販売概要を決定",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0zUkQ3eEE1TFdSWS1fMzdINFNmX1RacEJHSHktYVUxSzJuYjNKMDlEQUZfX3BuNm40VjBXencxZmFpT0ZWM0kteE5ubEY3V0R1UGhqdW5iM18yREJpUDBURE5sU1lhV0FkR0t1aU40VVU5dw?oc=5",
-      "source": "Infoseek",
-      "published": "2026-11-24T08:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "シーホース三河、2026-27シーズン 岡崎・豊田開催試合のチケット販売概要を決定 Infoseek",
-      "source_count": 1
-    },
-    {
-      "id": "240a017e5f2b4d91",
-      "title": "「(仮称)広島市中区銀山町ホテル計画」着工 広島市の中心エリアに全286室のホテルを開発｜ニュースリリース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE45RGRZTWlua0lRX095bGRicGhXcWxkOTAzOXRkRnlVcWZqT3RrYlNJM3FOQ04ySUtXNm0wNFRKSjMyUFFyRFpuZEpSWm9WMHFVaXRuY3VwODVzY1QwdC1J?oc=5",
-      "source": "東急不動産",
-      "published": "2026-11-24T08:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "「(仮称)広島市中区銀山町ホテル計画」着工 広島市の中心エリアに全286室のホテルを開発｜ニュースリリース 東急不動産",
-      "source_count": 1
-    },
-    {
-      "id": "c36efe0e1ff1cdb5",
-      "title": "伊藤忠丸紅鉄鋼 大日鋼業を子会社化（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wMENtSEhLVjl2em1JWTVhVTZzNmF2V0d4ZnJvQU5FRF9MVnpZVDU2V3ZoS0hyTm9sdkVYWnpwTldEVHBUbDFrblF2LTBzekZNZHFsYW8zQlhmb2tMZHlKdkIweHVNc29oTW8wcjBGVDJ6ckU3WFB1M2E2cS1qdm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-24T07:10:59+00:00",
-      "company_ids": [
-        "benichu",
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠丸紅鉄鋼 大日鋼業を子会社化（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "4a6160457695673b",
-      "title": "伊藤忠テクノソリューションズ、熟練者の暗黙知をＡＩで文書化、３年間で５０件の受注目指す",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEME81dGtUdHFqYU9UMEhaNGZLUUwwNFpJSDFUVG5tZlBNMDMxNU9OeEdqQjkzaU9aM2lyS3FtMVJDMUp5bjVDOHNTSHhXN2RXUDRZYg?oc=5",
-      "source": "https://kabu-ir.com/",
-      "published": "2026-11-24T07:04:35+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠テクノソリューションズ、熟練者の暗黙知をＡＩで文書化、３年間で５０件の受注目指す https://kabu-ir.com/",
-      "source_count": 1
-    },
-    {
-      "id": "3b52d163a5fa1135",
-      "title": "住友商事、タイの二輪販売金融会社SCALを売却…ポートフォリオ変革の一環",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kUEh0Zy1MZlNmeVYybGNGTDJlY3FTZnVRUlNFMXE1cnRNMFhTQ1RQWWN4Rk5kUGk4bDhjeS1TTzdOWXE4Q2YtZkV4TU0ycWlhaE9YYXNoLXZzYXlxSk5F?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-24T06:45:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "住友商事、タイの二輪販売金融会社SCALを売却…ポートフォリオ変革の一環 レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "81d5bc325e16c831",
-      "title": "丸紅ファーマ、本社移転 12月7日に業務開始 | 日刊薬業 - 医薬品産業の総合情報サイト",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9YN2NqWk53aWtzQXpkVTM3YS1yVEJrMmpTUmRPb2VldTktbGppOElnQ3Y0UklOMWZiLTZIRDNOOVVfWjZTdDR3LQ?oc=5",
-      "source": "日刊薬業",
-      "published": "2026-11-24T06:06:08+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅ファーマ、本社移転 12月7日に業務開始 | 日刊薬業 - 医薬品産業の総合情報サイト 日刊薬業",
-      "source_count": 1
-    },
-    {
-      "id": "d674ec1afacb8c24",
-      "title": "三菱商事都市開発／埼玉県「マチノマ小手指」に12月4日トライアル西友オープン",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1ZdmJOdU1UbjIxVV9pTmQwVXJITE96UTYxYzNoUS12VWF3MGswSU5QVDk4NnlGY2l0azVWbjhvSEhoUUFIc3VnbmFSNXFuX2hQUTVYNA?oc=5",
-      "source": "流通ニュース",
-      "published": "2026-11-24T04:48:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事都市開発／埼玉県「マチノマ小手指」に12月4日トライアル西友オープン 流通ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "6fcede4af9e2401b",
-      "title": "「食べてキレイに」が新市場に 三井物産や＠cosmeなど４社が提携、食品メーカーの技術を美容へ（日本食糧新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oOTFwb3pUV09yNzctdThzX3pXMW43Ql9Fb3hrYkRjSW1fWUFzU0JqalA5QVBRWmN5c2NtSU9JMjRYOFloYUFtdlZBVEd0Y3loeFNNdTVuSXNSQ1VOc25sNVg2LWFleXZCVldWQll0ZlBJdVc4NDl5M3ZHeXM3Ym8?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-24T04:16:57+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "提携",
-        "食料"
-      ],
-      "summary": "「食べてキレイに」が新市場に 三井物産や＠cosmeなど４社が提携、食品メーカーの技術を美容へ（日本食糧新聞） Yahoo!ニュース",
       "source_count": 1
     }
   ]
