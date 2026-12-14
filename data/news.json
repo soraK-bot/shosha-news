@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:29:26.805865+00:00",
+  "updated_at": "2026-12-14T09:49:43.185154+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,303 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "204a65182aa390f9",
+      "title": "伊藤忠商事、文化シヤッターを持ち分法適用会社化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQXVoVjlRWXNSVU0wbi1KUnRIM2cyLU10WXczSF8tSXhrdkcwRm9XY0xneDBQSE9NeDhmclptZnY1ZnRNd1VIT0g0UXAtdHRhbFVES1VsVHNnU21WU1VnSkJEWnVGRTFocldxaA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-14T09:42:37+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事、文化シヤッターを持ち分法適用会社化 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "57c3b39efcdc27e3",
+      "title": "豊田通商、「第8回日経SDGs経営大賞」で初の大賞…総合格付けは最上位の星5つ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PSHN6cC1YR2M3VVJsc29ybnNRZjlzU1h0Y0dFdk55TlloeC0xTU9LUGp6ZjFtejlBTlpzRmdpYTVidnROT3gyQ2Jvem9GdUtMVzlFRHdQaXk4cmpzSG1B?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-14T09:15:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商、「第8回日経SDGs経営大賞」で初の大賞…総合格付けは最上位の星5つ レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "9f3a579ad7c37d8a",
+      "title": "丸紅、米ヘアケアブランド「Kitsch」を子会社化 米国の消費者向け事業を強化",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfTEI3VDFMZUdudWtHRFZzWkRJb3NzV1NQdXdwMmI3SktQYTg3SkpTaWdoTDhEWV9wZ3J2bi1JNGZ5em05b0U3OTBQdjVvUEhIVHp4NUpLdEU2LTgxU0VpQ1hua2dMSGFxeWp0QXlNUHdQTlZlYktabHE2QnNIbWc?oc=5",
+      "source": "Fashionsnap.com",
+      "published": "2026-12-14T08:23:19+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "M&A",
+        "海外"
+      ],
+      "summary": "丸紅、米ヘアケアブランド「Kitsch」を子会社化 米国の消費者向け事業を強化 Fashionsnap.com",
+      "source_count": 1
+    },
+    {
+      "id": "3ae0e2dc4e281db5",
+      "title": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhFRFVnN2VHM3BTd3lYbV9ORWluV1NEMkpoNjllSnd6T2NvZUo1ckFWR2VJR0NoOGFYVWh1N0V6aWREUC1oeVYtNFJRb2ZyTl9Tc0tIeVZnYlRhLWt6WHFhUU83b2tLOGhCaTAzTTg1MlEyb0JZb3JPbjNlc0hFeVZZWkhhdw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-14T07:14:25+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者 Reuters",
+      "source_count": 2
+    },
+    {
+      "id": "4f035c2addeb4b65",
+      "title": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者（ロイター）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBSR1F3ZkFsU0RKY3Q3dlFXYVc3ckZvcWZUTVFLTGVUVTJ3b0l5UjVudnpxdVM2R3gzdVhzLUljUFAtOExXOG9paWQ2ZjBfZnp0b3l6Y2FGMF9WSTdkVHpwanpDS3diLVhSMk9pLW9MTVdSRjNoLXhZUHY2OGUycnc?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-14T07:14:12+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者（ロイター） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "be005941465f4a91",
+      "title": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者｜Infoseekニュース",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FdlpEMk5vY29Ka0tiaXpmM0pRdHpPeGpwQzlCSG9aUFlXdW1RNUZNeXgwb1g0UEpoWkEzZ21PTGxFT2xRU2dJcGl0UjIzSXBUSUt2bTk5U3JOYzIxYjhId2NqcEZGdUEzbFpNbE1R?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-14T07:14:12+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "東電の外部資本提携、伊藤忠や三菱商事などが参画に関心＝関係者｜Infoseekニュース Infoseek",
+      "source_count": 1
+    },
+    {
+      "id": "aa0e1683da7e6cbe",
+      "title": "三菱商事ロジ、広島で半導体材料物流を開始",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9XZ1h1akhvNmJTMGJPa2l3Nlhrd0Q2alkwaG9scHQ3V2dFblZ2M1J6dVJ6VXJtNEs4NkVxYUVhTmtXSk9kRndhcWN3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-14T06:42:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事ロジ、広島で半導体材料物流を開始 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "73aefc3d6e6bca9d",
+      "title": "後場コメント No.5 丸紅、ＥＮＥＯＳ、コスモエネＨＤ、出光興産、ＭＳ＆ＡＤ、ＳＯＭＰＯＨＤ(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSzdhdXRqbkQzU2FxVmxrRkIzRmVMR1V6UEJWN2FWOFNuMll1Ym5kdUpFU0lnd0RhejR4dXpJdzdkdDBKbDA1RGU2dG0xNi1pSGtlanR1Ym95aVNIU0hzZl9kbWR6YlhubFFISVlYVmVGXzZmWlNpWGpSem1Kb29KUW1BVlVBN2c?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T06:31:05+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "後場コメント No.5 丸紅、ＥＮＥＯＳ、コスモエネＨＤ、出光興産、ＭＳ＆ＡＤ、ＳＯＭＰＯＨＤ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "1d07e475aac60912",
+      "title": "後場コメント No.4 住友商、グリーンズ、トライアル、平和ＨＤ、ストライクＧ、双日(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY1lYUXdpMHB3Y0dCQVB1MXU0NzQyVXMyaXlySG5YN0VpaEpHMnVhQTg4LU5CdzNIZEdZVzNfbHVUTVlVWWVzWjU5Vm1CYVFZVEJvY0pMaFlNOS0yTHVtZWtKaXBxLUxlOTZBZGhlVHZZWnRiR05rUUIyT1ZEdi1xbGtBTEFUUUk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T06:31:04+00:00",
+      "company_ids": [
+        "sojitz",
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "後場コメント No.4 住友商、グリーンズ、トライアル、平和ＨＤ、ストライクＧ、双日(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "e32ef9bcb562c63e",
+      "title": "三菱商事ロジスティクス／広島エリアで半導体材料向け物流サービスを開始",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBCa3FBMFY0ZEtaUWNTUkVsUmtNWFpZcGlXb2dqdkFBYm1pdVJxVU90c210NzlZMjJTSWN5QWZjMHl1SEk1ZkFoQWt1aFpLNjFFeFdnRQ?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "published": "2026-12-14T06:09:36+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事ロジスティクス／広島エリアで半導体材料向け物流サービスを開始 物流ニュースのLNEWS",
+      "source_count": 1
+    },
+    {
+      "id": "bf739abca79218ea",
+      "title": "丸紅－SMBC日興が目標株価引き下げ やや逆風漂う中、経営の進展を待つ〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQd1NNbWJXemRoVjhKZk5iZXRqdV9Qd05tVjRzYTlZS2VoUm1jQlMyeFRmdERhc3RnWV96LUZVLWNpMnBTemZzWTFJWm1ZQ1lUNmRselpCNk5oeTNOU0lOQUt1bGVxMWhrRzh6N2RnVEhlUlhfai04SG1pUnlPOUxZenBmaEdHb2s?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T06:00:51+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅－SMBC日興が目標株価引き下げ やや逆風漂う中、経営の進展を待つ〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "0d70fb35eb990385",
+      "title": "住友商事－SMBC日興が目標株価引き上げ 経営の変化を織り込む余地は大きい〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUFMtMFp0VURPcmFPeEJFanVWS3hNMnRNRXFzclBaMlVwenJHbnBMVGZ5NWR2eUY3ZTBrWTZzY0JNYVc1VzAzdlRDUklWa1N6b05rUzlOX0FDWnA2RW9JZ05hTmh6Z00taXdONzhlOElIM3RTaUxpbGZjNWtpX1ItSWM5TWdLMnc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T05:18:44+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事－SMBC日興が目標株価引き上げ 経営の変化を織り込む余地は大きい〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "416a6bc5b2837d27",
+      "title": "豊田通商－SMBC日興が目標株価引き下げ 高みをめざす2027年〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQzZwTHBOaVFGajFxUU9BSzRXYldUMll6QzRoTTFDVGM4aFRpWGNCOFFPWnpZSzZNckhoUkNKbHFaUGh3ZVZlWjFPazJfZWV2U2hQM1hyX0hsVGhQRXIwZUh3TVlzUFJoY1c0eTBqN0ZQaU5RRVRRX0VvN1VXTEZOYmxob0xuTms?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T05:00:41+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商－SMBC日興が目標株価引き下げ 高みをめざす2027年〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "6ce22201b42e97ad",
+      "title": "三菱商事都市開発／「マチノマ平野」に物販・飲食など13店舗27年3月6日オープン",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpT0FINlZFZjZyTWhTa3BpU0JZNFNxekZONS1ETmthWHNsQWpONUxZZFlwUlRxamt6R2V0WnpVTG5zYVJUWExzeGI3c29xeUpvWG1UZQ?oc=5",
+      "source": "流通ニュース",
+      "published": "2026-12-14T04:29:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事都市開発／「マチノマ平野」に物販・飲食など13店舗27年3月6日オープン 流通ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "bf07b03d40ba7f73",
+      "title": "JR関西本線「平野」駅前における複合開発 「マチノマ平野」に出店する全13テナントが決定 2027年3月6日グランドオープン予定",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE0yRmJYNzFmdElvVE1KUUJRZ1gyRjEyMWhodzlRaU8xY0pDaWU2ZlZvSlVOejdGZk9HdHhDeWJOTW5mN1ZBWllwRGJMRDZQZw?oc=5",
+      "source": "アットプレス",
+      "published": "2026-12-14T04:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "JR関西本線「平野」駅前における複合開発 「マチノマ平野」に出店する全13テナントが決定 2027年3月6日グランドオープン予定 アットプレス",
+      "source_count": 1
+    },
+    {
+      "id": "fb97cebd8d44b110",
+      "title": "三井物産－SMBC日興が目標株価引き下げ 変貌の先を期待、されど今は待ちの判断〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1l2aWxaZjZWZzRrN0VVUi14dnQxZnllSEtQUnZqcnlzRVBiVHI3TndzNWtsWFVjWDlGOF84NWdyS1RvU2tpTGNXNHZiVFA1YlBvMVVlMUlmaDFsdXVBOVRfaHJ2emhFS05SdWFtLXNsakNQM2I3MTdWZk9GbmluT3VUVl94WkU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T03:57:38+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産－SMBC日興が目標株価引き下げ 変貌の先を期待、されど今は待ちの判断〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "07fe27000217449e",
+      "title": "伊藤忠商事－SMBC日興が目標株価引き上げ 「まだはもうなり」を覆す経営〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbV92VmpMVy1xeWlEVjhBSExWd1NZak11dmg5LU94elQ5VVJkYU83NEZvQnU3Z3ZQTWxiQWpIRGN1VExrUFVNcGNQMHg1VUZLMjJuTEJyRkFvVDJyelQ2VUJ1RXJLLW5tMXBMNTdyckNibkJ6VS1zbkxYd240aVZpOERreTJzVkk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-14T03:57:38+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事－SMBC日興が目標株価引き上げ 「まだはもうなり」を覆す経営〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "b7245c700f7905a3",
+      "title": "伊藤忠商事 繊維カンパニー「SMART DATA COLLECTOR」導入｜数万行の売上・入金照合をExcelのまま効率化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2dnpZRUN2RkUxa3NRNW9JOTRDNTdyTG9VcmhDY3VhdjN4REozbWt4MnNIN3RLU1RkR2dHYTdKdjliVGxWbUlQa2hOcFZKQW5DbGR2ejJtOVFzQ01qZ1JN?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-14T02:35:18+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事 繊維カンパニー「SMART DATA COLLECTOR」導入｜数万行の売上・入金照合をExcelのまま効率化 ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "042073963171fdf0",
+      "title": "「2027年 世界情勢・経済見通し」～アテンションプリーズ！揺れる世界、残る構造～",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82dGtDNGVPeTZ6dk5Pa09iVTJ4Z0hzeTItVVhOMEhERUdRMDBHQndvUWNpY0FBcW45MU8yR0RacjhnRzF4Y216ZjFFMTVIN0o0WENLVjM2TTZWODhyTUpRcA?oc=5",
+      "source": "住友商事グローバルリサーチ",
+      "published": "2026-12-14T02:30:37+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "業績予想"
+      ],
+      "summary": "「2027年 世界情勢・経済見通し」～アテンションプリーズ！揺れる世界、残る構造～ 住友商事グローバルリサーチ",
+      "source_count": 1
+    },
+    {
+      "id": "067cd097e51287f0",
+      "title": "社員とともに、人事も変わる。 7万人の可能性をひらく「人と組織」の挑戦",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1SWhuSm93Q0tsMkI2TUFpcVhIdHVyZ25KS3JoZE5jVEVMeEpVaUpEVDJVdWphNGhoTUk4VzVPaGVVSW1JMDEyZTRCenNGRlY0c1F5bTlUWTVQd1NXZ1h3dg?oc=5",
+      "source": "豊田通商株式会社",
+      "published": "2026-12-14T02:03:19+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "社員とともに、人事も変わる。 7万人の可能性をひらく「人と組織」の挑戦 豊田通商株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "299d847c25cf92ac",
+      "title": "Plus W、長瀬産業 モビリティソリューションズ事業部で受講者の実ファイルを題材に「Claude」実践型ワークショップを実施",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzakVpeUQ4eFBwdU5mZzZYei04czdKZjRxM0hyYkIxUVp4eW14N2tSeDZRX2F2WFpERVQ1VUJsX0FfRnhVZjNuSURtR3NIY1Bhek9oMDdpcHJYNXNRakVUdllkTEwtTUprNmc?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-14T01:00:02+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "Plus W、長瀬産業 モビリティソリューションズ事業部で受講者の実ファイルを題材に「Claude」実践型ワークショップを実施 PR TIMES",
+      "source_count": 1
+    },
     {
       "id": "52135f3696e00395",
       "title": "商社の経営戦略 ＡＩ時代を迎えて／ＪＦＥ商事 祖母井紀史社長／国内再編で付加価値高める／ＡＩ活用、「判断力」が重要に",
@@ -764,6 +1061,21 @@
         "DX"
       ],
       "summary": "住友商事(株)【8053】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "344f91cf424c0501",
+      "title": "三井物産(株)【8031】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BZW1ONjJJNUtkRXVyR3ZfbHNmZm0yTXBtVWdhVjRaSm94UEpXNWJxb1JUOFMzdm14RS02R05LbHd2T2lWQXZWTE5fVHQwcHpib21iRnJFcnZPc1ZoSmUw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-11T06:54:23+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三井物産(株)【8031】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8521,332 +8833,6 @@
         "海外"
       ],
       "summary": "米国経済の先行きに暗雲？FRBの追加利上げとデータセンター規制強化でAI投資ブームに急ブレーキのリスク【伊藤忠総研レポート】 2026年11月25日 外為どっとコム",
-      "source_count": 1
-    },
-    {
-      "id": "c26f4e7fc32e43e6",
-      "title": "【ニュース】 三菱商事都市開発と長谷工コーポレーション、近隣型ショッピングセンター「マチノマ小手指」を竣工 埼玉県所沢市",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBGMjUxNFdHMnoyLXA0R19GcXhDM0lTdURocEgzLVlxR0t1MVFGS18xanV4enM2c2xySVFHNEJVTzJMYTVmNXBkTDdWb2c4NW4yOVY4S1NSUQ?oc=5",
-      "source": "遊都総研",
-      "published": "2026-11-25T01:04:49+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "【ニュース】 三菱商事都市開発と長谷工コーポレーション、近隣型ショッピングセンター「マチノマ小手指」を竣工 埼玉県所沢市 遊都総研",
-      "source_count": 1
-    },
-    {
-      "id": "8e47a196ecffbab7",
-      "title": "豊田通商グループがエジプトで900MWの風力発電に参画！3件目で過去最大！",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4xdk52UEhSd3kzY0ZfUHI3QzZ1R01hRVRvY2N2ZndSM2hZajZKTHhpSFRUemhzUVN5Q3pXYVdGSmxsZVNVODBRSFlMTlgtUQ?oc=5",
-      "source": "Africa Quest.com",
-      "published": "2026-11-25T01:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "豊田通商グループがエジプトで900MWの風力発電に参画！3件目で過去最大！ Africa Quest.com",
-      "source_count": 1
-    },
-    {
-      "id": "5f184f7feb70e68a",
-      "title": "住友商事－底堅い バングラデシュ初の地下鉄工事を受注 900億円で線路整備＝日経(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ2Q2bjZETFFhLVNDS2U4NnYxOGRuTWdHSWI2T1loOHl1M25xOTZKLVhpUTJLOGN0aWh3WHllcjllOUxmZHpPZkhWaUhMQng3ZXplWC1uWUVHU1RVZldrSXpfa0dvTE94cXlDNmFlVkZQOG50OFRyYVc2ck9DRWM3MVhxS1lLRlk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-25T00:08:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事－底堅い バングラデシュ初の地下鉄工事を受注 900億円で線路整備＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "d98b9c6f383637de",
-      "title": "JBIC、三井物産のNutrinova出資比率89％への引き上げに最大8900万ドルの融資契約を締結",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTlVJWjM0X3JueXNtUU5jTVFrVGJ2aU5CM3h6YXFzZUFJaThLWXRDYUlaamlueHpGdThxLTMyZHMxQ05yQldWMnZ3UzFiUkdTOXliZk9iQk5iM3VaZTZrVm5xVFVpbTBoLU5RbFBmdjhvNENvTWMtMDRaZEFvUGRYR3ltalg?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-11-24T22:03:07+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "JBIC、三井物産のNutrinova出資比率89％への引き上げに最大8900万ドルの融資契約を締結 Tokyo Brief",
-      "source_count": 1
-    },
-    {
-      "id": "a1393d67c2aa8527",
-      "title": "五大商社の平均年収、全社で上昇 三菱商事2112万円・伊藤忠は10％増",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10Wl9EdjhabDNVc0c5UmV2elYwM0lLZXhIMUMtaUtOU2ZmTE9GTEZycUdqd2NZNFc4RXFIemY1VmZfX24yb3pZWTF4T0J6dS13ZV9nVkdaaWt6MHlUWjFuTUNCb3oyWjlJOHZ0NEswQ2NzUXVm?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-24T21:25:00+00:00",
-      "company_ids": [
-        "itochu",
-        "mitsubishi",
-        "sumitomo"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "五大商社の平均年収、全社で上昇 三菱商事2112万円・伊藤忠は10％増 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "bde8da5fc5bc0556",
-      "title": "AI検索に拾われないサイト、企業に焦り－IR･広報で｢GEO｣対策が課題に",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RQm9pMmNUOFZ6c0xUbDczSGtUWklwYkpINHcyQWxPRE1ZNFoyWlJmSmVrT3AySE5yMDVMWXNTZ0RwYzZEYkNWaVJWSm5TZnBjUUk1d0V1My1qXzVaVkJlTUJjYmZHTVZzbTc5NHV2R2xaTnJMcTVj?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-11-24T21:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AI検索に拾われないサイト、企業に焦り－IR･広報で｢GEO｣対策が課題に Bloomberg.com",
-      "source_count": 1
-    },
-    {
-      "id": "48501ef60334a37e",
-      "title": "三井物産デジタル・アセットマネジメント、個人向けデジタル社債開始 初回は1年もの20億円",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE51aHNLZm9OOXpwN2ZFa1VxQ1Z2TXhhcHYtUzRmVDJGVG1Kb1RNODNsVm9nRnFqREpxOWdobmlfOTVFZFlKVnhSMDIzWlU0eDk2UkFMaXdn?oc=5",
-      "source": "ニッキンONLINE",
-      "published": "2026-11-24T20:15:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産デジタル・アセットマネジメント、個人向けデジタル社債開始 初回は1年もの20億円 ニッキンONLINE",
-      "source_count": 1
-    },
-    {
-      "id": "4a88bceca9225570",
-      "title": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産、2位トヨタ自動車、では1位？（東洋経済オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9pUTZTMDRxTWtIU3hkYUlLempjbjJ5QTBnWjdfRHNkam94UW5tc1NZNnZoQnNjcldpNkFyR3BuZkxla1hhNHNfYnBncVY3eHFadzYxc1E2WnI1S2VjUHByWW5zZW15VnBmVllIX0NaTmdpcjVkbGtBaGdUcmRmMDQ?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-24T20:09:55+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産、2位トヨタ自動車、では1位？（東洋経済オンライン） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "b8acab287f56fa14",
-      "title": "経済摩擦が少なくても平時から中国と対話を 丸紅中国法人経済研究総監の鈴木さん【経済トレンド／にっぽん診断】",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1sMzZ3TDJEdjNWdktCZ0hUNEc2Y2VPTzlINFR3clpqajBLZ3JvUk4zRzhrMmJsM0VXSVRHN0lTYm5aaFBWUUFFUHowU3hNUQ?oc=5",
-      "source": "静岡新聞DIGITAL",
-      "published": "2026-11-24T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "経済摩擦が少なくても平時から中国と対話を 丸紅中国法人経済研究総監の鈴木さん【経済トレンド／にっぽん診断】 静岡新聞DIGITAL",
-      "source_count": 2
-    },
-    {
-      "id": "ea2f5847def02a0b",
-      "title": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 3ページ目 | ライフ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DU01vMUFhRGRnc3VzNDhqMXlKTGNpX3dQZXc2b0todXk3TndyY2p1VjNnLXQ2VTBqdHBpdHRISDRfYURDVVI5eFFRSGtVVHdqLXU4UVRTOHVMa1E?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-24T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 3ページ目 | ライフ 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "869725f3e2244df2",
-      "title": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TTWhtMjZPaXdpclhubGFneHQyVG5KaEh6Z3NnQy1aaW9Zelp4NHRDRjJIVWxFUzdOT2M5WU11OVFBQ3J0aXZpWjF1eVozcHJCZjdtREd1Tk5NbmNTb0VV?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-24T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "20e59a7cbfa492a2",
-      "title": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 2ページ目 | ライフ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBocDdHT1pfb1NyN3RPb0lxc3NnelI3elNxNTQ4Z25kQ01iRzY4dTRZYndvczNGbmRIajNZcks5ZUN5SHE5bkU4S3RtcGxHR0ttZGFnbVAzUTdyb1k?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-24T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "海外赴任者数が多い企業ランキングTOP100！ 3位は三井物産､2位トヨタ自動車､では1位？ 2ページ目 | ライフ 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "6945619c1a1403b7",
-      "title": "決算:三井物産、ROEテコ入れへ資産20兆円にメス 株主還元の追加視野",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE94QmJMWmZOTENlYmJwVVkxc1pLVmtHZmVaU3NwSGZ6dXhQNXlFdGQ4YjRHWTdYMnpROG5HRXFjVlBJazBVN0UySjBvSFhsTi0yMmJ4OUJvWlY5MkFEaV8wNzVnYjBNdFRyYzJCNA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-24T19:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "株主還元",
-        "決算"
-      ],
-      "summary": "決算:三井物産、ROEテコ入れへ資産20兆円にメス 株主還元の追加視野 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "049a439395efc6d4",
-      "title": "三菱商事株が1週間で1割安、1兆円の自社株買いで株主のメリットは？",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9kWTVYTjNYaHI5LU1XTFc2QXNRQzVnTnJiajdFX2FVY0UyR3RGaTlUeXMwZV9NRllCVG5kam05ZlZJckhyVG92ODRVb2djX0phM1daOEQwdmxLUmh1MkdhQVFia9IBaEFVX3lxTE0tbmlBR3JvTndWMFlSSFY1aTJlMmpwUHVaSGhVdGxTQ1hEVFB0dTVEX0RkSU92WEJNdFZoSHlOVmRSSGxTc3o4b0NGUUNXOElmeThvTDBPS09CNHVGS3hUYUd5Y0VxMElG?oc=5",
-      "source": "財経新聞",
-      "published": "2026-11-24T17:14:13+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "三菱商事株が1週間で1割安、1兆円の自社株買いで株主のメリットは？ 財経新聞",
-      "source_count": 2
-    },
-    {
-      "id": "7078b9639b18315f",
-      "title": "ＡＩ秘書、中小企業に展開",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1saTVIbnBEbG9qNVRTNXdjS1lfbFpPWlMtdXo5cUh0d0IycjZNemZBbGVsbVcyNmVLTHZOVzlqZUNDMG5iOHdjS09BQ3RTdjV4TmFiZW5VaWlxS2c?oc=5",
-      "source": "下野新聞社",
-      "published": "2026-11-24T17:12:43+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "ＡＩ秘書、中小企業に展開 下野新聞社",
-      "source_count": 2
-    },
-    {
-      "id": "50c1523db7cb105d",
-      "title": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対（共同通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fSVdXd21saWNGM0F4TUtyLXg5Y1B5OGtHeTIyWEVaWk1DZXEzSFJNenhxdkV2XzVnM1ZrV19vQk5EYXNfWWV3a3NxVnlLZmhlc2JFdGR5d19tNlRldS1VVXljVmdKcGpvc2Z1dFJ5RHRzWmx0MzhIZHlZX1hVSDg?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-24T17:00:01+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対（共同通信） Yahoo!ニュースＡＩ秘書、中小企業に展開 下野新聞社ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対 | | 全国のニュース 佐賀新聞AI秘書、中小企業に展開 伊藤忠系、自動で電話応対 西日本新聞me",
-      "source_count": 1
-    },
-    {
-      "id": "cac9179612625bf9",
-      "title": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9xa1pqS2pwQTg0RWx6YlNMTDdOZkRFWTk5N2U2bDQxUXhmMmRlUmEzQjM3RmVLRmlJM2dsWlpsVHIxd0FTNzBQSFlhTW9TbzA3VkRjMnF3?oc=5",
-      "source": "西日本新聞me",
-      "published": "2026-11-24T17:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対 西日本新聞me",
-      "source_count": 2
-    },
-    {
-      "id": "72e2eafd7792b708",
-      "title": "ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1HSG9BR2tLb0ttV2puR3lJcjh0VHBHSFpRVzl4SVczNExYX0s5ODZZSGFHMDNuOVZEUFdLVzNVSWt1b2tEeDNSZW9td2t5Zw?oc=5",
-      "source": "静岡新聞DIGITAL",
-      "published": "2026-11-24T17:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対 静岡新聞DIGITAL",
-      "source_count": 3
-    },
-    {
-      "id": "6215ea8f7d5530d0",
-      "title": "ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対 | | 全国のニュース",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44dmNUM0ZtVjZfVHN5Qkdhck1RX2d6bnBWbXZZOWIwYmpqZ3ZHaW9qZFdpVXlFaTA4ckQ1dExVamNRQjZ3bV9kTkUwNWNPVy1oSm82a3Jn?oc=5",
-      "source": "佐賀新聞",
-      "published": "2026-11-24T17:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "ＡＩ秘書、中小企業に展開 伊藤忠系、自動で電話応対 | | 全国のニュース 佐賀新聞",
-      "source_count": 1
-    },
-    {
-      "id": "6c80a28a6ab1cad9",
-      "title": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対：ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VZnZhekdROVZzdlYwelJXUHpyYWpfZlJ3OENUSjlBMG1pYXZOZmp2Y1RjM0J1WlFPNW8xUXhTWW11MzdwSjBvR3M5dUZNN2JYY3g4bll2TjMwd0pFMjU0?oc=5",
-      "source": "中日BIZナビ",
-      "published": "2026-11-24T11:12:41+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AI秘書、中小企業に展開 伊藤忠系、自動で電話応対：ニュース 中日BIZナビ",
-      "source_count": 1
-    },
-    {
-      "id": "b59a8bc192bc87fa",
-      "title": "「(仮称)広島市中区銀山町ホテル計画」着工",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1CaVdMODN4c05VWEFCOU90Rm8xNzhKSS02WXVua2JHdmd3ZVpsUkxQaFFab0IzaFI3Ymw4NVZVcmtiYV9idDI4cTFoWVNtWTdWQ3ZTQTB1Q2l2Z2dPQ2ROX053aXpiZ3Fy?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-24T09:45:35+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "「(仮称)広島市中区銀山町ホテル計画」着工 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "921d0738115dceab",
-      "title": "伊藤忠、アンモニア燃料への挑戦。「ゼロから1生み出す」。生産・供給・運航 一気通貫。脱炭素化 道筋拓く|日本海事新聞 電子版",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBsaFBBNW1qZzQwcGpLUklIMjJFQVlWdnVadlhkSmZzR2gtN1c5RzJqZkNXa3dtVGMxLTFyR245Q1doeXJlWUhMYTd0UXBKQXMxb2pDd0Jn?oc=5",
-      "source": "日本海事新聞 電子版",
-      "published": "2026-11-24T08:44:09+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "伊藤忠、アンモニア燃料への挑戦。「ゼロから1生み出す」。生産・供給・運航 一気通貫。脱炭素化 道筋拓く|日本海事新聞 電子版 日本海事新聞 電子版",
       "source_count": 1
     }
   ]
