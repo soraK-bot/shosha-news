@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:54:47.733967+00:00",
+  "updated_at": "2026-12-15T22:36:28.022324+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,66 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "a791a82d50ab37c0",
+      "title": "丸紅の50代前半、副部長級の年収は？【1万件の口コミ情報データ】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE84MVZXRkdZR1YwVUtTX0lUMWtVN0hONWd5dkk3SXFtWDg1RkFJVVcwNmgxUzlvZUFyN0tkNDdMLV9mZjFkdHhnMWxGTHY?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-15T20:30:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "丸紅の50代前半、副部長級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "3b0fb6e53736881c",
+      "title": "伊藤忠商事の40代前半、Band4級の年収は？【1万件の口コミ情報データ】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE02VE9XOVJpS19BdkVteWFSYVMtakFmanRtQzF5OExMN2d4WDJFNkc4dmZmT3c2UjJtYWpOMWVWVlhfTlJ3WFBiRGNPX28?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-15T20:20:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "伊藤忠商事の40代前半、Band4級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "27cc3760576c1645",
+      "title": "常石造船や伊藤忠に続け 「青い海」東ティモール市場に日本企業関心",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1eXQxTG8xcVliS0p6bC1XbHFLQmRFdldmMGRXY0dqa1NnSWpVSVFZM1VYa1RFLUJrckpvQ0lDMWhtaWUyQm54OGtsQks0QTUxWDNaNGhvb21GWlM3anpwV1lDZ0tjQmJRODdzZA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T20:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "常石造船や伊藤忠に続け 「青い海」東ティモール市場に日本企業関心 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "3940e7afa255c478",
+      "title": "住友商事、英ファンドとアフリカ銅鉱山開発 資金・操業を分担しリスク減",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zLWJhbUZlMGlxR2VjVjNBLVZvd2E5V1V6NzZMSmVnbThmREJ4Z0czRzBaSjNEVW1XZlJjR01SdnF2TUV1RUhXekFfV080TEExVjh1NzlfbG9GU21GUmpJcDdieXVyRTZZTjcxdA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外",
+        "資源"
+      ],
+      "summary": "住友商事、英ファンドとアフリカ銅鉱山開発 資金・操業を分担しリスク減 日本経済新聞",
+      "source_count": 1
+    },
     {
       "id": "6deeeafd3700e35f",
       "title": "三菱商事ロジスティクス 東広島で半導体材料の倉庫・輸送開始",
@@ -5136,6 +5196,22 @@
       "source_count": 2
     },
     {
+      "id": "a2051ecd05fc4f16",
+      "title": "豊田通商、ナミビアで水素還元鉄の供給網構築 ドイツのハイアイロンに出資",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iak1HeV9RSkpSQ0dGczFzV0tWRUphNW5MeGhNd2pVNEdSUzE5eEpHNkh1QWhBMGJpa2RQYWhjeXJvZDVkbDZsZGk4NVdUaUdJdDB6NHJJZXhsTGNzY1pYeTNGVmROcmpjcTJMZQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-07T08:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "脱炭素"
+      ],
+      "summary": "豊田通商、ナミビアで水素還元鉄の供給網構築 ドイツのハイアイロンに出資 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "895d847bbce1464f",
       "title": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TFViLTN4d0VuSFo2MmdkLWFJZjI5ZFR3dmZkUkgtVUUzNHZNemFMcC1aYW92cU5BZGRSa0w1NV9qYy04MkhuWmdsV1F4bEZoU1M3aWNlMWc3Z3NJLUpuc0hheWNpXzBUbWI2UjVrQ2dtb0Ju?oc=5",
@@ -8765,77 +8841,6 @@
       ],
       "tags": [],
       "summary": "住重、丸紅系に日本スピンドル製造の全株式を譲渡 化学工業日報 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "eca16d4a8c9003c7",
-      "title": "住商、AIで空港効率化 JALなどと来年実証",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51bWNwcDBzNUJvaVB4UER5S1djWUVnRmpVMmpUQUlTb0paN1pZMUtXVE8tME1pZUN6LU1fcFpUNzdyQllENGs0a3FYVmhpVzgxT084RkVvZjQ?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-26T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住商、AIで空港効率化 JALなどと来年実証 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "038724b4498b0dca",
-      "title": "みなとアクルスの多目的施設 名称は「ららアリーナ 名古屋」 豊田通商など 28年１月開業",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53MGptWDc4cW85bG9CRFdxUF81MzVoU0JILUlzTmMyS2dubGhQUXlnUVp1U19uM1p0LWNWS0s2aWZzdTU0WnlMOGoxS1JWLS1QdVBuOWxlRTkwR1E0aE52ZTNnZzJBZ0lKTWtRWkluSE1Pd1k?oc=5",
-      "source": "www.chukei-news.co.jp",
-      "published": "2026-11-26T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "みなとアクルスの多目的施設 名称は「ららアリーナ 名古屋」 豊田通商など 28年１月開業 www.chukei-news.co.jp",
-      "source_count": 1
-    },
-    {
-      "id": "781983506b561029",
-      "title": "【タイ】三井物産、顧客感謝イベントに800人参加［経済］",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5UQzFOUmdqODdpWmFZb0cyNk5nWVd3M3dpaVZiVmVLTXgxV2RIZlhVdVNWTUZVaEtGWFd1TkxnaE50blhDcGQxUER6YTd3b3phOV9nNUx1NGZXdkcwX3d3?oc=5",
-      "source": "千葉テレビ放送",
-      "published": "2026-11-26T17:02:07+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【タイ】三井物産、顧客感謝イベントに800人参加［経済］ 千葉テレビ放送",
-      "source_count": 1
-    },
-    {
-      "id": "223594125533811b",
-      "title": "三井物産タイ法人社長「脱炭素に投資」 バンコクで政財界とイベント",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6S1lLNklWT3Rsc3REVDF2M3I1LWZLWjM2NU1XQUdsXzBZcEpqWldXTzgzdjA5S2szLTNwX1NEVmhFRXU5Zlk4Um5TZVI5b3JLYzNDa0dVR1V6ekRsck8zdDhrSWZibHpKM2tvSQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-26T17:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事",
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "三井物産タイ法人社長「脱炭素に投資」 バンコクで政財界とイベント 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "2023118d5ae88af9",
-      "title": "双日(株)【2768】：株つぶやき",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ZHUyVlN6SXM5NG9lNE1GYmgwN2h2M1RucXlTcFB3Uk80X0ZKLTZjX2xscWpTNG9KSUNzNUFWWEVCdXJ5ZEx0YUN6dE5LSFpURVIwY0RCQ2c?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-26T15:55:39+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [],
-      "summary": "双日(株)【2768】：株つぶやき Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
