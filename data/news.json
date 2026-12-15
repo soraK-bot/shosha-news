@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:13:02.058817+00:00",
+  "updated_at": "2026-12-15T15:54:47.733967+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,128 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "6deeeafd3700e35f",
+      "title": "三菱商事ロジスティクス 東広島で半導体材料の倉庫・輸送開始",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KSEhiZVZvVmo5a3lDaXQwREl5NklNZXgzNEhxODAtM1F2bjEtcHNIVE5UNzB1Nm5ESGM2OHZBRmVyU0N6OXJaWmd5RnR5Q2s3TEIwWVI1ckJCWVQ4OWZFaU1yZF9mUWFHOVE?oc=5",
+      "source": "Daily Cargo電子版",
+      "published": "2026-12-15T15:02:38+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事ロジスティクス 東広島で半導体材料の倉庫・輸送開始 Daily Cargo電子版",
+      "source_count": 1
+    },
+    {
+      "id": "a4599fc32029cac2",
+      "title": "富士フと伊藤忠、半導体材料で地場製薬と覚書",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9ja3U1Qm5lcjZFR09yQ1NQV0g0cFhMZmhGSjYwbUZ2UlJKTWJBeGgzekVSanZpbTQ4TUt2VFNFVTlSZVZBNnc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-15T15:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "海外"
+      ],
+      "summary": "富士フと伊藤忠、半導体材料で地場製薬と覚書 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "947abc8b2e635eec",
+      "title": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.4%上昇。(アイフィス株予報)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQk50X2p3bGp0cmpaeDhnTTVya0tycU1NeGRHT1k0Q3hUYlRSWGJ4RGt1SUxnUEkxVDUzTGhqVkFELXpZZGE4UXNqRm0yU3Y5OS1IbHlERl9NbE42NkVWczE1TkJLSmtRZFhGTzJTRWdtOGR6bEpwU0RNUjIya3pJYmZ5bnBDQTQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T13:46:31+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.4%上昇。(アイフィス株予報) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "2d14f894bd859187",
+      "title": "三井物産と三菱商事が出資の「サハリン２」、米財務省が取引許可延長…ロシア極東の石油・天然ガス開発事業",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Eemk4X0ZVUG9oZ3pkcktHSTZFdU9uMVpVMVVSYTgwV3BfXy1ETFlJMXh1amtmSnRyVEw2a1JXVFZQdXI4am1xdDhoa0wxeWJRMEY0TmVRN1djaE94UGt5T2c2cTJLSXFVS0haOVJ0QnZyczdPYWxVdnlPNGxpTzg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-15T12:43:05+00:00",
+      "company_ids": [
+        "mitsubishi",
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "資源"
+      ],
+      "summary": "三井物産と三菱商事が出資の「サハリン２」、米財務省が取引許可延長…ロシア極東の石油・天然ガス開発事業 Yahoo!ニュース",
+      "source_count": 2
+    },
+    {
+      "id": "c6f5e0d33efcd6c6",
+      "title": "伊藤忠、ベイン出資先とデータセンター協業へ－国内で共同開発検討",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYVZ5N0lWRWVJc2JGQ0YyM29tYk1la0toOFViNlhhVVZLU0pwVHhkMkVzVHV2clRlams4Z3ZTRERZaTFGRXVra05VZTJmQTc3a3FnMHoxamRXWXFfaVJGZ2g4VFRnSmVLVFU5b1BsWW9fOUF1cjFzYmx6NkdHa0ZHR2Q0Y25XNDBMQ0lacndB?oc=5",
+      "source": "Bloomberg.com",
+      "published": "2026-12-15T10:50:36+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "投資",
+        "提携"
+      ],
+      "summary": "伊藤忠、ベイン出資先とデータセンター協業へ－国内で共同開発検討 Bloomberg.com",
+      "source_count": 1
+    },
+    {
+      "id": "c8b639fb6f6f22ee",
+      "title": "伊藤忠、国内のデータセンター開発でベイン・キャピタル系と協業",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5BZWpUQWxIUVV5dWRRUXdYZ0VqcWNxN09XMGMyZ2pDZFo3OVphZXlmY0FwakJ4WFBWSWNxaUIycWNpclBUV015RDRBNGZPd0wyMktpVjd1aDNHeHNXRWk2UlJtWG9LZjZrbFZwTQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-15T09:48:05+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "伊藤忠、国内のデータセンター開発でベイン・キャピタル系と協業 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "e59e6b941242cd03",
+      "title": "千代田化工、受注優先やめリスク管理 三菱商事が「川上から川下戦略」伝授",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9GNDNTUFVDcktxYmRjTE9RYWhseUFHRU1oa0ZRY2VweC00Q09KQm1EZmVsdlB1N1dMRzJWcHJsb0cyT1R1bW1Rdk0tTFpwNWxkZVRNWFhBaEpZY2hTOVR5bXZCZEtSbFE?oc=5",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-15T08:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "千代田化工、受注優先やめリスク管理 三菱商事が「川上から川下戦略」伝授 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "7eb287f857905bec",
+      "title": "住友商事、JFEが統合報告書で新方式 人的資本開示はAIが「最初の読者」に",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Na1c4VkpEQ2pjWUhrRmljeFRQVERKaFphdlkydDVfc2pDdksyMldzZUx0MW15Rl94eDNTMTZwUEFSUFpBdWVGUEJoM0xVR3BGeVRqdHlQVVFkTnplTm9VRkxKanFUMXM?oc=5",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-15T08:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "住友商事、JFEが統合報告書で新方式 人的資本開示はAIが「最初の読者」に 日経ビジネス電子版",
+      "source_count": 1
+    },
     {
       "id": "766f5c02b918e23a",
       "title": "【アナリスト評価】三菱商事、レーティング強気を継続、目標株価7,400円に引上げ（日系中堅証券）(アイフィス株予報)",
@@ -281,6 +403,21 @@
       ],
       "tags": [],
       "summary": "住商がGoogle向けバーチャルPPA、収益で水力をリプレース - ニュース - メガソーラービジネス plus 日経BP",
+      "source_count": 1
+    },
+    {
+      "id": "e485f3d7647f944e",
+      "title": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ic05mX01OQjNqSFhRbzgtb0c1YWI3VGh1VGNHWE4yZmVJNkZ6MnpLem14OVNKbGQ2clR6OTFqVHZxdzBlb1ZoelcwbEpFdU4xZXJVSF9pNDJWVDh2QkdZ?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-14T22:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん ライブドアニュース",
       "source_count": 1
     },
     {
@@ -3376,6 +3513,21 @@
         "DX"
       ],
       "summary": "日本の水力発電、テック資金で改修 Googleが東電・住商からAI電力 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "94320ceebe3412d7",
+      "title": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん(財界オンライン)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG1yQ2FqS2E1eGU3MmRWVXBPb3dnSURBTkdIMGxsQUFZTWlENmp0a2hDRUtmU1dQc3IyZ1JZYjFkMTVOTGhEeFBBOTVVN05oc3R5Z0lmMElhOVg5alYycHdVTTJ1ejJkaWx0VVZrbjZrejdlbE01U3NaMTBReWFBOV9hOThoZVk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-09T09:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん(財界オンライン) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8684,154 +8836,6 @@
       ],
       "tags": [],
       "summary": "双日(株)【2768】：株つぶやき Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "bdf01d404e36505b",
-      "title": "三井物産、顧客感謝イベントに800人参加",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFA2Y1RGaW5WOXBFdnduNmJpb0lMM2dWVWtfaHh2RlUzNmxFQnZZdHZmOEJpa3hYSTZLZTBicHgwZGhwTkc3X1E?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-11-26T15:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "三井物産、顧客感謝イベントに800人参加 NNAアジア",
-      "source_count": 1
-    },
-    {
-      "id": "33abe587ac0c4f2b",
-      "title": "【総還元性向は64％の見通し】伊藤忠商事の配当は「12期連続増配」の年44円以上を予想、自己株式取得も3,000億円以上",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MVW9ORVVBS2RtUWlxWDlUX3lOOVN4RGxwcDRqZ093c0NUNnp2eGJCdklFYm1tZEFQYmpvTnMyUGRQSDd6U3ZyYTRMQVdHRmxTV0RrQ05IYllIUWtLcXV6eFFiZFZVRXVNck9FNUUzcGtoS1lETnZHZlJlaHpPRE0?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-26T12:05:33+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資",
-        "株主還元",
-        "業績予想"
-      ],
-      "summary": "【総還元性向は64％の見通し】伊藤忠商事の配当は「12期連続増配」の年44円以上を予想、自己株式取得も3,000億円以上 Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "0e9a48c6c47dbc66",
-      "title": "総合商社の配当＞【伊藤忠商事】年間配当金は今期44円以上の予想、11月の中間決算は純利益16.0％増(LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTWxseWFTTmhMelBRTWxRSDcxSUZlZ29mZG5WbFF3UXpxSFlPck5rU0pBR08wUTh0U1pkdzdFYkUtMVpHa2NFN2tqbHZBbGtMYkdLcFYwWG01N1BoZDNfa1RfbXNqN1VPSGwtZ1gwTUluc0tVSGFsakpCdE90cEcxS1lOTGt1WDQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-26T12:05:33+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元",
-        "決算"
-      ],
-      "summary": "総合商社の配当＞【伊藤忠商事】年間配当金は今期44円以上の予想、11月の中間決算は純利益16.0％増(LIMO) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "fdd2e681b778b98e",
-      "title": "＜総合商社の配当＞【伊藤忠商事】年間配当金は今期44円以上の予想、11月の中間決算は純利益16.0％増",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5lQW5oSTc1OVc0bzM4N3ZHS3hrX2dZOW1scm9ucjlQZmk5ZHJmQm43WmdZejFxYjZOSmctTWNac0kyUjdsYmNhWFV0VjE?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-26T12:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元",
-        "決算"
-      ],
-      "summary": "＜総合商社の配当＞【伊藤忠商事】年間配当金は今期44円以上の予想、11月の中間決算は純利益16.0％増 LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "05953d0c96b0725b",
-      "title": "三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ub3JmSURwRU1OTWlPX0txYXQ4M2lCOGRqdjJkb05sRTlUNTFHVDV4SXFMekFKZzd4NW1MN3FYTFVLR3ZWSGNyTkxlbF9KTTk2YllsZVRuT3pWa3ltV25NbjZJbVBHdF9mVVVja3ZkWUlDOUtVRFE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-26T10:02:32+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "三井物産(株)【8031】：企業情報（決算時期・代表者名・大株主情報・IR動画など） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "165760c79f6f5c00",
-      "title": "豊田通商(株)【8015】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1kOEdDMV9YeWR5TXlhUzFtSmZHbm4yZ0ZSQ05xdzZaZ3dXOFVRT2E1UmFSTWtQNDFtM2h6WnlWZ0h5STJMdmZFZHhrcVlYcEJuSXlyaWs2VzZTQ2NIWVNvM3ViRkV6OE02ZmRDdkl4N244SElhM0E?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-26T10:02:32+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "豊田通商(株)【8015】：企業情報（決算時期・代表者名・大株主情報・IR動画など） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "a0118df0c844ba9c",
-      "title": "サプライズ① 編集部もビックリ！｢新春号｣の強気予想5銘柄",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TSjJZdWZES1lfMTZpMjh0WFdrOXVzcE9uNVFwY3NWczY4R0pxOTRRZ3ZiNnBtRG5rM09hMmxfZmxPNG9SbFUwOGowRGFwT1l3ZDBsYXJBWQ?oc=5",
-      "source": "四季報オンライン",
-      "published": "2026-11-26T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "サプライズ① 編集部もビックリ！｢新春号｣の強気予想5銘柄 四季報オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "00e910f732f0ef80",
-      "title": "ドローンとAIで航空灯火点検 HAPと住友商事が実験",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqSnFfWWRPNnB1THJOT0ZvSTVycG5lbVQzSV93S21ndjY0eDJ3S3hfeDEwSFBvcGdIRmZPRDBXRmEya195Z3BMMUF5NDlqOWZnY1FoSlJaY1p6dw?oc=5",
-      "source": "北海道新聞デジタル",
-      "published": "2026-11-26T07:19:05+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "ドローンとAIで航空灯火点検 HAPと住友商事が実験 北海道新聞デジタル",
-      "source_count": 2
-    },
-    {
-      "id": "5eccec011da8b660",
-      "title": "三菱商事都市開発news｜NSC｢マチノマ小手指｣竣工･核は｢トライアル西友｣",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yeWNYejJYOUpQTGl1OGZHS3ZuZDdrcDJOTnMtdHBtWU1BVmtCeXI1OEFaZ2hlUDdOSmVzLW1ydXJIa1dfX0xIWkljY01qaWQxNnJj?oc=5",
-      "source": "流通スーパーニュース",
-      "published": "2026-11-26T07:04:31+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事都市開発news｜NSC｢マチノマ小手指｣竣工･核は｢トライアル西友｣ 流通スーパーニュース",
-      "source_count": 1
-    },
-    {
-      "id": "fd43dcd20df085df",
-      "title": "三菱商事都市開発news｜NSC｢マチノマ小手指｣竣工･核店舗はトライアル西友",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yeWNYejJYOUpQTGl1OGZHS3ZuZDdrcDJOTnMtdHBtWU1BVmtCeXI1OEFaZ2hlUDdOSmVzLW1ydXJIa1dfX0xIWkljY01qaWQxNnJj?oc=5",
-      "source": "流通スーパーニュース",
-      "published": "2026-11-26T07:04:31+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事都市開発news｜NSC｢マチノマ小手指｣竣工･核店舗はトライアル西友 流通スーパーニュース",
       "source_count": 1
     }
   ]
