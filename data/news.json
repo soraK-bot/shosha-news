@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:36:38.362301+00:00",
+  "updated_at": "2026-12-16T09:41:52.568436+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,186 @@
   ],
   "articles": [
     {
+      "id": "bb2d70444aa16f18",
+      "title": "復活に転じた千代田化工・太田社長「交渉に甘さ、『悪い案件取らぬ』を徹底」",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IUm9Jd3Fqc25ib3hvRE5YSGxnd1ZPbWJINnVjdVhMMV9EQ0JpNFgyTW9NMG5TMlBfalVOVjJRYlBCbHlHczJmeTNSaWwybDFsUFBTUTZkMG92X1cxd2ZJNHFCcjgxM0k?oc=5",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-16T08:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "復活に転じた千代田化工・太田社長「交渉に甘さ、『悪い案件取らぬ』を徹底」 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "7a3c136edc710ed8",
+      "title": "住友商事がバングラデシュ進出を加速㊦…担当幹部に聞く事業戦略",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56V0UwXzlfOXU3V2lLemtaenU5aUNqR0Z5OGE4YUdxd3RrZnpFUEM2MldEa00wVUgxZ3YwMTNMb3lPS1RTZXdhdDhnTlE3LWFkdDR3V3phZEt0eTkyX1JmdTBnWkw?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-16T07:50:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事がバングラデシュ進出を加速㊦…担当幹部に聞く事業戦略 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "eef605a897172a20",
+      "title": "住友商事がバングラデシュ進出を加速㊤…空港運営や都市鉄道など整備で異例の一体開発",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1jdGQtaC11Q0VQTzZZenhCRXBVT3VENUwxemVPTW1Wb0c4QVQxc25fcmV6WTVIWlNIc3lYdXhmQ0FteXJFMXk4WEwtUVpQcXNja3BPMm5Ub3NTU05hVTFuWXFFdzM?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-16T07:49:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事がバングラデシュ進出を加速㊤…空港運営や都市鉄道など整備で異例の一体開発 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "6c441a298d6d85f3",
+      "title": "イー・ギャランティ[8771]：伊藤忠商事株式会社による当社株式の追加取得に関するお知らせ 2026年12月16日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NNFlYd3hzZWhveXIyNThCTHd3NmVNNTNtQl9ITnJBOXU5RjQ0MllCZzhCQ0p4MnNTSkNXelo5bEFGTS1vOG9WME5vYmIyd2JpeXZ1MlBnTFNWRC1BM2U3V1lJRzBlMF8wNHc?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-16T07:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "イー・ギャランティ[8771]：伊藤忠商事株式会社による当社株式の追加取得に関するお知らせ 2026年12月16日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "7f14b65171910d00",
+      "title": "伊藤忠商事・飯野海運・東京センチュリー・正栄汽船、BW Epic Kosan社の全株式を共同取得🔒",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE85NWVwV04tSWZIRk1DNnVYeXJFbUJLVmQybS1RUHFhZ0FOanM1NjlpbDBZUTN1VkRTU3JsdmM5RU8xdmN6aFdIamlfbE81bW5MV2hNUnF3?oc=5",
+      "source": "シンガポール新聞社",
+      "published": "2026-12-16T07:19:22+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "伊藤忠商事・飯野海運・東京センチュリー・正栄汽船、BW Epic Kosan社の全株式を共同取得🔒 シンガポール新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "e23b419d944d6a72",
+      "title": "インセンティブマネジメントにおいて、丸紅株式会社理事 鹿島浩二氏による講演を実施 |",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQldIOC1fQ2xCVWJ3Nm1wLTN2UEotUWdZajhpQU54bUhDS1E0S1ViQW1kb25ZbHd5amR3LUI3QUVEc0UyQlJfZGs3VlpWLWZKdTFOM211NzhRamd3b3EzWUd2QjJZZlMwRnItWUlMYU1venRTNHBXOW5zQWgxWWpKMzZ4dzJLaU91Zmc?oc=5",
+      "source": "中央大学",
+      "published": "2026-12-16T07:13:34+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "インセンティブマネジメントにおいて、丸紅株式会社理事 鹿島浩二氏による講演を実施 | 中央大学",
+      "source_count": 1
+    },
+    {
+      "id": "34154f6ae45d8317",
+      "title": "住友商事、物流施設と地域つなぐ小学生見学会",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1pLU51OG12LS14V3VuLThqR3paM0M0VFpWM0NJRWwyRWV3SmxkMUw3UnBvdllzTnpWTWR6ZFpkZEd0UFB2c25zQTF3?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-16T06:45:22+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事、物流施設と地域つなぐ小学生見学会 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "7642c014faa10d37",
+      "title": "イー・ギャラについて、伊藤忠は保有割合が増加したと報告 [変更報告書No.7]",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0ycnlwV0tDSE1tUVN0ZHhwZE5URjZkSV9DU3NsRDFQd0pNbFpwcnNpa1NiYnVOSjB3anUzTWl0VW9wNnZtSW5uZUVHRGd5X2JLUHFKbk9id2diLU9IVEM1d1J3?oc=5",
+      "source": "株探",
+      "published": "2026-12-16T06:33:02+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "イー・ギャラについて、伊藤忠は保有割合が増加したと報告 [変更報告書No.7] 株探",
+      "source_count": 1
+    },
+    {
+      "id": "f586f37e78933457",
+      "title": "伊藤忠商事株式会社がイー・ギャランティ株式会社＜8771＞株式の変更報告書を提出（保有増加）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaFBRM1N5S01HTzVYUVM0YzRpQTlRUlV0YmNjdHVQeGo5V0Znd1cta0h5ZnFKS3pUSVlfZDRWWnJUZTJMel9XenZZNWQzcG1USmRaWnJhaTNXb0syYnpiR2QtUTRzdWNsQ3lOVGJIenlSLVZSZ0hzMVpqSGIteU1fal9VcnHSAYoBQVVfeXFMUG40V21MVnlxRlVSLS1MYm9RSkliQk00R0Y2TXFwbjVxajdHOERJR1pqTDczVHdpZldSTkd0SzRqOEFTWlR2TEhPOVVHYXdORG4zcENRd2pFdF8zUG8yclZrei13c1EyVHh4MGhCdVBTd2pPTjBQazBzNTdmLWtuVlBpZjRocjl4SXZR?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-16T06:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事株式会社がイー・ギャランティ株式会社＜8771＞株式の変更報告書を提出（保有増加） ｄメニューニュース",
+      "source_count": 2
+    },
+    {
+      "id": "6d722136574d55b2",
+      "title": "住友商事／千葉県習志野市の物流施設で小学生向け見学会開く",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zRVJtQU5KcmZCdnFhQUFacWNQSkVwdUlubFp5RXJ4NU54djE3dVhId2pwS1Fib2IycFdwdDhkSkVpeGhtRVJjcmdjQnpGVmE2T1RSeA?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "published": "2026-12-16T05:41:37+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事／千葉県習志野市の物流施設で小学生向け見学会開く 物流ニュースのLNEWS",
+      "source_count": 1
+    },
+    {
+      "id": "ecdc8feb163cd43b",
+      "title": "ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBJVDlxX0pqSkFBTmdDZ1dyc1F6M1ZwVFBoTVh2VU1yeGpLSlROY3lWTVlZZ2x2S3ZvVDVlUUY5WEg3Wm90OGc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-16T05:23:25+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "d6c2ed2773b2a438",
+      "title": "B5軽油『くまエネ 5.0』、熊本の物流車両で使用開始…三菱商事エネルギーなど3社",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5rSlI1V2Z4cVRIZV9oMmlmNGNFeW9fRDI3Uk9jeF94ZVZMQW9QV3YwM2JoWGIxeXh3b2poWENrZ19ibjU2ZjBCNlFya2JuMXM0NEhPWklnOVpheTFTY1J4QU5n?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-16T04:45:03+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "B5軽油『くまエネ 5.0』、熊本の物流車両で使用開始…三菱商事エネルギーなど3社 レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "5b1190732c64e405",
+      "title": "住友商事、4分割から半年で株価は分割前をわずか1.8%上回る水準 東証の投資単位引き下げ要請が後押し",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CNVdHejRTU09SSVFQTE84bUd5akFLa0lxeGZqVHRoSmhJVFN3elI4eXJnZ2F2WEtsYV85VFhlVExYa0dlazZWUE1RaXRZcmFCUFZfaXU3dHJFVERnSlRVU1BaUVQ5Unc2WDM1UlJ0V0ppU1li?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-16T04:25:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "住友商事、4分割から半年で株価は分割前をわずか1.8%上回る水準 東証の投資単位引き下げ要請が後押し BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "885c64a37a1ccc45",
       "title": "奥村組と三菱商事都市開発、「マチノマ平野」の全13店舗を決定、2027年3月6日オープン",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISW90WS1xWUUwNldVa2ZUcEtrUFNydEd6cG01Z1d2ZlA5U2FMMWVJVFpZd0tJT0pheEZ2Y3oyYUxOdE9reXFlRW0wNi11TW96eHAxVVR0ZXRud3oxRDR0cHVQUGFfeXk4UXJoYVR3?oc=5",
@@ -103,7 +283,7 @@
       ],
       "tags": [],
       "summary": "奥村組と三菱商事都市開発、「マチノマ平野」の全13店舗を決定、2027年3月6日オープン au Webポータル",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "efa8fb597d4556d4",
@@ -131,7 +311,7 @@
       ],
       "tags": [],
       "summary": "【100株62万円台→15万円台に】住友商事の株式分割から5カ月半、株価は5月の高値にまだ届かず。15日終値は1578円 LIMO | くらしとお金の経済メディア",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "6bc291f84ac1d237",
@@ -244,6 +424,32 @@
         "脱炭素"
       ],
       "summary": "住友商事と東電RP、Google向けPPAを活用し水力発電所16カ所をリプレース 年間約3億kWhの再エネを長期供給 LIGARE（リガーレ）",
+      "source_count": 1
+    },
+    {
+      "id": "c3735e31c5ae8586",
+      "title": "三菱商事の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42TGpKZWR6YUVGWE4tZ1ZrMGpyLU9meFJLZU9WdUlmMXpFNXBFMlhTVEh4bzVVX0VSNlV0cHVZdzBoYlFVUDNZVnVWSVY5UjVuaEhYeU82SHZSN2c?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "9e787a4727fa60cb",
+      "title": "三井物産の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1KSGtTa1pWOVpudGJReFBmajdHcDdXTGpFRURqSXFNOGctOUtmYk9JTzM2cFZXdTBjTkNidTZsTHlZc2RldVhmZ0s1YjEzY3c4Zks5WE8xY0NWdw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産の保有銘柄一覧 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8618,229 +8824,6 @@
       ],
       "tags": [],
       "summary": "三菱商事(株)【8058】：株価チャート Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "1ad24a921b68ed73",
-      "title": "11月決算で「上方修正×増配×自社株買い」の三冠達成！次の長瀬産業はどれだ 還元に本気の注目20銘柄",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NdUpzN0xsa1JvMXdZblVYeW9Ma1RxdzcwVGk1TnpBV2RBeFBBVTUxc1NMVkk3Z0VMQ3dqWDN1a1lHdHlVUXNwMUZHR0U0Q21JOHRiYlpHWjdfR0E?oc=5",
-      "source": "note",
-      "published": "2026-11-27T10:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "11月決算で「上方修正×増配×自社株買い」の三冠達成！次の長瀬産業はどれだ 還元に本気の注目20銘柄 note",
-      "source_count": 1
-    },
-    {
-      "id": "623b37eedde02380",
-      "title": "史上3番目の暴落日に投げた人と拾った人の差は、わずか1週間で12% 長瀬産業の例で学ぶ、決算前のパニック売りが最も高くつく理由｜日本個別株デューデリジェンスセンター",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Hc0NPQ0ViNzFPczgwbUN2bmYwTFp4S0hNWmx1VG03T3hLdHVNQ1BGWl9oLWxqeFczRWNaNTBnQXZRYl9NNFcxWnhZbUQ1TkttSDJTVldkS0I3Sk0?oc=5",
-      "source": "note",
-      "published": "2026-11-27T09:38:38+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "史上3番目の暴落日に投げた人と拾った人の差は、わずか1週間で12% 長瀬産業の例で学ぶ、決算前のパニック売りが最も高くつく理由｜日本個別株デューデリジェンスセンター note",
-      "source_count": 1
-    },
-    {
-      "id": "ba8fa5e0343c1a6d",
-      "title": "丸紅ロジスティクス、タイ・アユタヤ県に物流センター開設…一時保管・加工作業・流通機能をワンストップで",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhR0diQTI3Um9zZnJ2anMzWmp2ZWVuNXBXa0toS2xmNTlTT2JNc2Z1NHExM25ZVzNiOWV0eGFsX1NWUTE2M1U3eGlRNll2TVBkeElrWG10SXVsOHZ6MS13?oc=5",
-      "source": "レスポンス（Response.jp）",
-      "published": "2026-11-27T08:30:03+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅ロジスティクス、タイ・アユタヤ県に物流センター開設…一時保管・加工作業・流通機能をワンストップで レスポンス（Response.jp）",
-      "source_count": 1
-    },
-    {
-      "id": "cfd1ecbb57637847",
-      "title": "「優待付き社債」が続々やってくる。三井物産は第1号、次は食品・消費財・公共交通の会社",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdHBlS0xRbDRmZmYzRkE1UllVdFRaa29ISFRrVHE5ME03c0h2R280TVQ2elFid2tCS2ltV0ZodE1EaUh3eUd2TERUTk9IcHpQMWtGbFk3Zlk5VFNhLXNhODltM1UtRzBlRy1DUTZZMU9Ld1NQcS1Ua1g4NUo2cG1lQmFESjd1Q01yaTJYZ1UtNkFyc3c?oc=5",
-      "source": "Business Insider Japan",
-      "published": "2026-11-27T08:30:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "食料"
-      ],
-      "summary": "「優待付き社債」が続々やってくる。三井物産は第1号、次は食品・消費財・公共交通の会社 Business Insider Japan",
-      "source_count": 1
-    },
-    {
-      "id": "ed16d62a526f61e8",
-      "title": "伊藤忠、東南アジアでクラウドサービス参入 現地企業を40億円で買収",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EeTdaRWZJWjdvZnI5ckRQdlNlWTVLdWNQSEVLU2RBTUI3azlpbklsNXJ0d0F4OGtMWWdwLVZpcjNraFBweUVkdTBWQ2hOaGk5VzdTQm5pN0VCNDhXNTJqUnlFQjdzUFBwcFFncw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-27T08:15:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A",
-        "新規事業",
-        "海外"
-      ],
-      "summary": "伊藤忠、東南アジアでクラウドサービス参入 現地企業を40億円で買収 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a0ff80d3d84fcfa9",
-      "title": "ナガセフードソリューションズが始動 3社のシナジー活かす（健康産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zenFVWHVtYWltdzdLUFdlNjE5b25wcFpyckVrYXJtWkFSWmJEMTFQTmpGTkhhMjFQb0RRa3FaY3RHWno4SEFRYmRRVUdISU8tOEhvVTEwZFRvbmI0NnNjNExaYmlfNk1RQlEwa2kwWGRGRGNyRFdNVWlNYVJZU28?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-27T08:10:42+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "ナガセフードソリューションズが始動 3社のシナジー活かす（健康産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "0d44b9584cb5ef36",
-      "title": "日仏クラブによる総理表敬｜外務省 - Ministry of Foreign Affairs of Japan",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcXNtcDJ6TEpISG93NGxKdlY4OGpISktUZzB1OHA0Y09tTXprNjlUYjU4OWF5b1Jjb3MwTnM1ZEk2YzZzRHhfRkpXNWpBYmVkeGZDWW44WEJieFRXLVRXaUY0a3g4Y0g1SGRJWk5wMzFYSmZZ?oc=5",
-      "source": "Ministry of Foreign Affairs of Japan",
-      "published": "2026-11-27T08:10:08+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "日仏クラブによる総理表敬｜外務省 Ministry of Foreign Affairs of Japan",
-      "source_count": 1
-    },
-    {
-      "id": "3eb9063fbd7beee1",
-      "title": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNzlJWEtnSmxkOFNCSnRKRUlDcUFScEVXTWV2Zi1Bc3VJWmNkU043ZWVTanRvRTFQcWdlS2NmdW1KZGVWazlCRzlEbm9kT2tVRmc?oc=5",
-      "source": "山陽新聞",
-      "published": "2026-11-27T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注 山陽新聞",
-      "source_count": 1
-    },
-    {
-      "id": "3a7f1d4d6b2dee55",
-      "title": "住商、AIで空港効率化 JALなどと連携拡大",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE51bWNwcDBzNUJvaVB4UER5S1djWUVnRmpVMmpUQUlTb0paN1pZMUtXVE8tME1pZUN6LU1fcFpUNzdyQllENGs0a3FYVmhpVzgxT084RkVvZjQ?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-11-27T07:54:02+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "住商、AIで空港効率化 JALなどと連携拡大 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5d0f81edefee35a2",
-      "title": "伊藤忠商事[8001]：訂正報告書（大量保有報告書・変更報告書） 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lbDZDdzNqR0FDbnVJZm5jMlRkWk9yY01wNkp6MDE2dEhrc3hBLWxmcmxzSFlmQk4yU3YwM2s0dHV5OERJSVAtZWVKUWdKTjd5MWdlMnI1NC1VNkhnYkw4el9QVmk2MFJtYkZIZA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-27T07:48:49+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事[8001]：訂正報告書（大量保有報告書・変更報告書） 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f58b8c479a974161",
-      "title": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRcTNaZXNtYmhWWGpicUlhMEVFbnBfam1CMFhFb3Y3dHF5bDdPem9kS3hPeVJRSXZ3VnE0UzV1Nnl5UlN4RlZfcXlLbC1LR29xOUJvLS1wNkZsYW00bTc4?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-27T07:03:56+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "ed7f5fc808266566",
-      "title": "三菱商事(株)【8058】：今の株価の理由は？値動きの背景をAIが解説",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mUjNEVUFFMjhWQTIteEZoSTlfVWpCNzM3S21DR2MzYXBnUDhDYkNyYTJQWEd1THI5TV91SXBpYWh6THc0OFR3ZW5DVXJ3aW1mc0N0TXVTOG1LRDdRMjYw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-27T06:53:14+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三菱商事(株)【8058】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "d5c9fd621333afbe",
-      "title": "【本日の買い売り優勢状況】11/27キオクシアホールディングスの買い優勢金額は164.01億円",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94VE85QTBkV245c0U4Q3ZyNTFwV1VCa0pjd0hHam5HREJueEpyU3VDRk1vRzVwZkRtY0gxaHROazlwdGNMbE9aY3dvMW5oMUp2VW84VFNOOGxDdw?oc=5",
-      "source": "Moomoo",
-      "published": "2026-11-27T06:45:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "【本日の買い売り優勢状況】11/27キオクシアホールディングスの買い優勢金額は164.01億円 Moomoo",
-      "source_count": 1
-    },
-    {
-      "id": "9925bbc24fa64fe1",
-      "title": "高温が農業に及ぼすリスクとその対応",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NFNPYThMYzlOaUZsMnRHZURXWXJxcnM5UmMwTGNJRmMyOTM1ckVLb0VrVHdyX1pzbnc4SnFIWXd1OVluWGU0c2ZqM1Jpd2dOQkxValQwdzVHY1E1ajdsbg?oc=5",
-      "source": "住友商事グローバルリサーチ",
-      "published": "2026-11-27T06:16:51+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "食料"
-      ],
-      "summary": "高温が農業に及ぼすリスクとその対応 住友商事グローバルリサーチ",
-      "source_count": 1
-    },
-    {
-      "id": "cf8db14a6c98c410",
-      "title": "三菱商事都市開発のマルチテナント型製造・研究開発施設横浜市緑区で「innoba(イノーバ)」開発用地を取得 大田・川崎・東大阪に続くinnobaシリーズ第四弾",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoZVRFVjZocjBTM0NBeF96ekM4X0VxSjVpS2FVRlp0V1B4QzBkZWpoQ19mclZYMG5kYmRxYkZ3V3ltVnk1NTdqbi1lUVB4TzBqbkt2WHktV25aWWRnYnhr?oc=5",
-      "source": "千葉テレビ放送",
-      "published": "2026-11-27T04:01:31+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "三菱商事都市開発のマルチテナント型製造・研究開発施設横浜市緑区で「innoba(イノーバ)」開発用地を取得 大田・川崎・東大阪に続くinnobaシリーズ第四弾 千葉テレビ放送",
       "source_count": 1
     }
   ]
