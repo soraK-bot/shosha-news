@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T13:56:54.039715+00:00",
+  "updated_at": "2026-12-16T19:44:17.113719+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,48 @@
   ],
   "articles": [
     {
+      "id": "74b2c9efc57c0afb",
+      "title": "【シンガポール】ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討［ＩＴ］",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LMkVQMWk4RGtpRURIdVFlTnRYUnh2S1NBN0dVM3R2NE1yamEzX3VfU0xDMGExbzBrUk11QXU3QjJsVHItTmhyYVA4R1A4bGFvLTdKYmdLeGI2RjA0blRvTHVkWHpRNWp1bmhYamJ3?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-16T16:59:08+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "【シンガポール】ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討［ＩＴ］ au Webポータル",
+      "source_count": 1
+    },
+    {
+      "id": "d03386b2b2639ca4",
+      "title": "伊藤忠商事、Bridge Data Centresとデータセンター事業で協業",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WMldxZF8wSGx2Sm5ESm9tSTJEY01WMzVLWW1jd3owaUlhaHFWWG1WRzhtdUJEZkdBWEkwcWpmWGROYVNrZF9nN1RBb2E1cy1abmVRRTlB?oc=5",
+      "source": "シンガポール新聞社",
+      "published": "2026-12-16T15:56:30+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "伊藤忠商事、Bridge Data Centresとデータセンター事業で協業 シンガポール新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "87edea2fb50bc311",
+      "title": "1000人調査で見えた企業法務の現状と課題、住友商事など大手企業の事例も紹介",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTTRyeHdtM1BBMms1bUYwMUs3d3RLNUtNbWlpUk9aM1FIOU9YNzAxNHlVUEljRVZmNVlfZlNwN0thb3BiQkx5RWN0ekJHcC1FUnZnV1M3UENXVUotVzRHa1lhLV9SOFVTNE1ZVFotcFA2cHFkVi1YS0x1eVhQNmtlaURNbTZQcXBDX3kxdTdkUQ?oc=5",
+      "source": "日経クロステック Active",
+      "published": "2026-12-16T15:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "1000人調査で見えた企業法務の現状と課題、住友商事など大手企業の事例も紹介 日経クロステック Active",
+      "source_count": 1
+    },
+    {
       "id": "872ee3a9fb0baf5d",
       "title": "伊藤忠商事、イー・ギャランティに追加出資 保証ビジネスを拡大",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZUE2MkdqTEMtLWItUmtnSGc0T2pmRFZkWHJmN3hsVktaRVNIQ0hWMXZ6UWFPRk1WT3FFYXhVOUdQR1FuZ2pEWm1wd1F2WTJZaUhteEdPUkd0Z2JUS3Vlb2dOZHNtNGQxU0d5NA?oc=5",
@@ -146,6 +188,19 @@
       ],
       "tags": [],
       "summary": "住友商事がバングラデシュ進出を加速㊤…空港運営や都市鉄道など整備で異例の一体開発 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "82f56387bce0f1d4",
+      "title": "こんなところに三菱商事 ～身近な商品編",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HSWlmbDdyUFFQRW9oamVOZXQ0MnZGUHloSXZ6RkdZM0M3N2hrRzFDRDBVeFljNFhjTXFtTWs2SkswNE5PWFBrOHAteUs3NmN3cDR6WF9Oc1dYcFZRbnhMOEVXdF9GNEZiOUl1LV9uWQ?oc=5",
+      "source": "Mitsubishi Corporation",
+      "published": "2026-12-16T07:33:17+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "こんなところに三菱商事 ～身近な商品編 Mitsubishi Corporation",
       "source_count": 1
     },
     {
@@ -396,6 +451,19 @@
       "source_count": 2
     },
     {
+      "id": "6f775d894bb3d9b7",
+      "title": "長瀬産業社員が国際マッサージ大会で総合2位 (2026年12月16日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tNkJWWXM5OWN3X1dUMkdkU3dWMzZZOWNBekQ2X2VpbUFZVG83Y2E4czYxcVd1c3B3dkRpMDQ5OHhzYlRjUHlpRE80Z2pHOE1SMFRKZnpCcG82V19nRnhoMWdB?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-16T02:30:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業社員が国際マッサージ大会で総合2位 (2026年12月16日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
       "id": "08886008087a5806",
       "title": "三菱商事－東海東京が目標株価引き上げ 大型投資による持続的な収益拡大を見込む〔DZH 個別株情報〕(時事通信)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRGTzBEN2hBZlFreXdOMm9yUGFobElXOHNLdHZDVTVjUlkySnY0Ump5SURsSk1tMzFoWkRVTHBWTko3OGxCNFh5bXBmSWhtVWstVi1YYVJoeHM2OHNESTlqbGFmS19RNVZ4dnFVVkwwbFRaVFM0cUpWTnRxakZ6c2ZrNEI2TjQ?oc=5",
@@ -440,6 +508,19 @@
       ],
       "summary": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 時事ドットコム",
       "source_count": 2
+    },
+    {
+      "id": "d2238fb3be2a8d58",
+      "title": "ケミカルマテリアルＪａｐａｎ２０２６ 三菱商事・小野純一郎氏",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Ic2ZYR2RoVjRIWHdTWHlGV0lGT2xnNGJ3RHhOcVlJM1JfcXBlT1JPamdHMmUzOGxWaWoxcEZ3RnAxTE1xM24zUFUya2VJU2tSRnpB?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-15T23:35:03+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "ケミカルマテリアルＪａｐａｎ２０２６ 三菱商事・小野純一郎氏 化学工業日報 電子版",
+      "source_count": 1
     },
     {
       "id": "9f25d62ec494b58d",
@@ -572,6 +653,58 @@
       ],
       "tags": [],
       "summary": "JFE商事の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "0593d9ad3395ac3c",
+      "title": "三井物産スチールの保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9SQXM3anNHNlFxeVlNbDlVMVRESnNxOHpqVkFBamxWUW5qRS1RSnpqS1JvZlBQdy1Lek1DaUU4NmZJUUt4S3g0R1dBZ19VVFFudEQyc2RGVnU5WU0?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産スチールの保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "c043ec17e45fddd2",
+      "title": "三井物産ケミカルの保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Fa0dRM0hFbE9RSmkzTnZaODJZN19ZeHJQMmtYajlNcFFIRnhwV25tVzNwQUZ1aHV5cFRMd1Zza1lLYmJWSVZRVEx2d3gta3pvZWRJMG5CZWxPMFJX?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産ケミカルの保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "ed9a5d9c15a5a23c",
+      "title": "丸紅シーフーズの保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wMGVYeFNWTzZjZ25UUE12aG0xMkI4WWFxaEFLMFFPRE1oeVIwcDZvaV9oYnZLRUN4d3F5V3FsekY2RjcxSG9BR1JrTlRTZG5DVWVsODBTdmtBbUpG?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅シーフーズの保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "74045d98bb999156",
+      "title": "伊藤忠丸紅住商テクノスチールの保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4zcnBNR2ZveHc1NjdzY3hpbEJ3ZVphRFVfR3U4Yy03dUk3NEtkc3EzSE02UXl2NWpSemVndnhPQXF2MHlFWjltTGstSHo2VHpJTm0tVW9HODJmUmM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "伊藤忠丸紅住商テクノスチールの保有銘柄一覧 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8667,156 +8800,6 @@
         "海外"
       ],
       "summary": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "1b678fff9770dde3",
-      "title": "フィリピン財閥アヤラ、三菱流で変革 創業家8代目「不動産で協業」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1McENIaHh4dEZRVXgzMVl3SVdaRW1zMTJHbjFINXkzYUJwUVItY043MTFHYllNUDNCaERTYWM5dzBxYl9LTTFETEhIVWNrcEdFR3JrX0VGODJSQUMtallNNUJ1UXVFMXM5OXVJLQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-29T20:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "提携"
-      ],
-      "summary": "フィリピン財閥アヤラ、三菱流で変革 創業家8代目「不動産で協業」 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "696ca1a5a4a585c8",
-      "title": "メタルワン鉄鋼製品販売 線材事業の領域拡大へ強力方針、国内外市場に拡販展開",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBnNGhXbHB6d1RNdks1SnhpSElUa1hmOFVyWDNOYUdDZTcwMmw5WFE2RUx1U0Nvd1dRZVFjUDFkWWN2UGZ4X0JBUGZ0MVdMNW50c2w4?oc=5",
-      "source": "ファスニングジャーナル",
-      "published": "2026-11-29T06:22:17+00:00",
-      "company_ids": [
-        "metalone"
-      ],
-      "tags": [],
-      "summary": "メタルワン鉄鋼製品販売 線材事業の領域拡大へ強力方針、国内外市場に拡販展開 ファスニングジャーナル",
-      "source_count": 1
-    },
-    {
-      "id": "d2a6b26f32614427",
-      "title": "総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正(LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzR1THl1RDBOdmZLNDY4RDdWZHNYYkhFSGtwZkI1TWZYY0FldXpCa20yUXBicy12RmEwZzB0ajRpUExfY0lvNjB3dHBlaklkT21Odkpmc1NLeFNfRFEtVjVMRmk0aU9YMjdxQmN0WGZWSnlJWlBVVmFFa25hN1FfdEFxTldOT1U?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-29T06:05:33+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正(LIMO) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "373ad2f6852395cc",
-      "title": "【累進配当】三菱商事の年間配当金は5期で50円から110円に、今期は125円の予想。上限1兆円の自社株買いも",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iQ29BWDRteU9BR3BJWjVRV0hZdmFhakJfeDFFY1kzWE9iSEVDQjlyZHVsREVuSWpaRFJYU3dzbXVhY3pHU2t2YWg5bXctWS1sUUoyUm92Qi1vVmU4bmdNLXp0ODkxbHlJTXhjMzBGZnJtaDRockZTWm53eEN1aUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-29T06:05:33+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "【累進配当】三菱商事の年間配当金は5期で50円から110円に、今期は125円の予想。上限1兆円の自社株買いも Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "330c8f1e58d5cf74",
-      "title": "＜総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA1Z19iTjlmSHczR2lyNTczcGw5NGFVYXdYTGdhOFdMLV9HREQyZENoYnRjLVNtbWxVZktpNXo5SnNycUllakZGc255Mnc?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-29T06:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "＜総合商社の最新配当＞三菱商事の年間配当金は今期125円の予想、11月の中間決算で通期最終利益予想を1兆2,000億円に上方修正 LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "58dd9f4dafcbe43b",
-      "title": "豊田通商 車載ソフトで新会社…デンソー、資本参加へ（読売新聞オンライン）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1bzdUMnJfUjcxc1BvTm5kY0FsUG5ZVi1jckpnZTV5c3Z4RWFoNVZvVjhnNTVmdHhmR3hrTU10cU50dEV0LTIxYXRRVTRiLTJYNzd5NnoyZHRKaTdTN2JPRjdOSjFjbDNfbkNCUDdSbUpaN2EzbnFIVFgxLWRVWFk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-29T05:46:17+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "新規事業"
-      ],
-      "summary": "豊田通商 車載ソフトで新会社…デンソー、資本参加へ（読売新聞オンライン） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "fd08d26667edd4fd",
-      "title": "EVが普及するというシナリオは外れたが…住友商事が進める蓄電池ビジネス",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WU2I3NkxDOHE0UXRiSU5oNDc2a2lnemtlMV9kb1VKWjYtMk8xcjB3Z2kwbnVDNk8zS0tvQk5OX0J2OENzdEd1UDNGVnpIeVdnWDlpUWtkSnhVREtHSEJtOUlZTDM?oc=5",
-      "source": "読売新聞",
-      "published": "2026-11-29T04:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "EVが普及するというシナリオは外れたが…住友商事が進める蓄電池ビジネス 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "dc95f59b67d3e666",
-      "title": "伊藤忠商事が2,280万ドルを投じてマレーシアのクラウドサービス企業G-AsiaPacificを買収",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92ajRNOU9vUmRlRFJZTGhkOU5MUF92VGNZN3lPeXVrb2xuWWVlTnluZG1WdmtHV1NHRTkya011WDM4bXVFa2tRRUZVYjBKWlI2eUgzT2JraC0tU2xjVVR4Y2hWUURXd3JQdG1qVnFZSGlNbnUz?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-28T18:20:24+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠商事が2,280万ドルを投じてマレーシアのクラウドサービス企業G-AsiaPacificを買収 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "3e1ff82f28fe3850",
-      "title": "丸紅、今期配当を125円に増額 5期連続の増配で累進配当を継続",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51Q3U4S1cyUGxoX05QcFBGdkFuX3V3OEVkQngtVHZnckF3eXlUNjhIQW14VERpZENmTlFuc3poLXFvQ3B4ekF1eS1pVEtZUEZUQTEweXdnempQMGs3RmtNSjlkTzFtN2J0aXhibFlIblFTOEZJ?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-11-28T08:25:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "丸紅、今期配当を125円に増額 5期連続の増配で累進配当を継続 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "169b5f57ece47de5",
-      "title": "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1EV2wzcW13ZUpXQ2Z0V2JTVmFCNF91ZGdSU3F4Z2N0S0FwZmI5U1BxN29xMzdET3RUNC1aeFhQbWlxbDFmUTRXMmhqODV2VlpZSDdTMjFJXzNCWllHekk1NnkzbEtaN08ybXlRMQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-28T08:15:17+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 日本経済新聞",
       "source_count": 1
     }
   ]
