@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T22:36:28.022324+00:00",
+  "updated_at": "2026-12-16T04:36:38.362301+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,160 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "885c64a37a1ccc45",
+      "title": "奥村組と三菱商事都市開発、「マチノマ平野」の全13店舗を決定、2027年3月6日オープン",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBISW90WS1xWUUwNldVa2ZUcEtrUFNydEd6cG01Z1d2ZlA5U2FMMWVJVFpZd0tJT0pheEZ2Y3oyYUxOdE9reXFlRW0wNi11TW96eHAxVVR0ZXRud3oxRDR0cHVQUGFfeXk4UXJoYVR3?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-16T04:05:10+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "奥村組と三菱商事都市開発、「マチノマ平野」の全13店舗を決定、2027年3月6日オープン au Webポータル",
+      "source_count": 1
+    },
+    {
+      "id": "efa8fb597d4556d4",
+      "title": "「1株→4株」の分割で100株15万円台に。住友商事の株価は分割後どう動いた？2つの決算発表の日の値動きも（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiQy1nb1R3dDR1WGlHS2VrdGNkYXRTNVdONVpuUTMzT0hBWUZtQzFsaVNPd3doWTA4Q053NDRxV1hURXh6SmY5WERpY0xHNzU4Mk4ta29ZdGRCWEg1cm1faFhnTklwTVgtRGd5S2JRdWsxcElKZmhHRzNwbW11a1U?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-16T04:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "「1株→4株」の分割で100株15万円台に。住友商事の株価は分割後どう動いた？2つの決算発表の日の値動きも（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "856deb1203eb266b",
+      "title": "【100株62万円台→15万円台に】住友商事の株式分割から5カ月半、株価は5月の高値にまだ届かず。15日終値は1578円",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FOEtZc1QyWXptWUpEVVp3bHB4VlcyNnVwNHRBOXdUdDR2cmdRclh0cUFQX0l0VzR2XzY3WHVYbkVZVHZ0V1d3SHk1Y2g?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-16T04:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "【100株62万円台→15万円台に】住友商事の株式分割から5カ月半、株価は5月の高値にまだ届かず。15日終値は1578円 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "6bc291f84ac1d237",
+      "title": "河北新報社 ビズラボ 河北経済研究所",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1KbzlqV3hQR2tqTjk0SE93VnpubGNmTGJZQlBRMDdDRTFmU1FvOHcycS1iVzlwMEZnZFVWZW82MGpBNGtzbDFMWmxyTW53ZVR0N013ZTgxOW82NThyNXJxNEM1ckEwRUFQdFZ0dlF3?oc=5",
+      "source": "河北新報オンライン",
+      "published": "2026-12-16T03:08:20+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "河北新報社 ビズラボ 河北経済研究所 河北新報オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "86064558433b0e2c",
+      "title": "「空飛ぶクルマ」28年度商用運航へ、大阪メトロ・丸紅・大阪府などが協議会設立",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1nWnRtVEhTamNhek9idUFUQk94RFZZaEpsSjZQd3gySy13bWV5SGo1WVdFck8zZHJyOWpXYU9DbFVXZw?oc=5",
+      "source": "ニュースイッチ by 日刊工業新聞社",
+      "published": "2026-12-16T03:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "「空飛ぶクルマ」28年度商用運航へ、大阪メトロ・丸紅・大阪府などが協議会設立 ニュースイッチ by 日刊工業新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "344f2d606cdc8fd9",
+      "title": "伊藤忠商事／文化シヤッターを持分法適用会社に",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE02dGFTd2xoc3d5aXMxbkYxeW9ZODlDOHV1eFd6TGFrbE9QdnRzWkh3aXMzOTVvTGgySjVxZzE2Y2dNVVhqS2Uw?oc=5",
+      "source": "日刊建設工業新聞",
+      "published": "2026-12-16T02:52:16+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事／文化シヤッターを持分法適用会社に 日刊建設工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "b0173c85e2138410",
+      "title": "前場コメント No.10 アセンテック、三菱商、ホンダ、ＪＥＳＨＤ、セガサミーＨＤ、フリービット(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmVGVUtjeU14N2FFbXRLWVhRLXNKN0U2dzR6enBMV1NvQXVXT2lkbDQxMXpoVGRMSk1PeV9meXBwQVd0YktfcXlEd1MwQngxYXoycFROWktFclVsOEZocGVTeUY4QmFHTE9fOWliN2RXNmJZNnJBWE9BZFBFSWhVdmFOYWxZamc?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-16T02:31:07+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "前場コメント No.10 アセンテック、三菱商、ホンダ、ＪＥＳＨＤ、セガサミーＨＤ、フリービット(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "c838cc6ead98876f",
+      "title": "長瀬産業社員が国際マッサージ大会で総合2位",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CbDNRNmloNDk3M0FyUUxnRThuampWSm9ZTU56bXF3TVZ1eXZVd282dGk1NGdJRzZodnRtYURUdkRhbFJGMjUwY09QZmo5cGtoTjBqQlNHQU5zZ1E?oc=5",
+      "source": "共同通信PRワイヤー",
+      "published": "2026-12-16T02:30:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "長瀬産業社員が国際マッサージ大会で総合2位 共同通信PRワイヤー",
+      "source_count": 2
+    },
+    {
+      "id": "08886008087a5806",
+      "title": "三菱商事－東海東京が目標株価引き上げ 大型投資による持続的な収益拡大を見込む〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRGTzBEN2hBZlFreXdOMm9yUGFobElXOHNLdHZDVTVjUlkySnY0Ump5SURsSk1tMzFoWkRVTHBWTko3OGxCNFh5bXBmSWhtVWstVi1YYVJoeHM2OHNESTlqbGFmS19RNVZ4dnFVVkwwbFRaVFM0cUpWTnRxakZ6c2ZrNEI2TjQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-16T02:15:27+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "三菱商事－東海東京が目標株価引き上げ 大型投資による持続的な収益拡大を見込む〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "2403bc3b0a00bfa3",
+      "title": "エア・ウォーター 伊藤忠商事と資本業務提携",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlBFWVBubEtYRjExZmpMc1BCZkI1RU8tbWhHVkMyYXg0b242UG1XMkx2YTVsSFhSVUIzc2x3SmUtXzhLWjc5b1VlM1Qwc09LMFJWYVVaUUt4eHF2dW5mLXR5RmVpWk1ETWJFc3RLY3l6MmVScFVSN3paVmFmT05RUUFRSjFockJkVFh3?oc=5",
+      "source": "食品新聞 WEB版",
+      "published": "2026-12-16T01:15:56+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携",
+        "食料"
+      ],
+      "summary": "エア・ウォーター 伊藤忠商事と資本業務提携 食品新聞 WEB版",
+      "source_count": 1
+    },
+    {
+      "id": "9f25d62ec494b58d",
+      "title": "住友商事と東電RP、Google向けPPAを活用し水力発電所16カ所をリプレース 年間約3億kWhの再エネを長期供給",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiYzV4MlZ0eE9nbkVIVUcxaDQ3Y1lrUF90ay1ucTZQTHgzYlBKMXVvYnkyZ1ZrV2d4a25EV2JoVW1XSlFCcjFhbDVaelVDN21EbW5qUHl4azdNNjVB?oc=5",
+      "source": "LIGARE（リガーレ）",
+      "published": "2026-12-15T23:31:03+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "住友商事と東電RP、Google向けPPAを活用し水力発電所16カ所をリプレース 年間約3億kWhの再エネを長期供給 LIGARE（リガーレ）",
+      "source_count": 1
+    },
     {
       "id": "a791a82d50ab37c0",
       "title": "丸紅の50代前半、副部長級の年収は？【1万件の口コミ情報データ】",
@@ -8687,160 +8841,6 @@
         "投資"
       ],
       "summary": "三菱商事都市開発のマルチテナント型製造・研究開発施設横浜市緑区で「innoba(イノーバ)」開発用地を取得 大田・川崎・東大阪に続くinnobaシリーズ第四弾 千葉テレビ放送",
-      "source_count": 1
-    },
-    {
-      "id": "c2dff34261d14f89",
-      "title": "三菱商事都市開発のマルチテナント型製造・研究開発施設横浜市緑区で「innoba(イノーバ)」開発用地を取得",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uc2xmSWxLbVFOYTYtMjRHVV94V2k4MmV5aFQ3M3FiMUtFUlFoR0YzQU1kRUVlS3lzLW85THcwM3R2T0FJZXMzNlNSYXR5Ym01ZzV3UDNGdk01ejRfeURQSA?oc=5",
-      "source": "Infoseek",
-      "published": "2026-11-27T04:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "三菱商事都市開発のマルチテナント型製造・研究開発施設横浜市緑区で「innoba(イノーバ)」開発用地を取得 Infoseek",
-      "source_count": 2
-    },
-    {
-      "id": "853e811c63de27b6",
-      "title": "三井物産デジタルＡＭ、「個人向けデジタル社債」に取り扱い領域を拡大＝数年以内に累計販売金額１０００億円を目指す",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nbzdGMzg1eTRpVktSXzIxTnFsbVU3UFRfeUJBR0loV2ZtZERvQl93RGN6ZDE1a2loWHlvMzlHX2tUTThCUm9IUzUxcjlvRG1tbXljOXVHcjE3bnJjdzYzcnZzcEVnY3g5bENyUm02UVRqUFN4dlE?oc=5",
-      "source": "時事フィナンシャルソリューションズ",
-      "published": "2026-11-27T03:09:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産デジタルＡＭ、「個人向けデジタル社債」に取り扱い領域を拡大＝数年以内に累計販売金額１０００億円を目指す 時事フィナンシャルソリューションズ",
-      "source_count": 1
-    },
-    {
-      "id": "3db808b8ab486f42",
-      "title": "【タイ】三井物産、顧客感謝イベントに800人参加（NNA）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NVnVUbjJFRVk4N2lVMUpjMTROVUFtQkpmSWNDRVJLSDQ5UDdWeFR4Y0RIWFlUSF83WmRsV1FqaUZMaF91WjJrVnZ3Wk5Ccmd0b1BfTENYbG5pbWlFdEpadkliUklPRHB3RE9zNWdJWGlkVkFkTnlzaml5UEpHZUk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-27T02:30:46+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【タイ】三井物産、顧客感謝イベントに800人参加（NNA） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3371565cca4e84cd",
-      "title": "新聞広告を掲載しました。",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeDhUTVdaWjVmQU9RUVlvZ21WQjFGUjNxbXZrekZNOFhzQnRwanVqbVo1YzdSWHR4cTFWclFGandoRjBuZnpfQ0EyX1AyRGhoMVEtWFhwLXQ5S0xwUU5fQkJhZlJnbV9FQlRnV203Q0lGeDFVNXM2cnZ5aGhLNEFBRHE3TXFTdw?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-27T00:03:25+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "新聞広告を掲載しました。 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "e0eae83bab406636",
-      "title": "三菱商事、ROE12％は通過点 持続的な利益成長と資本効率向上への戦略 投稿日時： 2026/11/27 08:00[ログミーファイナンス]",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9OTEprTXkxenJlUnlSZnc3U0dKaFJBUlQwMnlUS1BZeUpSV01jcVA1aDVJZ2xPblEweTRfclBxc1AzbFJvb1VoSA?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-11-26T23:00:01+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事、ROE12％は通過点 持続的な利益成長と資本効率向上への戦略 投稿日時： 2026/11/27 08:00[ログミーファイナンス] みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "ee3114dbde42e6ab",
-      "title": "長瀬産業（8012）の「時価総額1兆円」は夢物語か？ 営業益585億円への大幅上方修正から逆算する株価2倍シナリオと、見落とせない3つの死角｜日本個別株デューデリジェンスセンター",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE94ZE8tT0FOa1dRczVlWHR6akVsX1VmdmxwTVJ1eFVVekdaTDlhRjlhNzVhNlhfM0I5Z2EtdVd6Y2hQU256bmxKalJ2QW91SXpSSGF2ckhKMkNlYWc?oc=5",
-      "source": "note",
-      "published": "2026-11-26T21:55:09+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "業績予想",
-        "決算"
-      ],
-      "summary": "長瀬産業（8012）の「時価総額1兆円」は夢物語か？ 営業益585億円への大幅上方修正から逆算する株価2倍シナリオと、見落とせない3つの死角｜日本個別株デューデリジェンスセンター note",
-      "source_count": 1
-    },
-    {
-      "id": "08792006627d445b",
-      "title": "Is Nagase & Co. (8012)'s \"¥1 Trillion Market Cap\" Just a Pipe Dream? A Doubled Stock Price Scenario Back-Calculated from a Major Operating Profit Upgrade to ¥58.5 Billion, and 3 Blind Spots That Cannot Be Overlooked｜日本個別株デューデリジェンスセンタ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVNk92X25BZTZhX3FXcko4bjlxcy1ZOXU4S1N2OWlEa1ppOWJFNlVCSkRPT3Z2dy1lQ2xzQ0N3X2YxNGpWNFYzeHQxdzh2eG1CelREUnJoNFI0Sk5TaG95djhTVQ?oc=5",
-      "source": "note",
-      "published": "2026-11-26T21:55:09+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "Is Nagase & Co. (8012)'s \"¥1 Trillion Market Cap\" Just a Pipe Dream? A Doubled Stock Price Scenario Back-Calculated from a Major Operating P",
-      "source_count": 1
-    },
-    {
-      "id": "581c2da404337a17",
-      "title": "日本都市ファンド取得予定の小手指のNSCが竣工 三菱商事都市開発ら",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBValJEbUI1WjlJUjFlbFB3bmtyb0JWem01dGs3b2dwZFl1WnBSX01DMVBRdGJ0ekFGY2ozSzUwWXlRSS1OY3FmMjFXYmhxX3ZIT1lQTnVKUDd4R0RUOGRMTkJBcmdIMGdvU0haSXNFcHVwRm94ekR1WDc4UXQ?oc=5",
-      "source": "estie",
-      "published": "2026-11-26T21:09:37+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "日本都市ファンド取得予定の小手指のNSCが竣工 三菱商事都市開発ら estie",
-      "source_count": 1
-    },
-    {
-      "id": "10424350efea70f0",
-      "title": "三菱商事が示す「外部の声」と経営のつなげ方、一橋大・伊藤邦雄教授が読み解くCSEO設置の狙い",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE15SDl5V2MzaHVIS1g5R2NuVzRXUC14RzJQajNmcTRRckdiVE1fWEVNeFFvRzFkQVliU29sR1lxeGJUSjBqUnY4WGViLWRtT0xoVmJzejNB?oc=5",
-      "source": "JBpress",
-      "published": "2026-11-26T21:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事が示す「外部の声」と経営のつなげ方、一橋大・伊藤邦雄教授が読み解くCSEO設置の狙い JBpress",
-      "source_count": 1
-    },
-    {
-      "id": "b34d4471e8b5bf34",
-      "title": "【突進】ゼロから作る。伊藤忠流「新規事業」の育て方",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE95dXVmVjhlY0kwLW4zdXloMGZmX0pkb3JZMEN1a0VDXzNTeGQweWY5YzFYTzJXa1hOQ2pmN3BmYzUyWXdhaGFlaGxGQ3hQZTR0V0Nj?oc=5",
-      "source": "NewsPicks",
-      "published": "2026-11-26T20:30:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "新規事業"
-      ],
-      "summary": "【突進】ゼロから作る。伊藤忠流「新規事業」の育て方 NewsPicks",
-      "source_count": 1
-    },
-    {
-      "id": "c1177131d82d58a8",
-      "title": "住重、丸紅系に日本スピンドル製造の全株式を譲渡",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBta09Kd3pqTTU5Q3I1RFVRY0RMd01TOFhoc1V6MnNQVmdDVFR1S0pucFN0eUlVY1gzWUlxbG85U0FEak1ueUtZcS0zaElndS1Udnpn?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-11-26T20:09:07+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "住重、丸紅系に日本スピンドル製造の全株式を譲渡 化学工業日報 電子版",
       "source_count": 1
     }
   ]
