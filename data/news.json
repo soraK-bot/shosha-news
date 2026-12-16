@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:41:52.568436+00:00",
+  "updated_at": "2026-12-16T13:56:54.039715+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,21 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "872ee3a9fb0baf5d",
+      "title": "伊藤忠商事、イー・ギャランティに追加出資 保証ビジネスを拡大",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kZUE2MkdqTEMtLWItUmtnSGc0T2pmRFZkWHJmN3hsVktaRVNIQ0hWMXZ6UWFPRk1WT3FFYXhVOUdQR1FuZ2pEWm1wd1F2WTJZaUhteEdPUkd0Z2JUS3Vlb2dOZHNtNGQxU0d5NA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-16T10:28:28+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "伊藤忠商事、イー・ギャランティに追加出資 保証ビジネスを拡大 日本経済新聞",
+      "source_count": 1
+    },
     {
       "id": "bb2d70444aa16f18",
       "title": "復活に転じた千代田化工・太田社長「交渉に甘さ、『悪い案件取らぬ』を徹底」",
@@ -412,6 +427,21 @@
       "source_count": 1
     },
     {
+      "id": "7d7ea42e60ec9ee2",
+      "title": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5ZUJ2eEpUMU1VOHlUWWpvdnFTSDA3YV83U0hDNjZPaXZ0aXFkdDN5cDh2SFd1YzNEWVp2dzlHX3BKOTQ2RTVIcmhEN0N0UmNJUW9YM2w5dHVYWVcxRWlrWVpkdw?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-16T01:06:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 時事ドットコム",
+      "source_count": 2
+    },
+    {
       "id": "9f25d62ec494b58d",
       "title": "住友商事と東電RP、Google向けPPAを活用し水力発電所16カ所をリプレース 年間約3億kWhの再エネを長期供給",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiYzV4MlZ0eE9nbkVIVUcxaDQ3Y1lrUF90ay1ucTZQTHgzYlBKMXVvYnkyZ1ZrV2d4a25EV2JoVW1XSlFCcjFhbDVaelVDN21EbW5qUHl4azdNNjVB?oc=5",
@@ -450,6 +480,98 @@
       ],
       "tags": [],
       "summary": "三井物産の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "dfee0a87f06de098",
+      "title": "伊藤忠商事の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE52VnJIeEtUZXphNFctYkZhVkoycEgyLVN3Z2dfbmt4TWNHRURIclZWbnJJMzc1QkdEdk1aRkhxdGZkRmtXS1gwNVNteV9uMkJ5bVdQVVBLU0tzZEU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "32f7e397c433cdf1",
+      "title": "住友商事の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tWF9VX1dPNFFjZDhSY3JWTGgxdk1haVhMMVV0d3U3UDE2eDFEYm1ldWdGeVl2eHYydzlpR3JsOE1nTEwxaS12bm5MbVdUOXJrRDMxcndVc2lMX28?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "816a8bfb87617716",
+      "title": "丸紅の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2NTdPQ3pDWnpBZzJENFZpeVdHVFpENkhNcDB3ZzV0RGZGMkRnX0dTWnhlQVhhOVc4NkFRM21XSnYzZi1CY0JkWEZnZ2tMRU1rVlBaVVFKc1dUZw?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "ed360a7ca6ff9f3b",
+      "title": "豊田通商の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlUzkzNUM1U3FFX3Z0WUFQNVJ2Qk1scnBDci12eVEzb09HekV0d0hKVE5oVkY5Y0RVZWk4aGdLNEtsNW1UcnVCN0F2ck04M2UzTmE0ZHRVeFJCQlU?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "4cae13b682cf4b1b",
+      "title": "伊藤忠丸紅鉄鋼の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1sWDZSeVpRc3NPeE1vRjdKSUYyNEIxbk1RMlN3RVE2Y1Y1ZVZwVUNMZ3d3MGxKUVctYk5qcEJUODZwYU1qMXl5OVEzRXFsZFQtVW9BTVFHU2xGem8?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "benichu",
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "伊藤忠丸紅鉄鋼の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "8c5f1aef2cd5ae7c",
+      "title": "長瀬産業の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JSjItT182LTlKVWg2LVQwVGJxa0pib2tUX2w5dHZJTFlEUFM4NU9OVHVlSTJtMlRTSVRqNVlQa0cydmZjUThMTEtDZ2l5RUotSGR5TUhDWXdjc1E?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "146d0e32f5e2831c",
+      "title": "JFE商事の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DNmk1ZkR1Q3d3b1lPLUFJMzNTNUYtbHFIYUJ2WWZ3c0RJS3lmRmlLQWo5VFZqejZtWUk3M2JYUktfS0phZXp4ZE11dXEtN1ZGNXhTd2pfWF9QWE0?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [],
+      "summary": "JFE商事の保有銘柄一覧 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8695,135 +8817,6 @@
         "海外"
       ],
       "summary": "三菱商事がウズベクからタングステン調達 中央アジアの重要鉱物に力点 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5bf165221e4d0b7d",
-      "title": "【累進配当】丸紅の年間配当金は5期で62円から107.5円に、今期は125円の予想（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS21CcGIwa3FhZFJXcU1QeUd4R3VaNEVLQjhTbHpLRDdXYnNRSDR1dDY5dVFTMEZFYnJSa3M1VzJkZXlaWko0eDZWQ0xHSkNBTDc0VlNtUTFJeWhLRzBvOURrQ1kzRDlkZFVYckFSQUVKcXJBblIxWmZxMVhwSTF6ZW9FV0pUeko1?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-28T07:55:33+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "【累進配当】丸紅の年間配当金は5期で62円から107.5円に、今期は125円の予想（LIMO） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "43073bc7553cd421",
-      "title": "＜配当利回り約2.7％＞丸紅の年間配当金予想は115円→125円に引き上げ、11月の中間決算で通期の利益予想も上方修正",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBBem81RTVTTG5oTzl6d2xnWDRpaGlvR0JZZG9PWTlWcV95OU1UYUg0TWotMUgzWDVmZEJlUTRiX1V3SEZ4UVhNNHJ5Xzk?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-11-28T07:50:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "株主還元",
-        "業績予想",
-        "決算"
-      ],
-      "summary": "＜配当利回り約2.7％＞丸紅の年間配当金予想は115円→125円に引き上げ、11月の中間決算で通期の利益予想も上方修正 LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "17d48f3f0f1f8801",
-      "title": "「L.L.Bean」が日本支社を閉鎖へ 日本進出から35年、直営店やECを順次終了（WWDJAPAN.com）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyM01ZNFVKbmFpZ3ozOGQwU2V3eU8wWkJ0alI4MFhFSDN6QURGZlFpNUNMRmlHVG4yZmxhQ283T2JlMk1WUE5FeXZXN1NaNW4tWXBCQUFuOFJ0RnhiX2ZYRkZHS2VKaVZJaWctSlRmNzhzVnNvRHd6Xzhib0NzVjA?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-28T04:38:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "「L.L.Bean」が日本支社を閉鎖へ 日本進出から35年、直営店やECを順次終了（WWDJAPAN.com） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "65d20af73dc80680",
-      "title": "社内炭素価格､「GX500」上位20社9割超が設定 豊田通商は3万円",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWVNoN1ItVTJ0a090NUJQMm03UzZKTWs3NE1FSEtpeURXMU1FeUFham4ta1M4Mlc2ZUNJVzZ5aXNHQzFkaWpqSlliSlNhblFxNmF5MXp2UFVFM3hQNEZSZUVpY0hPemNkNGZxTA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-27T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "社内炭素価格､「GX500」上位20社9割超が設定 豊田通商は3万円 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "1b01dc3519e78f44",
-      "title": "社内炭素価格､「GX500」上位企業の9割が設定 豊田通商は3万円",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9aWVNoN1ItVTJ0a090NUJQMm03UzZKTWs3NE1FSEtpeURXMU1FeUFham4ta1M4Mlc2ZUNJVzZ5aXNHQzFkaWpqSlliSlNhblFxNmF5MXp2UFVFM3hQNEZSZUVpY0hPemNkNGZxTA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-27T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "社内炭素価格､「GX500」上位企業の9割が設定 豊田通商は3万円 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "86d8875a7edf0bcd",
-      "title": "豊田通商 車載ソフトで新会社 デンソー資本参加へ ：地域ニュース",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RMVFCV2RCNkI0ODhJdDU0NEZ3RjQ1LTRmVTBFcDczQ1JJSGtjMHJrdEQ0XzVpM0NSVDBtQ3pOZnc5VVM5dDF3bHVrQ05OM1Z5cV9hRi03R01lQkF6NWJiaW93UGh4VTRLcmZVQnN2TFo?oc=5",
-      "source": "読売新聞",
-      "published": "2026-11-27T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "新規事業"
-      ],
-      "summary": "豊田通商 車載ソフトで新会社 デンソー資本参加へ ：地域ニュース 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "d9ea83d9585a2ad4",
-      "title": "【シーホース三河 U15】「第16回豊田通商カップ 第8回愛知県 U15 バスケットボール選手権大会 2026」大会結果について",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UMGdRVHNfd2Zkb2gzU1R2RjhaSTBlZUF6eU9iWWt3eWRWVmJZUk5GRmYxZ0pwR2N3b292SE1WX01Wa0JpYlU5WldiVDZzanFuUmJEQi1xMFd2ZnAtRHFnc1JMcmxwY0c1?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-11-27T19:30:19+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【シーホース三河 U15】「第16回豊田通商カップ 第8回愛知県 U15 バスケットボール選手権大会 2026」大会結果について ニコニコニュース",
-      "source_count": 2
-    },
-    {
-      "id": "ad905c85ee2f106d",
-      "title": "住友商事の全社員Copilot活用、担当者が語る舞台裏",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1B5N0pGYl9ZcElWT1NtV2tFcXZEcmxpdjYzZkJtZ2ppLUMxamVUZ0l0M2M0STNUd0pEeVFyc09RTHZ6Wmg2WnFuSEY3a2FYRlpsQTVsYkZYd1VHdDRBMWYwSFUzSl8yNjRyTnI1RV9CR3czZnpUV1VLLW5ZaTY1RDk1ZmZqTzJsZ09CM2szUzdUZEVkcHdDcGNDc0NRY3Q0Z1BTUThUYVNNRmtjdFdFT2tFaTBZejJNcW8tLWh3?oc=5",
-      "source": "日経クロステック",
-      "published": "2026-11-27T18:57:01+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事の全社員Copilot活用、担当者が語る舞台裏 日経クロステック",
-      "source_count": 1
-    },
-    {
-      "id": "0d6acedeaa1871be",
-      "title": "三菱商事(株)【8058】：株価チャート",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA1TGhMeUdLZVRNZDJ2OGVWWjh5TXVGUnRFRkJmcFJ0LUZIdXdmUE80dnotVmRkWFJnd28tMmpRdldodTlIWnpCS285QUlUcHhtNWRaYXpsbm9Qdw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-27T10:32:30+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事(株)【8058】：株価チャート Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
