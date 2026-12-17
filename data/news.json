@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T02:01:18.528825+00:00",
+  "updated_at": "2026-12-17T09:14:17.500393+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,88 @@
   ],
   "articles": [
     {
+      "id": "db62cbcca669f741",
+      "title": "住商ＧＭ 次世代燃料船向け圧縮強化木材 韓国社製品の販売本格化 ガスタンク用（日刊産業新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9aNjg2OHBpdWFtRzJtNEM2eDZHM3U0NUxmRmVPVzE5ZGt4UVVMRlVVbmxnaVVOcmlxMVFTVE54Y3VtWUlXeHV2R3ZNZS15WjV4THhmdU50UVZUOVktWUtpcmJSY2R4UW9najU1bTlIbndzMFRiZ09kV1hkOHYtR3c?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-17T07:32:31+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住商ＧＭ 次世代燃料船向け圧縮強化木材 韓国社製品の販売本格化 ガスタンク用（日刊産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "7da5d30dc43089c5",
+      "title": "伊藤忠商事株式会社がエア・ウォーター株式会社＜4088＞株式の変更報告書を提出",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOYnlGeTlQMTY0X3ZUUzd4d2pRZWR5NXowcnNyZ29vcmlYRTMtcjdtV1J5WF9NQ0gyOEQ2cVMxcWpfMTBkdTRBSmtlTGJtb3NpalBKTEM3MjZKaTNwZUNlMW1fYXRtcFVvY2xaWVpRdXBpRF8yNTFxWGNaQlYxZC1uNjFJb3bSAYoBQVVfeXFMT3FURThvZG1qWFdjRGVkVlNnb0pENWdDZjdEeUxhM1RJaTNrRDM4QVc5Rk1qa3l5amRQOGpoTG85V2tKMElkMVNKZ1BXcjQ1Wmhtc2JsYVhSdFNPS2JfeDB6M1BBOEt1aUV1LXEzaU4xaG8xZTlhMFp0dGd4dGhXTGpxY0FUS3FMMTJn?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-17T06:31:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事株式会社がエア・ウォーター株式会社＜4088＞株式の変更報告書を提出 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "d61d9412de195341",
+      "title": "伊藤忠商事株式会社が文化シヤッター株式会社＜5930＞株式の変更報告書を提出（保有増加）",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5rdHViUHkxeFdaSmdEU2UzUDI5NE5ZaXAtTUc0UjM3WUdrOS04RTZjVzdqMmhmWE0xZlNHUUI4MGNxUXFWeGZJczdoWTExb291UUV3RDB6QzhzVEFDX2hUNFEzZ0xOODlYZEE?oc=5",
+      "source": "Excite エキサイト",
+      "published": "2026-12-17T06:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事株式会社が文化シヤッター株式会社＜5930＞株式の変更報告書を提出（保有増加） Excite エキサイト",
+      "source_count": 2
+    },
+    {
+      "id": "dece7baba2dfa5d4",
+      "title": "三井物産都市開発株式会社が手掛ける「(仮称)杉並区成田東5丁目・賃貸レジデンス計画」着工、2028年2月竣工に向けて始動",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9CazdQOEMyWUhjbzJPLVJzRnhWWGpFMlVuM3d2YUZabEVFOVdzZ0VDVkhhQkE2bFV6Y0MtUldWQ1JSdWx3UXUwRGZwbmMzWW16Q2gyQVNlTW5LWUdWczRXSV8yWUFIU3l1dHZFY1BLdzZSUQ?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-17T02:49:26+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産都市開発株式会社が手掛ける「(仮称)杉並区成田東5丁目・賃貸レジデンス計画」着工、2028年2月竣工に向けて始動 Infoseek",
+      "source_count": 1
+    },
+    {
+      "id": "2d3bc0aa8480b48a",
+      "title": "【シンガポール】ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討（NNA）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LcG5LT0s3WXQxalIxU2lUNGlKdDVyY0k3RWk2bW1ndUo5UTN0aGFTOFVvemhJZDBxMzJObTVZdU1uSW1YT1JaNG84SWVOS1lvZURES2VDNXI2WmZmUk94N3R5MXpfZVNGZ0xfdWdxdlNnUzBBSlhzRTNLa1N6UTg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-17T02:30:38+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "【シンガポール】ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討（NNA） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "24a18f3d374097f2",
+      "title": "三菱商事がマサン消費財に出資、海外展開で戦略的提携［日系］",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5XXzlEajZTZnUtQWs4YWgtcGRzWVB5VmNGeHJLakNmQThlX3pRVjlwbjZTekhuMFBXSGEyamxBYkVDNGkzSTJ0T2E3SGpfdlBiUERQYXh2cUgyeGFUQ3c2RjBiSQ?oc=5",
+      "source": "VIETJOベトナムニュース",
+      "published": "2026-12-17T01:58:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "三菱商事がマサン消費財に出資、海外展開で戦略的提携［日系］ VIETJOベトナムニュース",
+      "source_count": 1
+    },
+    {
       "id": "157384347e3a9e61",
       "title": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuMUF3TlFYSzNCTjN0SVZXbl9tRExUdE40R3dMZGN3MjVBckM1NVBZNTNkUkxfM296YW0ydDcxdEFGWWZQMkZ0LWVGVWR1NlVZ?oc=5",
@@ -105,7 +187,7 @@
         "人事"
       ],
       "summary": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊 好書好日",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "5be439e7fd4317ec",
@@ -164,6 +246,21 @@
       "source_count": 1
     },
     {
+      "id": "bf72ac0fb87f49d5",
+      "title": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 (2026年12月17日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9vaEo5bFZuQXFVZXB3RVBZbk9UczVJQ2R6VXZ0Uk1MMlBCcFZLeWFsdUIzSU1BUmdzN2I1bE9OUnZwRkxoMFN2dEYtVXJkcGl3X0VqZVlTX0FZbWhxODRHUklB?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-17T00:40:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "マサン・グループと三菱商事、MCHの主力ブランドのグローバル展開に向けて戦略的提携 (2026年12月17日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
       "id": "99cb7fa0c20a1507",
       "title": "イーギャランティ－3日ぶりに大幅反発 筆頭株主の伊藤忠商事が株式追加取得 議決権割合19.0％に(トレーダーズ・ウェブ)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDNNbVRuNWh3emQwUm5VVnpoTHdiMmdFejlOVG1OMnNkWndJdms4dERPdWxDV0hBS1psX1V1YUNCd0NFMVJyNTBvckowZmRaQWtBLVRoSFJsOC1GNWE0S3NHRFlSRWhlYV92X1I5blJESnhwVjJZbV9pTWVPRWNid3pGQzViOVE?oc=5",
@@ -179,6 +276,19 @@
       "source_count": 1
     },
     {
+      "id": "d8ccc1983e02fa67",
+      "title": "日本カストディ銀行(丸紅退職給付信託口)の保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE55dUpteHNZS3lPV2JVLVdadm9ZRWczMXVVMW43SVBqbnBXT3YxLTZoZmxzdFppdG5hbnE2U1o4MnNkSUVLQ2VxUVJZaGV2OXh3SlJYOFhGSnhqWXJI?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-16T23:04:19+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "日本カストディ銀行(丸紅退職給付信託口)の保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
       "id": "3e1a00599d27444f",
       "title": "住友商事グローバルメタルズ、韓国・龍友と代理店契約。船舶用液化ガスタンク向け圧縮強化木材を日本で販売（鉄鋼新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12VVFBNndnN3llYmFtN1FKUHlvemxkRzZCZ3pmM2FJOXdYVmtEc0lJVDFnQWtKMWdWQXlYVGRPMTZCZzBRS0tWVHZqTTBYZERRSi1jWVFyMWd3V1hBUFloYWthTHJ4c0EyUVU1QWhfMjNaWm52RzRiYm5rT2h2VjQ?oc=5",
@@ -189,6 +299,34 @@
       ],
       "tags": [],
       "summary": "住友商事グローバルメタルズ、韓国・龍友と代理店契約。船舶用液化ガスタンク向け圧縮強化木材を日本で販売（鉄鋼新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "21311ecc9dc04416",
+      "title": "三菱商事ロジ 広島で半導体材料の物流サービス強化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzNnVFN2F6ck04Zm5pUHJzdTBNUnBpaGJyWDVUc1ZPLUwwc3ZqV2dlb0xxRlhoZjU2OGowQVY4Tm82MDZzcnVIQTNzZkFDNEZrZ3pYcmhGYkFNVWVrVWM4?oc=5",
+      "source": "カーゴニュースオンライン",
+      "published": "2026-12-16T21:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事ロジ 広島で半導体材料の物流サービス強化 カーゴニュースオンライン",
+      "source_count": 1
+    },
+    {
+      "id": "143eb6a60f01f303",
+      "title": "三菱商事エネルギー／上野輸送など バイオディーゼル燃料を活用しＣＯ２削減へ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83Q2wxRDRyTm1UUUtDUjBBOXlRaVdkR0F6NWtIZTZpbUFRMlpvQ3FYbUxLZHFYZ21JRlRMaG1EMXREMEhnbzRKVlJkYW5sN25oYnRLaUlLZEFCbFVfMEVB?oc=5",
+      "source": "カーゴニュースオンライン",
+      "published": "2026-12-16T21:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事エネルギー／上野輸送など バイオディーゼル燃料を活用しＣＯ２削減へ カーゴニュースオンライン",
       "source_count": 1
     },
     {
@@ -220,6 +358,19 @@
         "DX"
       ],
       "summary": "住友商事グローバルメタルズ／韓国・龍友と代理店契約／船舶用液化ガスタンク向け圧縮強化木材を日本で販売 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
+      "id": "c3e5b70448d82093",
+      "title": "三菱商事の嶋津CFO「負債を機動的に活用、ROE12%は通過点」",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iQUMyQjJCYkFmVERKRzE4QnduM2tJVUNHaFRXcDN6YlNoSklYQXJVckczbGdSaFpTQXZEWEtOa3FodWp1NW92b2NTRHBtd3h3LVRWT0dwSVdTeGZpQVFxemlzS1FqSlBtbnVpQw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-16T20:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事の嶋津CFO「負債を機動的に活用、ROE12%は通過点」 日本経済新聞",
       "source_count": 1
     },
     {
@@ -848,6 +999,19 @@
       ],
       "tags": [],
       "summary": "(株)メタルワンの保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "5eb6d212c23d6bfe",
+      "title": "【開発】沖縄県庁そばに200室のホテル、丸紅都市開発など3社",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Mamx2OWl0ZGM4VFl2eXV1aUpaaUlaR0k2SjF2QXdmLXZWT1ptcjRhWUZiejgwUmwzWkF0U2QyWEJ4cHlIMU5xazZHX0ExOGxudzFfWDFlNEM1Rm9VbjE1QmtB?oc=5",
+      "source": "日経不動産マーケット情報",
+      "published": "2026-12-15T22:07:18+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【開発】沖縄県庁そばに200室のホテル、丸紅都市開発など3社 日経不動産マーケット情報",
       "source_count": 1
     },
     {
@@ -8624,171 +8788,6 @@
         "資源"
       ],
       "summary": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "8041d1f48c06e151",
-      "title": "東大野球部卒業生の進路　伊藤忠丸紅鉄鋼、三菱UFJ銀行など",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Jb3BhTS1TdFJESzFNTHBDWjN2VWNjV0NwUG5DUGJSVVRaRmdwS1VraUtQQkFWTWUzV1dwUWZ4Wk5zdDh5NVIzb2RMNmZzS2JWSkJVdVVOd29pNXN1N3BwMGRnakxOTUZrT3gzczJ1a3lkWWNGYnfSAYoBQVVfeXFMT09lejU3dm0xRnZfc0duZmJJRlpvMGZLUWJmeE9haFcxSTMzMWh1NUd4d25rZDRwME5LM2dpX1VjcmlNZlZMODBKN3QxYnBnTm9mTExWdnUzbGxBcGtvaHNTR0xrYTRybVNYWm9Ydkx3RUtqb21RRkJWazgyVkdpUVFwVXpYR051NWtR?oc=5",
-      "source": "サンスポ",
-      "published": "2026-11-30T09:57:41+00:00",
-      "company_ids": [
-        "benichu",
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など サンスポ",
-      "source_count": 1
-    },
-    {
-      "id": "6d895ef27ca5cbe0",
-      "title": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など（写真・画像 1/1）",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQazEzSTZibFpoUXBxZ2t5OGJ4N2t2RzRmbjNVckt4RU9PNmVOVm56QlFFX19NeWNrc3BZTzhDcGozYmpEb3kzNmJHbkNxMkNLOURyZldPYmN5Y2ljUVI0VlhhVDNyTjFEMUxCT0s2MHVhQU9OaWh1R0YwTjlsNjFKNTJ0SzFkMmtNUFZtX2piaVFQcC1FTGhyT0ljdTd2bW94?oc=5",
-      "source": "サンスポ",
-      "published": "2026-11-30T09:57:41+00:00",
-      "company_ids": [
-        "benichu",
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "東大野球部卒業生の進路 伊藤忠丸紅鉄鋼、三菱UFJ銀行など（写真・画像 1/1） サンスポ",
-      "source_count": 1
-    },
-    {
-      "id": "1f841503e05aec7d",
-      "title": "2028年7月に実証開始 ブラジルのバイオガス製造事業 東邦ガス、豊田通商と：ニュース",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aclEzdDh2WW9hejllUlpreXhQVDdnN3dVbkQyRnpQNWdOdWVTV0pnNFQyY0FsVzVzODRMTmpTbm9mT0ViUUFFU0RmR29CZmlER3VIOGZ3NU1wZm51YlY4?oc=5",
-      "source": "中日BIZナビ",
-      "published": "2026-11-30T09:50:09+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "2028年7月に実証開始 ブラジルのバイオガス製造事業 東邦ガス、豊田通商と：ニュース 中日BIZナビ",
-      "source_count": 1
-    },
-    {
-      "id": "acae5f13b2fa3c03",
-      "title": "豊田通商「出来高に増加機運、相場エネルギーは陽転の兆し」＝サイコロで読む(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1V5M1RBSjRyOS1tWjJqU0Zub0JSWk9CNUNQd09tTTZLalRFaUdjTnh5al9SZk5kcE9IMHByTGp1TWxHVENpVTVmcS14bHkzeVVGZTVhdHpkQVlOQWlxRU9RRlc0Vk1uSmNUdUlaT3FFelh1VXpjcWFBaXNDdmktZk41OTc4VmM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-30T08:30:43+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "豊田通商「出来高に増加機運、相場エネルギーは陽転の兆し」＝サイコロで読む(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "a9270313d8aaffcb",
-      "title": "丸紅都市開発と東急不動産、広島・銀山町で地上20階・286室のホテル着工 ソラーレが運営、大浴場と屋上バーを備え2029年開業へ",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1KOGRHWC0wR25TQ0lIV0NRSG91WGlUSzJyLUtTV25ra3NtcEhPeEd6Q1Q2dmRldTZiWGRGLVdsNVVuTWdIQUt4ZV83Z0xSbmtNSmJ6T0RmV2hYMGVONVE?oc=5",
-      "source": "再都市化",
-      "published": "2026-11-30T08:00:12+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅都市開発と東急不動産、広島・銀山町で地上20階・286室のホテル着工 ソラーレが運営、大浴場と屋上バーを備え2029年開業へ 再都市化",
-      "source_count": 1
-    },
-    {
-      "id": "f2d12086ba662e6f",
-      "title": "「もう中計やめませんか？」伊藤忠や味の素も廃止！・ふくおかFG五島社長「PayPayや楽天も競合」預金争奪戦の勝ち筋・不動産会社の40歳年収ランキング【全34社・2026最新版】",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5aR25DVnQyU1ZxTFB5M1JPSDFtUmhHUXlZdUJ3SFpsNTluV3pMOV9oM3pxdGpuaUkwSTFfTVJvajUtbzhsZ21walloQTI?oc=5",
-      "source": "ダイヤモンド・オンライン",
-      "published": "2026-11-30T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事",
-        "就活"
-      ],
-      "summary": "「もう中計やめませんか？」伊藤忠や味の素も廃止！・ふくおかFG五島社長「PayPayや楽天も競合」預金争奪戦の勝ち筋・不動産会社の40歳年収ランキング【全34社・2026最新版】 ダイヤモンド・オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "26f0fa1ae2513efe",
-      "title": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4SW5DR3NWaExaY2Naa2ZZLW5Jb3QyRFhvTWZfU21JT212a2lnRW5ROFJhcHF3TEotWlpYaW5Rb09zRlkyQjlrWndyaHdSRHpFTFlFcVlSWUI4S05MVkRjM0NwM2JSWl83X0lNTg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T07:41:24+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f17e450ec42c4c33",
-      "title": "長瀬産業(株)【NGCOY】：株価・株式情報",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0yM042elNnV0plaTY5LWJJU3EzRWYxVFZjb292ekVmam9QSkMxaW1jMlhiTGVkVG5RakFsNlJqd25nODZaZ1Z4dFB0YWNEbVkx?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-30T03:40:02+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【NGCOY】：株価・株式情報 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b845611e721ba604",
-      "title": "前場コメント No.1 ジャパンＨＳ、レーザーテク、三井化学、三菱商、ワークマン、ユアサフナ(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVjNaM2tlUFJZOTE1b0tEMjlXYVF2T0U3S3JRUFREdVhncG9SaklnMVhmdHh0VlFqOFVQN3hpYnhEaWxrV0IyOFc2bjBrV0pWNkQzd0xpWkE1aEkzMi1RcXY4b1YxOXBON3ZVbXFfZ29YSFlLbWVtLWt3SFY2SUc2ZTlqS2Rta3M?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-30T02:31:03+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "前場コメント No.1 ジャパンＨＳ、レーザーテク、三井化学、三菱商、ワークマン、ユアサフナ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2c70a9e5a1445102",
-      "title": "前場コメント No.3 伊藤忠、ＪＢＣＣＨＤ、ブルーイノベ、グリーンエナシ、日電硝、コパ(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObHRXZUlFRmQ5SEJySzg1dVp1azVPUUdNOUkxSzNFRElib0Fvc284V0pqa180OWVERE5yOERXc0E4ODlpMUVaYWZlN2ZmT1NhVjJSNFZaUUU4LUxISHdyd0VSYURGTkx5SVBzNVl5WEluekVRTXNZY1lKQ2MyLVZTbGNlVndtLTQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-30T02:31:03+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "前場コメント No.3 伊藤忠、ＪＢＣＣＨＤ、ブルーイノベ、グリーンエナシ、日電硝、コパ(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b6b40ed5a25d46d7",
-      "title": "G-AsiaPacific Sdn. Bhd.の完全子会社化について",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxaEdVN2NnZlRmQmlONHJ2a1AzV1dpMVktLURjbkV4ODdLakZtQWtOVVdla3ZlaVJZMXVOeGdQVmpKVFFTdVl1ak9YVzMzVlhseVlRX0QtdVRsMG02Vk1yZ0pKenFqdw?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-11-30T02:04:24+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "G-AsiaPacific Sdn. Bhd.の完全子会社化について 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "07e116930711a246",
-      "title": "米L.L.Bean、2027年2月に日本支社を閉鎖 直営店も終了",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iSGVWZkJnX0FrbGZpbVBwTldOc2UxRzdfNng4MEFXSVNZcDBMNFBucGF1MWMyNGY5TzI4djltcllGTjVlY0dRNndrNWltc0NYZ2RPdkNtUlU5aEhrNDV3dGtiWlNiWXFzdVZSUg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T01:29:34+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "米L.L.Bean、2027年2月に日本支社を閉鎖 直営店も終了 日本経済新聞",
       "source_count": 1
     }
   ]
