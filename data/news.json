@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T09:14:17.500393+00:00",
+  "updated_at": "2026-12-17T16:10:52.995821+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,45 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "fd4f1a29790d16de",
+      "title": "長瀬産業の韓国法人、DOUZONE BIZON侵害で個人情報流出の恐れ",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XSlBjZmw3OXc3WlNsaTVwTmVRSFg2Y3ZxalAtVVNxQ1ZEUW9xVktveTdNbEdlSnBCeDN5SWdYU3pNM3VyX0Y5T1RMRzRKc29DRWExdHQwVHZFZF9lTHJTbmMwS2FYOUdsUy1mbUJ4QQ?oc=5",
+      "source": "내외경제TV",
+      "published": "2026-12-17T12:08:06+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業の韓国法人、DOUZONE BIZON侵害で個人情報流出の恐れ 내외경제TV",
+      "source_count": 1
+    },
+    {
+      "id": "666adb7c573f763e",
+      "title": "伊藤忠商事 株式会社 モスバーガー オニポテ スナック（ユーザー登録）クチコミ1件・評価4.0/7点",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE12SzZTSEY2eEVKeTNNLW1vdDZhakRPRkpLaGVBVC1oY0QxVUpTWnJvcjVTTXViM2xjNExOMXdQTUs2VU9zYlZFSktR?oc=5",
+      "source": "もぐナビ",
+      "published": "2026-12-17T11:10:12+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事 株式会社 モスバーガー オニポテ スナック（ユーザー登録）クチコミ1件・評価4.0/7点 もぐナビ",
+      "source_count": 1
+    },
+    {
+      "id": "740010eb28980b57",
+      "title": "外部公開資産のセキュリティリスクを可視化する「Agentic Exposure Validation」を提供開始",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83UG9jUmNDU0I5a2tLSE1tMko5c1V0QmdJdzhWUXNyOEsyZUN1alBSYW5PcDlSQUFGdTJsY1VtX0ZiZmM5Z1d1R185OWlKMjNQTkN4SXVSbEFRZFlRRHFNY2F0U1NPSmdS?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-17T08:51:07+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "外部公開資産のセキュリティリスクを可視化する「Agentic Exposure Validation」を提供開始 ニコニコニュース",
+      "source_count": 1
+    },
     {
       "id": "db62cbcca669f741",
       "title": "住商ＧＭ 次世代燃料船向け圧縮強化木材 韓国社製品の販売本格化 ガスタンク用（日刊産業新聞）",
@@ -273,6 +312,32 @@
         "投資"
       ],
       "summary": "イーギャランティ－3日ぶりに大幅反発 筆頭株主の伊藤忠商事が株式追加取得 議決権割合19.0％に(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "6bac652a3bcd0f54",
+      "title": "『星の商人』No.27 季刊 2026",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oUzlwT19WSkJ2RUhOdkVwRHNGeFU2NktTUVRMSFFpZVJXd2FSTzFTWTRkRnRSWXE1S2p3YUhxcWNPYU9TZFpxX2htTTRuanNkOWVXcldUb2tnRnJMR3FzOS1GS0hUNVRsbUE?oc=5",
+      "source": "伊藤忠商事株式会社",
+      "published": "2026-12-17T00:03:47+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "『星の商人』No.27 季刊 2026 伊藤忠商事株式会社",
+      "source_count": 1
+    },
+    {
+      "id": "41c46a5ff8614286",
+      "title": "個別株戦略（前場）キオクシアＨＤの奮起に期待／住友商事、八洲電機に注目",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ldV9oOXJETDhfdUcyRkNRcDM4QUwyOFpUTlBHX1l4ckNMWE5UOEZGN0Y2ZWhlMUhEa1BSWkxncTJzZ2lmVjFiYm5LUGJJRlhuV1VTUDdQOEdwU2ZmREVjN3dndEJveFdPTDR5dW13UQ?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-16T23:38:12+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "個別株戦略（前場）キオクシアＨＤの奮起に期待／住友商事、八洲電機に注目 TradingView",
       "source_count": 1
     },
     {
@@ -742,6 +807,21 @@
       ],
       "tags": [],
       "summary": "長瀬産業社員が国際マッサージ大会で総合2位 (2026年12月16日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "cff0ea62efb607f7",
+      "title": "長瀬産業社員が国際マッサージ大会で総合2位:共同通信PRワイヤー",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfY0VPQlI2UGRnRjBuOXVIaTZ0b0ppelhXcXVRWWlweE1OTXdtRU5mcHE2cVVtN2dZR0dOV2JFQlVRU2d2SEpBYnlwOVFKdW9Ta0NUMWZxVzJ2LWVXaUFHekZ0NUZlNFJXLTR4Vg?oc=5",
+      "source": "福島民友新聞社",
+      "published": "2026-12-16T02:30:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "長瀬産業社員が国際マッサージ大会で総合2位:共同通信PRワイヤー 福島民友新聞社",
       "source_count": 1
     },
     {
@@ -2676,6 +2756,19 @@
       ],
       "tags": [],
       "summary": "伊藤忠商事[8001]：大量保有報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "26f0fa1ae2513efe",
+      "title": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE81Zjk2UDAtVGJ2VzlCbDMxckVHWDVwLXZmV0U2WGpDeGU3YU10dXZWVzZlV1R4UDVlM1RGUk04OUdUR1ZwcGlRTHprdXdkbElTOHg1d3U2TEVFbmVBWVYzRDVzRzNTRTBoU1dvUA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-11T07:43:08+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事[8001]：変更報告書 提出者：伊藤忠商事株式会社：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8687,107 +8780,6 @@
       ],
       "tags": [],
       "summary": "住友商事、バングラデシュで空港運営 地政学要衝で人流増に先手 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "7b12b233fc0e3327",
-      "title": "住商系キリウ｢コスト基準は中国勢｣ 日タイの工場で低減",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWFMxN1B4eEdCY1lScG4zaXBTdGdadU5MS0FlaS14ZmhpOHVCM01MeU5fNU1zU1RSNkdseFJ0WVEwR1FKMURSTFJRZmZxX19YeHBDUV9sMDVicmI2VFpGRmxHTmZvQThlWnNiejdZZXFVVGJRUTRlWTRIcFh5bmZTdzVFWDRxR0NQS2JUZVJBU01NQVhXeWk0TERoVGJzOXVKekxnNA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "住商系キリウ｢コスト基準は中国勢｣ 日タイの工場で低減 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "eabd946404ddbac3",
-      "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFB1QWFFbm4wczExeDhkOHVnYW9RMzg3MWhyQS1ZVjk1N1BMLXVXMzhhWXVURDZlZmlkWkNVZ2JZMjVNYm9CelRQU1V3?oc=5",
-      "source": "Merkmal",
-      "published": "2026-11-30T19:51:03+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手 Merkmal",
-      "source_count": 2
-    },
-    {
-      "id": "892ad3dfd3469d03",
-      "title": "伊藤忠商事、G-AsiaPacific社を買収、東南アにおけるクラウド・DX支援体制強化",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mQUwxSEozcUdwOUNoaXJQZzZOVTk2ay00NjZSbXd0VU5FdmJOSFFoazBnQWNJWElzWTdHdEk2YmFDYVJKMnZQbk5HTVZnZDdCck9pczVn?oc=5",
-      "source": "シンガポール新聞社",
-      "published": "2026-11-30T14:20:51+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "M&A"
-      ],
-      "summary": "伊藤忠商事、G-AsiaPacific社を買収、東南アにおけるクラウド・DX支援体制強化 シンガポール新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "42a91a602f25cbc4",
-      "title": "ジャパンインベストメントアドバイザー＜7172＞、豊田通商＜8015＞傘下で木質バイオマス発電事業の2社を子会社化",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZi16dTRlUEtZWHA2MHZMM0gwLU9PeHhDdy1PREpCUUFRUU9wQmlXbVphUmVFcUZFeVI3aS1TelNaWW1wTEJPSlRweXRvU0FmVkVOMzBUbmtGOFcwQmlwQXk1T1gyNjU2M3hQZnZWLUFuNE90cVhJWkV6T3Z0YlUtU2JR0gGHAUFVX3lxTE9FOEN2TEdDTFNNbWpoSThFcFNYTjBXcW1abEtlcXRwSldoODhpdUdzNzNoZS1DVEswNXczb3VkWjl4T0hCTFk1QUFnaVUzNnVaZlhZRlBBNEgwc0M2QXpFYjZSUmZrN013cG90WloxdnEtRFlwREljTG9QSTFReGJpQ1YtSTM4RQ?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-11-30T14:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "ジャパンインベストメントアドバイザー＜7172＞、豊田通商＜8015＞傘下で木質バイオマス発電事業の2社を子会社化 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "637dcbaf0178ba3b",
-      "title": "伊藤忠商事、アドウェイズ株保有20.43％に引き上げ 取締役1名指名権と20％維持権を確保",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlViYS1Scy1JUlVEeDQ0V2RNSnJaMW0xYklsSFpFbU15S1k1TUdXeXBNc183UGJFX3oxcm5jZEYzUnR5Y1ctVkRVOTYzQlZWeGhqZ2hzdUFfQkxZZzNOZmJLU0tmU0xOd2cxbWZXTzZIcDBjQTVPRGdKb1JfNF9zdVRLOHpzYTBjQUlELUNKTnMwczhSY3lhLWxGMDRyTWVJeDFDOEt3?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-11-30T10:49:09+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事、アドウェイズ株保有20.43％に引き上げ 取締役1名指名権と20％維持権を確保 Tokyo Brief",
-      "source_count": 1
-    },
-    {
-      "id": "ee01e5f4f47b6c45",
-      "title": "伊藤忠商事、アドウェイズ株保有割合を20.43％に引き上げ 取締役1人分の議席と20％の下限付き",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWlViYS1Scy1JUlVEeDQ0V2RNSnJaMW0xYklsSFpFbU15S1k1TUdXeXBNc183UGJFX3oxcm5jZEYzUnR5Y1ctVkRVOTYzQlZWeGhqZ2hzdUFfQkxZZzNOZmJLU0tmU0xOd2cxbWZXTzZIcDBjQTVPRGdKb1JfNF9zdVRLOHpzYTBjQUlELUNKTnMwczhSY3lhLWxGMDRyTWVJeDFDOEt3?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-11-30T10:49:09+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事、アドウェイズ株保有割合を20.43％に引き上げ 取締役1人分の議席と20％の下限付き Tokyo Brief",
-      "source_count": 1
-    },
-    {
-      "id": "eec9387b50bff693",
-      "title": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE40akpMTEJjQjZqWmZuSENiVkpMZllBSVQ2SHZFeU9fdlljNXVkM0luTnoxcFMtUnpqYVlZa0NRbk1HS0piV2Foa2U5NGJLUU0xSnQxZVRTX25pSS1wQ2RTZFhoTjNKU2w0WFRQOQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T10:30:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "脱炭素",
-        "資源"
-      ],
-      "summary": "日経SDGs経営大賞、豊田通商などを表彰 再エネや資源循環を評価 日本経済新聞",
       "source_count": 1
     }
   ]
