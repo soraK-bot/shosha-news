@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:44:17.113719+00:00",
+  "updated_at": "2026-12-17T02:01:18.528825+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,136 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "157384347e3a9e61",
+      "title": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBuMUF3TlFYSzNCTjN0SVZXbl9tRExUdE40R3dMZGN3MjVBckM1NVBZNTNkUkxfM296YW0ydDcxdEFGWWZQMkZ0LWVGVWR1NlVZ?oc=5",
+      "source": "好書好日",
+      "published": "2026-12-17T01:10:04+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊 好書好日",
+      "source_count": 1
+    },
+    {
+      "id": "5be439e7fd4317ec",
+      "title": "世界貿易における中国",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBXbWx4NkJrQUpTUmNOV0JnUTlWNl9OU3YxRHM4b0FpUmtxa0NiQzl4cXZoYndock1EekRidG5GRGFwdW11ZWtkNkVyUEFVLU9VUnBxRnBNblg5ZFBqdEJ5cg?oc=5",
+      "source": "住友商事グローバルリサーチ",
+      "published": "2026-12-17T01:09:26+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "世界貿易における中国 住友商事グローバルリサーチ",
+      "source_count": 1
+    },
+    {
+      "id": "30395b896ef94fe3",
+      "title": "住友商事－東海東京が目標株価引き上げ 事業ポートフォリオ変革で収益力向上〔DZH 個別株情報〕(時事通信)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY0ZiUi1tREhHN2xyXzMzdm00Yi1qZi02cDhNVGhZTzBwbjFORVRxRF9XZ3BmQUFhQjZSektLcmgzXzJUQjQzNlY0YXpWMFgxMXoyTXlBV1ZNVWdjRkR4SHgtNmhyTzlHSno4T21TU1R1NHlWUlhEdUpueThYWmZoZ1QwZmtqQkk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-17T01:00:42+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事－東海東京が目標株価引き上げ 事業ポートフォリオ変革で収益力向上〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "49973606b4b412c8",
+      "title": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊（好書好日）",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSzZfTmx6RnhBY0pyTkE0UTdqY0lLWXN0MUNUZnhCQ19Od2Zma254ckdZVmRPUXNYT2lJcDNXWjVJVDNMNjVVQmxLMHlONDE2Z1R0OG83dGJ6MlBqdnhPU0xRdFBRdkNBdXNuRWw1UEQ4Vmo4aFQzNjd4Mm1fTldqVXB3?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-17T01:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "伊藤忠商事代表取締役会長CEO・岡藤正広さん 若者たちへ いま手にとってみてほしい３冊（好書好日） ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "ef97bc02625d62e6",
+      "title": "イー・ギャラが３日ぶり反発、伊藤忠による株式保有割合上昇で関係強化に期待",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA0eU5qa1VSenRQR3RzdzJkSHVVSlZBSm5DNGRsOGhpckoxdjFLejFpRHJTZEdNYndIUjctbWlWb1AzQUNmUnNfVFI4SnBnT2p0QUdYRTRGVXRXQVV4d1Fhag?oc=5",
+      "source": "株探",
+      "published": "2026-12-17T00:59:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "イー・ギャラが３日ぶり反発、伊藤忠による株式保有割合上昇で関係強化に期待 株探",
+      "source_count": 1
+    },
+    {
+      "id": "99cb7fa0c20a1507",
+      "title": "イーギャランティ－3日ぶりに大幅反発 筆頭株主の伊藤忠商事が株式追加取得 議決権割合19.0％に(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWDNNbVRuNWh3emQwUm5VVnpoTHdiMmdFejlOVG1OMnNkWndJdms4dERPdWxDV0hBS1psX1V1YUNCd0NFMVJyNTBvckowZmRaQWtBLVRoSFJsOC1GNWE0S3NHRFlSRWhlYV92X1I5blJESnhwVjJZbV9pTWVPRWNid3pGQzViOVE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-17T00:20:03+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "イーギャランティ－3日ぶりに大幅反発 筆頭株主の伊藤忠商事が株式追加取得 議決権割合19.0％に(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "3e1a00599d27444f",
+      "title": "住友商事グローバルメタルズ、韓国・龍友と代理店契約。船舶用液化ガスタンク向け圧縮強化木材を日本で販売（鉄鋼新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12VVFBNndnN3llYmFtN1FKUHlvemxkRzZCZ3pmM2FJOXdYVmtEc0lJVDFnQWtKMWdWQXlYVGRPMTZCZzBRS0tWVHZqTTBYZERRSi1jWVFyMWd3V1hBUFloYWthTHJ4c0EyUVU1QWhfMjNaWm52RzRiYm5rT2h2VjQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-16T21:08:44+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事グローバルメタルズ、韓国・龍友と代理店契約。船舶用液化ガスタンク向け圧縮強化木材を日本で販売（鉄鋼新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "a59bf65c9c968fc0",
+      "title": "戦略プラットフォーム型事業に注力—丸紅インドネシア・山口社長インタビュー",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1aOENUR2hsSDA5RDdVOXRheHNoeVFfc2JVOC04YV9SYmktZUJOanpPRENhU01QdjZiZFRGRVpNOVFVT3Jvc0h2S3BHZDU?oc=5",
+      "source": "Jakarta Nippo",
+      "published": "2026-12-16T20:44:15+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "人事",
+        "海外"
+      ],
+      "summary": "戦略プラットフォーム型事業に注力—丸紅インドネシア・山口社長インタビュー Jakarta Nippo",
+      "source_count": 1
+    },
+    {
+      "id": "a18a5feede89df21",
+      "title": "住友商事グローバルメタルズ／韓国・龍友と代理店契約／船舶用液化ガスタンク向け圧縮強化木材を日本で販売",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE82OUtpWEJBNHZrQVJPZC1CcTlhd3VBdmcxR29sODN2Wkk1bXg2YjFWVE41SllNem5pcUNNamNxOTNuQXpxYW1FdGE2QjREblV0OENqZmxOa3FNeTBYdWc?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-16T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "住友商事グローバルメタルズ／韓国・龍友と代理店契約／船舶用液化ガスタンク向け圧縮強化木材を日本で販売 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
     {
       "id": "74b2c9efc57c0afb",
       "title": "【シンガポール】ＤＣ運営社、伊藤忠商事と日本でのＤＣ開発検討［ＩＴ］",
@@ -705,6 +835,19 @@
       ],
       "tags": [],
       "summary": "伊藤忠丸紅住商テクノスチールの保有銘柄一覧 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "cc6d14124fba9ec0",
+      "title": "(株)メタルワンの保有銘柄一覧",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RemVZcmpNZXRHV21lbDFXU2NFWEpPbTdyb3hZeXZJcG9hTnh4SHF6MEpvbTJjQnZEVEZHek1kM2V6VVdqV0tVZlRZZXRvdllVaFp5UUJoSVV0UGFB?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-15T23:04:27+00:00",
+      "company_ids": [
+        "metalone"
+      ],
+      "tags": [],
+      "summary": "(株)メタルワンの保有銘柄一覧 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8646,160 +8789,6 @@
       ],
       "tags": [],
       "summary": "米L.L.Bean、2027年2月に日本支社を閉鎖 直営店も終了 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "d29db96097933ecc",
-      "title": "伊藤忠商事－4日続伸 東南アジアでクラウドサービス参入 現地企業を40億円で買収＝日経(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1hGLWdyRmw1ZDFMSG16QWd3NzVMRzRSX0gwcUdXQ0MzakNUUHcwSGZpSDhLNjNuaWI2R3owTmJRV3ZpZ1NNblJyVk8xNXk1QjI4bEkzb2tIYXZ6VWgyMWNRQTBSVVVQVTQwby15WHZjVFdTbm5uYTNGZGZVSUZXbVR1TUZrTms?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-30T00:05:05+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A",
-        "新規事業",
-        "海外"
-      ],
-      "summary": "伊藤忠商事－4日続伸 東南アジアでクラウドサービス参入 現地企業を40億円で買収＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "9854b49ff2dad838",
-      "title": "【新興5％ルール】：フリークアウト・ホールディングスの1社(フィスコ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdjJHR3JZOU1QYURmeDFnanNwemt4OW9rdjMyNEhqQzVlMFF0SGFDYkt2NF9XQXFicVZwYk5OQWs1ZTRyQkZYTkVyQ0puUmtuWWRCWGk1bDZiQU1ST2lnWEhqUWVKejMzMjFXYUJORDVMdFplaEJHVnN6enM3dlg5RjhYYWFsdWM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-11-29T23:07:37+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【新興5％ルール】：フリークアウト・ホールディングスの1社(フィスコ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "eba8525e556ac7ae",
-      "title": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期]",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE81d3duNWRvNlJqYTVUcE10aWJPNzY0LVVaRjc1ZUxmdnZraW5KcTZLc1JKMDZ3djRnT0pzQ0dMMXRaR21EMG14ZWpuZGktNFg4cllZekItcnZFbEYxUk9HTXhaa1o4dHZTa3c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-11-29T22:00:01+00:00",
-      "company_ids": [
-        "itochu",
-        "marubeni",
-        "mitsubishi",
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "【就職人気】伊藤忠5年連続首位、住友商事2位・丸紅4位へ上昇。金融もTOP10に4社入り[就職ブランド調査：2028年卒対象・早期] PR TIMES",
-      "source_count": 2
-    },
-    {
-      "id": "c7fb39adcfdba870",
-      "title": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01UjRqYzBpdnZBUHEwMVVWenlhTlRoN0IxWjcxb3VWTUN5TjM0a2V6ck9lem5ydEhQc2w1TUVBTGl3MXpJamxuRmVHTW1Kc0c2UGt5RjVDRW9ZdW9lNnBKMW9WUEEtVlZn?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-11-29T22:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "人事",
-        "海外"
-      ],
-      "summary": "豊田通商社長・今井斗志光が語る「アフリカの芸術家の挑戦を後押し！」 マイナビニュース",
-      "source_count": 2
-    },
-    {
-      "id": "5af25e4703591ac0",
-      "title": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wMmx0dnRDdVVvS05YWm9QQ1dEalZuUHdZR0tIRl93VDBpVmROb3NfLTk3SGZyNzYzSE9kelVUZXhkd2IzZHJEUVdkM0ZHSXlYUURPX3ZQeDdGUk1IMWpzSFVQd2h1X1pnSElYVGMwTFZiUWVoMFVTTC1tQUVIWXM?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-29T21:18:48+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "就活"
-      ],
-      "summary": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの Yahoo!ニュース",
-      "source_count": 2
-    },
-    {
-      "id": "1a125111980b2137",
-      "title": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの (4ページ目)",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5yZncySGVhQWtRQkt3cVB6bl9uSmd0ekZWQWVNMDE4emRmN3FSaThVNG1pMzN1d1VLNW9DWW4zZURWNWpXOTBCaEdpRWdfRnhSdmVJOVRZc3I?oc=5",
-      "source": "PRESIDENT Online（プレジデントオンライン）",
-      "published": "2026-11-29T21:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "就活"
-      ],
-      "summary": "日本市場なら失敗していた…アメリカに飛び出した採用AIが､伊藤忠商事の子会社と契約するまでに捨てたもの (4ページ目) PRESIDENT Online（プレジデントオンライン）",
-      "source_count": 1
-    },
-    {
-      "id": "dbefb7e2cae8f304",
-      "title": "早期に動く就活生が選ぶ「就職人気企業ランキング」…3位は大和証券グループ、2位は住友商事、では1位は？",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yN0psb0VzU0NCQi0tSElfUEs2Nkd1ZmtPaC1nS2NWX1JtcnVZRHlYa08zQnVVSTlZOElBWS1udkRhYThZUU5LT09wX1FNRkVEMjFQY1pKblJPa0YwRlpKNlZFd0NYdVplTWtnUVVsb2FYazVkTW5aWjl0MkUzZ0E?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-29T20:03:32+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "早期に動く就活生が選ぶ「就職人気企業ランキング」…3位は大和証券グループ、2位は住友商事、では1位は？ Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "c47530fb54c2277b",
-      "title": "住友商事やJFEが対応開始。人的資本開示の「最初の読者」はAIになる",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LcXVkMVNLRl9MZm1ZNlhQZnA1TG9MYUFSNWdkY0xBTThyU1NWV2VVLUtLNTcyaFF5aS1KaGFUOWVKVUhsTUwwX1h4cTZhUDhBSC1xQlNqNmtHdXFPS1AxLTNqbkFyX05reUQwdndubzhOOTJMek5aSzVMdVk?oc=5",
-      "source": "日経BP",
-      "published": "2026-11-29T20:02:16+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事やJFEが対応開始。人的資本開示の「最初の読者」はAIになる 日経BP",
-      "source_count": 1
-    },
-    {
-      "id": "9c6a22b7f47a85de",
-      "title": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE91UzJUMVNQWWlxbTVsLVJmaWxKakRrbWpmWUVXX3FoRFljYnhPMEhybS03V1hiVnlILVZEVjd6YmQwcmpxMEFrVm53QXBWZkRwNmc?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-11-29T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "早期に動く就活生が選ぶ｢就職人気企業ランキング｣…3位は大和証券グループ､2位は住友商事､では1位は？ 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "93b9bdd83ac1de39",
-      "title": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BejhzcFhNSWpjeDNjaEtiYng1LVBUa1RRQ1hPNVFObVVpNXQxeDFYQWcwQmF4dDhLam4zZk1EajV1X0FtN2dzMmMwWkpsV056S0htX1U0dkZBVUtSQ2pyYXBOOWQzdHEyZ0g0Zw?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-29T20:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "木質由来の繊維、農薬の代わりに 中越パルプと丸紅が欧州で販路開拓 日本経済新聞",
       "source_count": 1
     }
   ]
