@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T16:10:52.995821+00:00",
+  "updated_at": "2026-12-18T01:11:32.217273+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,162 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "99ed041f61bfbd2d",
+      "title": "バングラデシュ・ダッカ国際空港 第3ターミナルが先行開業",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9zcGNwbVN5Unl5S2hMVkVVaWI4OXljcEhjcTBCTDZkRTVoQWdaTExqZ1JXZ0g5LUw4YTRFal9FdnZnbldBcDluM3hEbmlwcHlVNkIyYXhXeEtDcTMyVDVwc1VVR043MjNYUURNSW11NkY3OFg4?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-18T01:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "バングラデシュ・ダッカ国際空港 第3ターミナルが先行開業 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "c7177a38c98f3aa2",
+      "title": "Bridge Data Centresと伊藤忠商事が、日本におけるデータセンター開発で提携",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUXA2OHdaNkF0NEZEYWpYQjlxR0pEdzZoVlozQ2c0Xzl5MHhqcTV3QXZfNEh3T0ZYOERyaHBJV3hKN0J2dTdreS1tUDE5cmxXcXA1Sjh3R1h6b3JUNklkVGhKcWRURWh3MV9TVXFvd25PTFIwX2xrODJhWVpyTDN4Nlh6cXQ4b3U2WGtELTRxVzQ0d3NmNm5NX2J0SzhUZw?oc=5",
+      "source": "Data Center Cafe",
+      "published": "2026-12-18T00:17:41+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "Bridge Data Centresと伊藤忠商事が、日本におけるデータセンター開発で提携 Data Center Cafe",
+      "source_count": 1
+    },
+    {
+      "id": "9c87c449d9ed20b1",
+      "title": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？（ダイヤモンド・オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91RThTTVZiMWxpb3Y5SlZkYnhJN3U0QXp4dFFuVm94QlMzeUpDZlZZSGlmbHU0VlpXOC0tYmY2VnlFMFNVQnhxZkdiZ19Gb3JibVFReTEwZlBVZWlGejd3YlZRRG5ZYVpwMldZVl95UlItTnF5RzJ6SHItaEM1dEE?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-17T22:10:51+00:00",
+      "company_ids": [
+        "marubeni",
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？（ダイヤモンド・オンライン） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "986004329f96dbc0",
+      "title": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？ (2026年12月18日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5NM1VwY2E2Q1p6bk1xMV9CUHlvVkZteGo4aC1HOEtUTk9qOHdjQ3FwbDN3dDAxanNfZUpXd3BUWEdNVFdhZXNzd0wtNlB0cDFmV3dZVlVmNFM3UldET1E?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-17T22:00:00+00:00",
+      "company_ids": [
+        "marubeni",
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？ (2026年12月18日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "022ff6c1daf41df7",
+      "title": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？ | 親と子の「就活最前線」",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvdEtEUEhmNUx2VFRZVGFfOFg4eWR1Y3M1UVZDTXk4Si1la1Q5TGtxQVgwVEVqd0ZCeE0wNHRablo2ODhxQTgwY0Zod1M?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-17T22:00:00+00:00",
+      "company_ids": [
+        "marubeni",
+        "mitsui"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "【就職先人気企業ランキング】男子は伊藤忠・三井物産、女子は丸紅がトップ…25年前とどう変わった？ | 親と子の「就活最前線」 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "43c6e84c642fd08b",
+      "title": "常任幹事8社インタビュー〈パート1〉三菱商事・三菱重工業【三菱ブランドの血脈－広報が受け継ぐ彌太郎の志＃8】",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1zRmxIb0lGaVlsV291ZUl4X3BMa1Z4YjI5bHNQc1RSd0RPMTYzLXFOWHVZQmt1Mmd2R2hKQnBuTDNPdw?oc=5",
+      "source": "ニュースイッチ by 日刊工業新聞社",
+      "published": "2026-12-17T21:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "常任幹事8社インタビュー〈パート1〉三菱商事・三菱重工業【三菱ブランドの血脈－広報が受け継ぐ彌太郎の志＃8】 ニュースイッチ by 日刊工業新聞社",
+      "source_count": 1
+    },
+    {
+      "id": "b06df0d00bdb7f37",
+      "title": "湖西の特養に助成金 丸紅基金",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5HRE5HVUIzTERUdGhrUXYwNFdWUmlKcEtDYWpYNE8yRW5ERDhDT1g3TjhHMVpxN3NnLXNYZEwyM1plZDZUZWh2RGpET0xCdw?oc=5",
+      "source": "静岡新聞DIGITAL",
+      "published": "2026-12-17T21:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "湖西の特養に助成金 丸紅基金 静岡新聞DIGITAL",
+      "source_count": 1
+    },
+    {
+      "id": "bfbd83f9651a45eb",
+      "title": "ダッカ空港、第3ターミナル先行開業 住友商事やNAAが運営",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NdWZOMHJPU3ZmajZxQnNWMFcxWV9EUHNWOEcxajJBNTRjUGNzVlZOSTFuRlVZXzl3SU5yeXRfNEptQlFRcWNCSkQ1S1h6V2p6a1lKT3d3?oc=5",
+      "source": "Aviation Wire",
+      "published": "2026-12-17T20:55:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "ダッカ空港、第3ターミナル先行開業 住友商事やNAAが運営 Aviation Wire",
+      "source_count": 1
+    },
+    {
+      "id": "e61ba1861bb98309",
+      "title": "三菱商事ロジ、広島で半導体材料向け物流サービス",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0RHU5M21XOW1ZcDNCVHc2anp1RXF3cHBZamtYcjl1eWZabzFJSlhsdXBLYVU2Vm03cTE3a0wtWnU1UmNsbzhLS1p3Zm41YUlxSzBR?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-17T20:00:28+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三菱商事ロジ、広島で半導体材料向け物流サービス 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "3d64b2271821b4d5",
+      "title": "豊田通商 ＡＩ活用全社で推進 受発注管理や営業支援など、来年７件実装へ",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5mdnZ2MW93SDd6U0g0cWxJS0Rfemc0NmpOdFRVRHlWeDZsZzdBX1BldmI1eVo3UlFWWlBNVmdPNFE1SDdWZE9VWnItMFFqMTJuZHVQZ0pJQWVpNHdIZ0hKN0E4X05rZl9JTXBCa212RVBZXzQ?oc=5",
+      "source": "中部経済新聞",
+      "published": "2026-12-17T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商 ＡＩ活用全社で推進 受発注管理や営業支援など、来年７件実装へ 中部経済新聞",
+      "source_count": 2
+    },
+    {
+      "id": "3718ffedf13b2ec0",
+      "title": "メタルワン「課題解決力ナンバーワン」へ／渡邉社長「地道にやってきたことを形に」",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5rR014ZUFTb1ZmS2YxWTYtTHVwWTZ6R3dMejBLNFVORFh5ZEZWbzhWOF9vbExsRUM4WjczYXpJN2I0WmwxaWtzZ0Mta3pPQ3dIeXVOQVl0ZFRBTmJfb0E?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-17T20:00:00+00:00",
+      "company_ids": [
+        "metalone"
+      ],
+      "tags": [
+        "DX",
+        "人事"
+      ],
+      "summary": "メタルワン「課題解決力ナンバーワン」へ／渡邉社長「地道にやってきたことを形に」 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
     {
       "id": "fd4f1a29790d16de",
       "title": "長瀬産業の韓国法人、DOUZONE BIZON侵害で個人情報流出の恐れ",
@@ -8615,171 +8771,6 @@
         "M&A"
       ],
       "summary": "ジャパンインベストメントアドバイザー、豊田通商傘下で木質バイオマス発電事業の2社を子会社化 コトラ（KOTORA）",
-      "source_count": 1
-    },
-    {
-      "id": "ad905c0bcc14a5e7",
-      "title": "AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE43clc2VjlJY0xSWWgydktIYkdvMFZlc0k5MDltZkl6Z181djBSSm5OU2JLNnFwZTl1Z2RqWnFscHhfSGFiYVhYaFNxOHNzRE4xQXZjMExsSWdGZw?oc=5",
-      "source": "Forbes JAPAN",
-      "published": "2026-12-01T02:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AI時代にこそ問われる「人間力」――三井物産CHROが語る、これからの商社人材 Forbes JAPAN",
-      "source_count": 1
-    },
-    {
-      "id": "06096c4b01b27451",
-      "title": "自然由来アスタキサンチン含有飼料原料「Panaferd®」北・南米向け販売代理店業務を開始",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBxNjE4dTl6VWRDWkhGV2dpNlpfdHk0ZUtSVmtpZ1lMZmY2MzNJVUxoT3dJR2VEcndDMjRKdkM3eC1rbTljNWVUMnBOY1NkaWhLd1UyMzd0azB4elM3S2NSZVJDeFY?oc=5",
-      "source": "伊藤忠商事株式会社",
-      "published": "2026-12-01T01:29:29+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "資源",
-        "食料"
-      ],
-      "summary": "自然由来アスタキサンチン含有飼料原料「Panaferd®」北・南米向け販売代理店業務を開始 伊藤忠商事株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "03580503487bc4fb",
-      "title": "小売りと通信のデータ連携に勝機 三菱商事が狙う広告投資の最適化",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pM0lnSXlFVnEzMnZHRzczMzR6Q2s1UGtOVHlPSnZpNEdkR2RoYVRqdlhucWNRSXowNjRsSDhUOWJSTDJXUVNwR1V3MnBwNVNFTTJiX0lTVmNiOGthLUJnSjRDRU84eC0xRF9OMHJOQ1Jpa01EVDdLUA?oc=5",
-      "source": "宣伝会議",
-      "published": "2026-12-01T01:23:35+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "小売りと通信のデータ連携に勝機 三菱商事が狙う広告投資の最適化 宣伝会議",
-      "source_count": 1
-    },
-    {
-      "id": "faef73ec1c8bf583",
-      "title": "バングラデシュ・ダッカ国際空港の国際線ターミナル運営事業に参画 | 住友商事",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1neTY4VXFGSG95R21tbjRwRE5MUGJxT0doNVp2bGpHRU1mMDFXUWpWTmw1WmMyZW5RUmoyMUpfaXBuY19BbldBMU1mRjNxNmJjNFpIakJLQ25URXFIRkdJVWV3cFhlZ3JVZUtxWUJOSWZpZk9q?oc=5",
-      "source": "Sumitomo Corporation",
-      "published": "2026-12-01T00:30:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "バングラデシュ・ダッカ国際空港の国際線ターミナル運営事業に参画 | 住友商事 Sumitomo Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "eb4972c39d7fe86e",
-      "title": "伊藤忠商事[8001]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdHdjRGRweDJOLTBfSDBYZy0xbUM4M28yWFVzX0RGMWd5Y1FOcjRxZGlLT3ZIOVJDOFVqcExSNDVtN0JNZlM3NEVaS3kxalV5MFhtZDlZSVdZdS1rcmJocm9LSnB4aGxlLXJWdDlqQVk2TGtidXR4SlVZSHlTaVB2eDIyTlI1T3RSOXhVT1hraWk3MG5aanJUMkRCX3hjR01XMzVQSUZSSUdRN0ttRGI0SXZ5VHBRTVlvVjlYZzVmUDU3NG5QemZsdkJ6MEY?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T23:50:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "伊藤忠商事[8001]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "43c45f94fcb03659",
-      "title": "三井物産[8031]：自己株式の取得状況（途中経過） 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OQi1QWUwyRW14YVQwNldSNDFWUDk4ZUNrOGxYTDBRSEk2dG1BRWdxSmE3VURnMlRDTUY0SzFFVDd0LVhJcGg4QWlWbkhiazVoc1U2SEtFN2pyN3hkM3pBUXNqZmxFV3VRcGc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T23:45:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "三井物産[8031]：自己株式の取得状況（途中経過） 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "54e8614e6bd48269",
-      "title": "丸紅[8002]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMy0yd2VHaXpaaTZZbThaWW56S3ZXT0dFTGVGWmluZjNRUUhBZVBSRm1HaHQyb25OVUZMdGNDcGFqYlQ5NXFRZVMyWE5POFlmRk9DSTVPZlN1QzZISTVJcDd2azVIMHFrQVl3V3JzR0NMMWhISVpjSFhOVWs0Ukt5Vy1XMnlhSVpsbGR5RzBVUTJYT1lod0xESkhWRF9OMExjOVNVdmRfQ05CS0xGZWN5MFJyR0VmcUZkb1I4dHVZVDZFekgzcElfRmYzZlQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T23:45:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "丸紅[8002]：自己株式の取得状況に関するお知らせ 2026年12月1日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "7cf6593f3c0af4ed",
-      "title": "自己株式の取得状況（途中経過） | 2026年 | リリース | 三井物産株式会社",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0ycW91VXFtblRaMmw5S3FuMk9TV3ByXzU4RnRDMVRXcndsb1ZJbkFGeDBmam55NUsxVjhBOGxnRWhBdnNMa0p1NWpfUVNVRi04NFFucWk3OEtoM0tMNC1WdXB1YUlvbW9rS2k4UQ?oc=5",
-      "source": "MITSUI & CO., LTD.",
-      "published": "2026-11-30T22:33:53+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "自己株式の取得状況（途中経過） | 2026年 | リリース | 三井物産株式会社 MITSUI & CO., LTD.",
-      "source_count": 1
-    },
-    {
-      "id": "a303864999f47731",
-      "title": "三菱商事都市開発 緑区にイノーバ横浜",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeTlMT1d5anBfLWVBLU5QQ0tBUkxTNVd2am1FRTFILWNENUVVaDVLMlpMZ3Zrb3NWYkxQUWlZLXEwZW9oRFlfLXh5RHVaRHR4dkVXdHNGZ0kyOEFwZ2xrTGUwRmhTVUVuaTFsWEQ1NG9NRmJ1c3ZLSElJVlFia2Exbg?oc=5",
-      "source": "建通新聞",
-      "published": "2026-11-30T21:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事都市開発 緑区にイノーバ横浜 建通新聞",
-      "source_count": 1
-    },
-    {
-      "id": "4efb41f1c9ff46e2",
-      "title": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手（Merkmal）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNTG55UHBFN0M0SHdTZWkyOF9EMDJ4YlNTNVVCcFBoUzNpcFA4S3dxa1RsUjFoMEZ1TVRlT0xWWndPTjhjSDVjcDRYczBHVk54RGNMVTZtQ1RsRjdxUk9Mbk40V19zTUE4eXk3ejl3ZkJvdGpzM2h1VUlxQ1R2RGc?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-11-30T20:29:19+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "デンソー「1806億円譲渡」を白紙撤回！ エンジン部品を手元に残し、豊田通商とSDV市場に打つ次の一手（Merkmal） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e7858b0ffd84276d",
-      "title": "住友商事、バングラデシュで空港運営 地政学要衝で人流増に先手",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xdkdubkVQRUplNDVNOHE0NXF6TDJhb2tFbkZoSWtWQjFGME8wR2hmWXAxbFRsY01OT3hNdHdZOTFXX1M0RE1tT2RzdVlRZTZkTU5qRFlJaWdNSUpnWENUSXZxRWo3TEp0Ml9hWg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-11-30T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住友商事、バングラデシュで空港運営 地政学要衝で人流増に先手 日本経済新聞",
       "source_count": 1
     }
   ]
