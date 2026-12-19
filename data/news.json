@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:52:54.567094+00:00",
+  "updated_at": "2026-12-19T15:16:08.544879+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,23 @@
   ],
   "articles": [
     {
+      "id": "daa53b916683bd3f",
+      "title": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較 (2026年12月19日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaNUpmTjFRUUd6Rm5ka3BFWTlqcVZpcXRibHh2WVpfcUUxeEF3eTdkTmJaN3ZVc3lwOVF2dV9nYm1vZUl3TlZNQmJBQ0hUbzd5TFlCR3hVRnE4VnBPdUE?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-19T07:48:20+00:00",
+      "company_ids": [
+        "mitsui",
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較 (2026年12月19日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
       "id": "9e3fbd9e50d74248",
       "title": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lRHI3a1RmWENtYU4yY09zUTZuTkpmOEVpQlg0aHJ5aVFKZ0NJLXNvMzlXMFk0aGd5eEYwWnRLWVQxM1BmZ3RMODdlLWFGcmNJNTdBR1lSR09FdkNueUpUZ2lpa9IBaEFVX3lxTE1WUGE0WnVUZEhwYTZIX1ZYOEFhN2s4TFZ3cG9KdGpWanlOVWxhNnE4clRVSk5SZFJkczJ6VjhuS0RWekwzOHI1ZGVkc2JfRDJLX25PenYzd1prc29OR1loTWU0eXY0OTc5?oc=5",
@@ -107,6 +124,19 @@
         "株主還元"
       ],
       "summary": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較 財経新聞",
+      "source_count": 3
+    },
+    {
+      "id": "d197a6b10a2756f6",
+      "title": "JFE 商事鉄鋼建材株式会社とJFE商事鋼管管材株式会社の統合について",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9iYTVlenBuSGg3cm8zeFB4b0NTcDBXSDVfT0g4STIzVERFUTdHQzdSUjNydzNJdUNOdG5EQjZsNWIxTzNzX1JxRC1IRGc2YmVSVC1CaQ?oc=5",
+      "source": "財経新聞",
+      "published": "2026-12-19T03:10:48+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [],
+      "summary": "JFE 商事鉄鋼建材株式会社とJFE商事鋼管管材株式会社の統合について 財経新聞",
       "source_count": 2
     },
     {
@@ -224,7 +254,8 @@
       "source": "日本経済新聞",
       "published": "2026-12-18T08:55:00+00:00",
       "company_ids": [
-        "metalone"
+        "metalone",
+        "mitsubishi"
       ],
       "tags": [
         "人事"
@@ -451,7 +482,8 @@
       "source": "Yahoo!ニュース",
       "published": "2026-12-18T03:43:06+00:00",
       "company_ids": [
-        "mitsui"
+        "mitsui",
+        "sumitomo"
       ],
       "tags": [
         "投資",
@@ -8748,35 +8780,6 @@
         "提携"
       ],
       "summary": "東京建物／三井物産ロジスティクス・パートナーズの株式30％取得へ 物流ニュースのLNEWS",
-      "source_count": 1
-    },
-    {
-      "id": "1d8c84e8665d2808",
-      "title": "東京建物、三井物産系のREIT運用会社に出資 物流施設の売却加速",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fUm1YVE5HZFloVzdjQVFBbWJ3WDBPbzJUSEZVQVZSQm14SmtWYklLNElOUUw0SXg5c085RVdSYWl5SUZjaHExenNoeTFGRmJUTUhNUlFrOVVKc3hKblhPSG1WeUlLR3lVa2lILQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T08:34:49+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "M&A",
-        "投資"
-      ],
-      "summary": "東京建物、三井物産系のREIT運用会社に出資 物流施設の売却加速 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "64d53def0add759f",
-      "title": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tRmlhaVVOdWZLa0FtNDAtSEV4X2Y0MlNpMkRRMFlyMG1sVEs1eVIzNDdmTTFseWZLQnpvU2cxSUNBdThPc0syaUNJN1haRGlWMGRhOTRuSjJYRDU5TG8ybDJEWGRuNXc?oc=5",
-      "source": "日経ビジネス電子版",
-      "published": "2026-12-02T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め 日経ビジネス電子版",
       "source_count": 1
     }
   ]
