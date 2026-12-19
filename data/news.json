@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T16:00:07.296961+00:00",
+  "updated_at": "2026-12-19T00:59:46.062720+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,37 @@
   ],
   "articles": [
     {
+      "id": "27cca9e166000260",
+      "title": "【大型自社株買い、２社で新たに６５００億円】三井物産とＥＮＥＯＳ、資本効率を重視する経営が鮮明に",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fbDUtdkpyU2xzWk9KNVhzMWNzc216MUhZTVNMM0FjVnRsTV92OWVjOUVNNFdKNFpQNjhnYXROcTF6c2diaDN5ZjBUVHQ3cng4MHVrbQ?oc=5",
+      "source": "https://kabu-ir.com/",
+      "published": "2026-12-18T23:33:51+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【大型自社株買い、２社で新たに６５００億円】三井物産とＥＮＥＯＳ、資本効率を重視する経営が鮮明に https://kabu-ir.com/",
+      "source_count": 1
+    },
+    {
+      "id": "6dab1518eb8f2a9a",
+      "title": "ファーマフーズ、「メディカルフード」展開に向け伊藤忠、ロートと協業 「最強のチームで消費者の支持を」",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PY0FKdlVHb0tQOWk4UXhfekpPa0JqWGY5aXo3amUyWmFINkRsN3RxeDdDd2x3WEFsZVZyTGVrLW9tNDZiUjUtd2tDeWJCVWQ5alZlak96UWdoMms?oc=5",
+      "source": "京都新聞デジタル",
+      "published": "2026-12-18T21:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "ファーマフーズ、「メディカルフード」展開に向け伊藤忠、ロートと協業 「最強のチームで消費者の支持を」 京都新聞デジタル",
+      "source_count": 1
+    },
+    {
       "id": "93d5e2228b44e8f6",
       "title": "三井物産が自社株買い拡大！ ルネサスは米アラスを買収へ/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月18日号（ダイヤモンド・ザイ）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oVklkUjBmNy1vWGg2cS01Ry03M3hzSTNveHVkWU1IY05URFRTR2JYZHRFeWRfMG1McV9XMTJlR0Y2czdIV3NGc2RtbkR3bVFVbDdUakJtYnUtR3pycEpVYl81S0FVZHBXbzBKNTdpMW1OWXBnTjhhN3BMMkFHeTA?oc=5",
@@ -108,6 +139,22 @@
         "業績予想"
       ],
       "summary": "三井物産が自社株買い拡大！ ルネサスは米アラスを買収へ/日経平均続伸【今日の注目株＆日本株市場見通し】「デイリーZAi」12月18日号（ダイヤモンド・ザイ） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "aa48e67290cbe15f",
+      "title": "三井物産、自己株式取得枠を5000億円追加 総額7000億円に",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUTlpSmU5ZjdaTm5lVDBfdUg2U0I3eHJGQWthbDdnRFRXS0RsUVZGdUozZlFPNTViMnZJdlZiRnFMY3JyRXFjV2hvRVFVdVpvOVJBWWt1dzFaZm9sSEJxUU56Z2J0aEJXcWs1bmFCb0YwNF9waHdDNU9jeDNaVUNYXzQ2VmR2SXct?oc=5",
+      "source": "Tokyo Brief",
+      "published": "2026-12-18T11:00:07+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産、自己株式取得枠を5000億円追加 総額7000億円に Tokyo Brief",
       "source_count": 1
     },
     {
@@ -151,6 +198,36 @@
       ],
       "tags": [],
       "summary": "三菱商事、素材・社会インフラ部門を来春統合 事業の見直しを推進 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "e047b6c914f627bb",
+      "title": "メタルワン社長CEOに中村明人氏",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IZjZBejBMbHEzYk9SejliOXh3bkpuQllHVVloS2lmMUlYR1F1UW9BelFKVDk2ZVRmZUNZM2JNb0s5ZW01OV84RmF6N3lyWVVtTXhMclp2V1NzQVE1N2RfUHB1eXlySjRLazluRg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-18T08:55:00+00:00",
+      "company_ids": [
+        "metalone"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "メタルワン社長CEOに中村明人氏 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "b801736d443b6824",
+      "title": "【JPIセミナー】伊藤忠商事（株）「“舶用アンモニア燃料 統合型プロジェクト” の商用化への道筋 ～最新開発状況と燃料供給事業の構築に向けた課題～」1月25日(月)開催",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VdkVqajRHTWVHd1Y5c1BQNkNwX0VyVElSLWY1VVhrTkRURm83cGVzdlBIRzJQd3huYm8xSWp0TjRhRldnRXdlbUYxbVFHemhidkU1dWtNZUY2Zmo4c1BsMzhRV01LV3h3YmdJ?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-18T08:45:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "【JPIセミナー】伊藤忠商事（株）「“舶用アンモニア燃料 統合型プロジェクト” の商用化への道筋 ～最新開発状況と燃料供給事業の構築に向けた課題～」1月25日(月)開催 時事ドットコム",
       "source_count": 1
     },
     {
@@ -8697,84 +8774,6 @@
         "資源"
       ],
       "summary": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "dd25688073458d65",
-      "title": "伊藤忠の岡藤会長「バフェット氏は経営の師」 商社首脳が死去悼む",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EMDJKVzhjOTh5dnhIZXdfQXAyMHhtbkJMR2k1cm5kcUV6aEtVUi04bHNaQlZCclIwNGJqaDhmZWtvdWEwMnhxcUdmczd1cWtyN2oyc2s5a2J5V0ppWjJYOFJvZDVqZ2FzNUlBOA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T07:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "伊藤忠の岡藤会長「バフェット氏は経営の師」 商社首脳が死去悼む 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "411b1a872609dc23",
-      "title": "三井物産、ブラジルのガス供給会社に追加出資 350億円で比率上昇",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93YURLMVFaZlVHYTRaSF9iNVhCcnhaaWZpMnNZc200amhLcTBpa1Q2RDNWOXdtUWtSaFFHVE4wTVQ1b1pjNU12Skx2RjdQMGliT3pwREV0WXcxNmNHNW9Rc1ZUQlR4ZWJSV3hpRQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T06:25:47+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "三井物産、ブラジルのガス供給会社に追加出資 350億円で比率上昇 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f23b540ac5d64b97",
-      "title": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBPWXdTRHg3X3hRM0lveFF0SjVDUk85aW0yUFVQR2lOUi1PR1F6V1djQ3FheXhyTVNneFZoOXU3OExXNjBHVVZ4a3dWR1VraWpHbHl1RmhVZFlLcVNPU0ZNbXpjOXpZeU1WRlZPVlBFSTJONlNCNXZQelJRVzR3QjQ?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-02T04:05:06+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外",
-        "資源"
-      ],
-      "summary": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "511992ee31867f7c",
-      "title": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1VQU5IMjQtY2lCUGRCR2xpV05VcmxrMV9wbTRCblFTRnBJOWZMaENMdGVSVWFuYnpDOXJxM3FFd2ptc0pYOGRVenFTYlVlN0VSWUVJ?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-02T03:54:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外",
-        "資源"
-      ],
-      "summary": "三井物産、ブラジルのBahiagas株を約350億円で追加取得 経済権益が41.5％から83.0％に ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "dbf109cec9596a82",
-      "title": "日本株にもほほ笑んだバフェット氏 商社株は保有判明後5.6倍に",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XcFh0eTZOTnVIY09YZDNmQ2pIZ0YzWGp5Z2NkNTNSeEpNcWh2UUZxMHM4SlBvX3QxMi1EcEJXRzUta0QxSVpVNEliaW1hU1JkdlVSYnlmRC12Q1JnNjJVX0JxV0s0Z1NjY25OVA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T03:10:56+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "日本株にもほほ笑んだバフェット氏 商社株は保有判明後5.6倍に 日本経済新聞",
       "source_count": 1
     }
   ]
