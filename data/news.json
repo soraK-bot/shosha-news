@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:59:46.062720+00:00",
+  "updated_at": "2026-12-19T08:52:54.567094+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,23 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "9e3fbd9e50d74248",
+      "title": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lRHI3a1RmWENtYU4yY09zUTZuTkpmOEVpQlg0aHJ5aVFKZ0NJLXNvMzlXMFk0aGd5eEYwWnRLWVQxM1BmZ3RMODdlLWFGcmNJNTdBR1lSR09FdkNueUpUZ2lpa9IBaEFVX3lxTE1WUGE0WnVUZEhwYTZIX1ZYOEFhN2s4TFZ3cG9KdGpWanlOVWxhNnE4clRVSk5SZFJkczJ6VjhuS0RWekwzOHI1ZGVkc2JfRDJLX25PenYzd1prc29OR1loTWU0eXY0OTc5?oc=5",
+      "source": "財経新聞",
+      "published": "2026-12-19T07:28:20+00:00",
+      "company_ids": [
+        "mitsui",
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較 財経新聞",
+      "source_count": 2
+    },
     {
       "id": "27cca9e166000260",
       "title": "【大型自社株買い、２社で新たに６５００億円】三井物産とＥＮＥＯＳ、資本効率を重視する経営が鮮明に",
@@ -336,6 +353,22 @@
       "source_count": 1
     },
     {
+      "id": "f44b78aa2bc8579f",
+      "title": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBIbVpWVDFFQUxLYTZ4OFdIMkV3eXhMY19Jbl9ObHR0Z0RzeU9PV0JXZFlSTVdMZDRQYmhpNERJLWJlZmFiNXgta2IwSDhtbWJhRGpITFJsZGZEek5SNkcyYzRZVjI?oc=5",
+      "source": "TradingView",
+      "published": "2026-12-18T05:19:03+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表 TradingView",
+      "source_count": 1
+    },
+    {
       "id": "b092cce2852839d3",
       "title": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表 執筆 Fisco - Investing.com",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wclo3UkU1UHM4dHpidE5kVFZpVG4tV29uQ05XYUZlMFhuVDhSZno5ekZQMXNOUmtpRFU1ZEFDdzZNMXc1d3oydkhvaS1KZEdxYkUyLWpyTk1SN0pVVXRJM3dDT2VMOEpRVDNjQVpaakY?oc=5",
@@ -501,6 +534,19 @@
         "株主還元"
       ],
       "summary": "三井物産[8031]：「自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定」の一部変更並びに新たな自己株式取得に係る事項の決定及び自己株式消却に係る事項の決定 2026年12月18日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "59badb8c86c7f659",
+      "title": "一冊の想いが、子どもたちの未来へつながる | 100SEED | 住友商事グループの社会貢献活動 | 住友商事",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYjRsaTg4dlFjak84cGJtYmNqRHBjblI4SXdhclJ3eXZuZ2JWeE0wRFd6UzB0bTgxTGJvb3RUWHowLTJUMGlMa3Bpdl9TcmFqVUFLSDY0X0paWW42YURFSjRnbTFqQ2xCOFdod2VvVGJpYUNiM3NlZUM4bzNndw?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-18T02:36:59+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "一冊の想いが、子どもたちの未来へつながる | 100SEED | 住友商事グループの社会貢献活動 | 住友商事 Sumitomo Corporation",
       "source_count": 1
     },
     {
@@ -8731,49 +8777,6 @@
       ],
       "tags": [],
       "summary": "「清貧」バフェット氏、商社経営陣の報酬水準を称賛 岡藤氏が肝に銘じる戒め 日経ビジネス電子版",
-      "source_count": 1
-    },
-    {
-      "id": "299a3236753e10ec",
-      "title": "バイオものづくり革命推進事業",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSkIyQWJ6VEdFZWRGcDc5NUNYNTBnZzNxRXdrb3ItLTdxSGgyci0tX2hzUG1iT0UxRkl4cTBVYll5OUEwdEZYM1JteW1peGMyN1BBLUtIcE9MSmhHMUpN?oc=5",
-      "source": "NEDO",
-      "published": "2026-12-02T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "バイオものづくり革命推進事業 NEDO",
-      "source_count": 1
-    },
-    {
-      "id": "f2bc748cd923bcd3",
-      "title": "長瀬産業[8012]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xZFExMDZway1JVThfejE3OVBEaU9ZY3I1SU9LUUJ4VFloVERoQlFoT2M4VjV5b1phUGl2b2w2dWtJcWpsdzVRcGFRU01WRUVSWlVSV2ptYzFZOUFuWC0yYXE0dG9yeXZYbGE3bA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業[8012]：自己株券買付状況報告書（法２４条の６第１項に基づくもの） (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "b8c99fcb81245d7e",
-      "title": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBpTUpEd21aN2NvY0dpSjdFU0xIYzNuTEJocHNYSHJyMERSanEyZW5UU1ZJQXlEX2h5eTFFZmFmY0Z5NEUyNlJVQ1VySnR5MWNCYW51dlBvN3NkV3VURXBBcWdhMDNRVlpUOC13clN0U2FOR2x6?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-02T07:25:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外",
-        "資源"
-      ],
-      "summary": "三井物産、ブラジルガス配給大手バイーアガスに約350億円を追加出資 経済権益83%へ BigGo ファイナンス",
       "source_count": 1
     }
   ]
