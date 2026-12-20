@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:16:08.544879+00:00",
+  "updated_at": "2026-12-20T00:24:30.748347+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,36 @@
   ],
   "articles": [
     {
+      "id": "eb392b6a120def09",
+      "title": "「ガチャガチャ」世界的な巨大ビジネスに…三菱商事まで参入する状況へ (2026年12月20日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xdi1nejBCOGg4ZlM4TEplUFNIRk4yUW1OanNSa3pvSTRwT3YwZTJZM0NKdWtWRzBhZ0hpRFJCblZIVGVmeC05NDNmeU5LLVBjZW9TTzBWWFdsOVNTTnc?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-19T23:11:01+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "新規事業"
+      ],
+      "summary": "「ガチャガチャ」世界的な巨大ビジネスに…三菱商事まで参入する状況へ (2026年12月20日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "2a54fac4c0e40c67",
+      "title": "三菱商事･中西社長｢磨いて稼ぎ､そのキャッシュで次の産業を創る｣､後任に求める｢先を読む力｣とは",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBEMWRfTDdGajFrdkZ0d2pmZ2VfWnctRkUzUEVfcG9UOFZUc3hCU2xDTzZTMkJ1WURSVFpCMXJSRGxHd05CTEZvMzM3OXFSMUMyRkMzaHo2R0M0aFZhSVpz?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-12-19T23:05:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "三菱商事･中西社長｢磨いて稼ぎ､そのキャッシュで次の産業を創る｣､後任に求める｢先を読む力｣とは 東洋経済オンライン",
+      "source_count": 1
+    },
+    {
       "id": "daa53b916683bd3f",
       "title": "三井物産が自社株買い枠7,000億円に拡大―住友商事と投資額・配当を比較 (2026年12月19日掲載)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBaNUpmTjFRUUd6Rm5ka3BFWTlqcVZpcXRibHh2WVpfcUUxeEF3eTdkTmJaN3ZVc3lwOVF2dV9nYm1vZUl3TlZNQmJBQ0hUbzd5TFlCR3hVRnE4VnBPdUE?oc=5",
@@ -138,6 +168,21 @@
       "tags": [],
       "summary": "JFE 商事鉄鋼建材株式会社とJFE商事鋼管管材株式会社の統合について 財経新聞",
       "source_count": 2
+    },
+    {
+      "id": "84bc0d86f13bddc1",
+      "title": "JFE商事グループ「第7回環境美化ボランティア」を開催しました（JFE商事株式会社 プレスリリース）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YTGRraE11c0pEUEtTekFZOTIyMVQ5Nm5WRUhRWklGNElEQUQ1WncteFM2SEI1TWpUcHo4Z0pnbWxKWEhScnpkMjJmajZUaHY2TzZ1cA?oc=5",
+      "source": "財経新聞",
+      "published": "2026-12-19T00:34:59+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "サステナ"
+      ],
+      "summary": "JFE商事グループ「第7回環境美化ボランティア」を開催しました（JFE商事株式会社 プレスリリース） 財経新聞",
+      "source_count": 1
     },
     {
       "id": "27cca9e166000260",
@@ -397,6 +442,22 @@
         "株主還元"
       ],
       "summary": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表 TradingView",
+      "source_count": 1
+    },
+    {
+      "id": "8ab9fe31b2dcd468",
+      "title": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表(フィスコ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWk43LTFIUVAtcmMta0o1dUYtSnBCVGFPZkNKd2t2SmdMYUk3bmk5cXlKTkRDQzdfRzZMbWRxWlA2UjIzSElzOHlvRFBoQ20xRkpQWHE3V1VFZ1BDaHlFVVg0bjhOTlYyaFNRbmdMUjJJNDJHWk8tYjIxMGJySmRFYVJIOHRfdnM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-18T05:19:03+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "三井物産---大幅続伸、自社株取得枠の拡大と新たな自社株買いを発表(フィスコ) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -6930,6 +6991,22 @@
       "source_count": 1
     },
     {
+      "id": "26ebf397aafceece",
+      "title": "長瀬産業とナガセケムテックス、「DENAGREEN」の農業用グレードを開発し肥料登録証を取得",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02d3djQTJKeVFjS2dTMWY4eERJOGFpSEwxeGJvbVAwRU5vZk0zbTVGbGZENVVGVkRpZ2twcjRlZ21YSXZJWTBBYlFvamlyRWROaE5EMTM1M0tsbkNZamprZmxvRjZENmV2N1hrcA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-07T08:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "投資",
+        "食料"
+      ],
+      "summary": "長瀬産業とナガセケムテックス、「DENAGREEN」の農業用グレードを開発し肥料登録証を取得 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "895d847bbce1464f",
       "title": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TFViLTN4d0VuSFo2MmdkLWFJZjI5ZFR3dmZkUkgtVUUzNHZNemFMcC1aYW92cU5BZGRSa0w1NV9qYy04MkhuWmdsV1F4bEZoU1M3aWNlMWc3Z3NJLUpuc0hheWNpXzBUbWI2UjVrQ2dtb0Ju?oc=5",
@@ -8710,76 +8787,6 @@
         "脱炭素"
       ],
       "summary": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～ Sumitomo Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "bbb23c91d17fcca2",
-      "title": "3年連続でCDPトリプルAリスト企業に選定",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tRVNhall4YjJETVdUNXFIX3Jod1M3c3FZUS1JMXg1aDBYdHlzZGVvWVZqQ3IyMVpjZzdJWWFvZVhGNm5qRWU5YVh2Y2ZyeEMxMi1OU0JKT0ZJNnNqS0RaTG1XX1VJUWItZkpqQ1FMaWlCWWs5MlE?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-02T12:48:32+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "3年連続でCDPトリプルAリスト企業に選定 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "8f2758672d314a76",
-      "title": "東京建物、JLFの運用会社に30％出資 三井住友信託銀行とケネディクスの全株を取得へ（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qckZlckFqd2JPb2FPWXJfcElKbzE2NU9rSE5JZUdOQTdmekUxT21HVkswWkxKYkhqZ1VDM2RUMkdROVp5Rkl3SzZSRno0TEtYWnZGVmxjVGU4NHVpeWJoSzljT2xONEQ2cEl2SGN0SEx4RDdoUGdWWm5wMjZLNlE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-02T11:05:06+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "東京建物、JLFの運用会社に30％出資 三井住友信託銀行とケネディクスの全株を取得へ（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3b979b77a59e2b6f",
-      "title": "丸紅、中小企業向け700億円ファンド ITコンサル部隊が改善支援",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QQ1pSbV9xWGdtMFJCX05OUU9xOElLeDJxT2ZGQWhHRkVXRllFLTV3VUpBQmtXTWI3VUFkejJ3TVltdWRFNXhOOVhfdkJOcURuc3BVVzl1YVJMUmVIWHhhOXFMNmNicEtlQkE5Tg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-02T09:03:26+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅、中小企業向け700億円ファンド ITコンサル部隊が改善支援 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "834043cc4baa14ab",
-      "title": "ダッカ空港、日本4社で新ターミナル運営へ 住友商事や成田空港ら",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HMDhMZ0FSZW94eU1TSnY2WC1tV01mVDVUVVZaU3pOMmNfdEtZZi1EbEZVSzR2MzhVREZDb0Z4ZWc0cWJRdVVWcWlUYzBBdVRPdkctSTNB?oc=5",
-      "source": "Aviation Wire",
-      "published": "2026-12-02T09:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "ダッカ空港、日本4社で新ターミナル運営へ 住友商事や成田空港ら Aviation Wire",
-      "source_count": 1
-    },
-    {
-      "id": "e9349c0ed2e2f7be",
-      "title": "東京建物／三井物産ロジスティクス・パートナーズの株式30％取得へ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBkMTFFc0E5VnA1eTVLc253dTd0c1VvTXJUUi14eEVLb3gxTDZyNmRvcE0xRzB3OU9nQUxWT3ozcUZKcmthSTdObWZpMERURTkzcVVWQg?oc=5",
-      "source": "物流ニュースのLNEWS",
-      "published": "2026-12-02T08:44:41+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "東京建物／三井物産ロジスティクス・パートナーズの株式30％取得へ 物流ニュースのLNEWS",
       "source_count": 1
     }
   ]
