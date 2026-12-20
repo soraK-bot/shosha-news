@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T00:24:30.748347+00:00",
+  "updated_at": "2026-12-20T08:58:55.585995+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,21 @@
   ],
   "articles": [
     {
+      "id": "665ecae1ed644be3",
+      "title": "プロ野球コミッショナーに就任した飯島氏（元三井物産社長）／「球界発展に全力」",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1nZ0E5ZS01OGU1elV3RDhaVmtLSHA5NllxV3ljN0RsTFpQamxjU2FHR29VMktHY0JiTDRreEE1dTBRcHFqbDhieFJzX3lweE1way16cVNR?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-20T07:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "プロ野球コミッショナーに就任した飯島氏（元三井物産社長）／「球界発展に全力」 ニッキンONLINE",
+      "source_count": 1
+    },
+    {
       "id": "eb392b6a120def09",
       "title": "「ガチャガチャ」世界的な巨大ビジネスに…三菱商事まで参入する状況へ (2026年12月20日掲載)",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Xdi1nejBCOGg4ZlM4TEplUFNIRk4yUW1OanNSa3pvSTRwT3YwZTJZM0NKdWtWRzBhZ0hpRFJCblZIVGVmeC05NDNmeU5LLVBjZW9TTzBWWFdsOVNTTnc?oc=5",
@@ -120,6 +135,19 @@
         "人事"
       ],
       "summary": "三菱商事･中西社長｢磨いて稼ぎ､そのキャッシュで次の産業を創る｣､後任に求める｢先を読む力｣とは 東洋経済オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "38665b1d9a146bc3",
+      "title": "長瀬産業（8012）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1WQlVUQm5mWHFWaHF4bUI0M2R4bkQzeHoyYjFURXEzZE5sVVZuS3ozcDZkTWI1VzA5VURocGlKUjJiQVhtN1AzNlpwellKYUNkdVFKZUs3bzlnM3p4LXc?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-19T08:55:16+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業（8012）の業績・財務｜LIMO＆ファイナンス｜専門家と実務家が発信する金融経済ニュースサイト LIMO | くらしとお金の経済メディア",
       "source_count": 1
     },
     {
@@ -560,7 +588,8 @@
       "source": "ニューズウィーク日本版",
       "published": "2026-12-18T03:43:00+00:00",
       "company_ids": [
-        "mitsui"
+        "mitsui",
+        "sumitomo"
       ],
       "tags": [
         "投資",
@@ -1558,7 +1587,7 @@
         "提携"
       ],
       "summary": "長瀬産業社員が国際マッサージ大会で総合2位 共同通信PRワイヤー",
-      "source_count": 3
+      "source_count": 4
     },
     {
       "id": "6f775d894bb3d9b7",
@@ -7007,6 +7036,21 @@
       "source_count": 1
     },
     {
+      "id": "2499143cc0511ff5",
+      "title": "宇宙で実証された国産半導体技術を、地上の産業へ | JFE商事エレクトロニクス株式会社のプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fMkZrNTRteVlIRjN2YWkwdk5yY3pzclphNmY2SlQyTG16R1V6cExKM21yVDg2Q2xGMmRCOEFVd2NJMWVDeUpmQ1Vyd1JoQTdnWktlTjBOTHFsbWE3aktaLVotWW4tME1wTEZV?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-07T08:00:00+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "宇宙で実証された国産半導体技術を、地上の産業へ | JFE商事エレクトロニクス株式会社のプレスリリース PR TIMES",
+      "source_count": 1
+    },
+    {
       "id": "895d847bbce1464f",
       "title": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TFViLTN4d0VuSFo2MmdkLWFJZjI5ZFR3dmZkUkgtVUUzNHZNemFMcC1aYW92cU5BZGRSa0w1NV9qYy04MkhuWmdsV1F4bEZoU1M3aWNlMWc3Z3NJLUpuc0hheWNpXzBUbWI2UjVrQ2dtb0Ju?oc=5",
@@ -8742,51 +8786,6 @@
         "株主還元"
       ],
       "summary": "画像 | バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 東洋経済オンライン",
-      "source_count": 1
-    },
-    {
-      "id": "ba9aad4bb4a3b934",
-      "title": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xZWFfM0JwU3RmekZrTHVvY2k4bjYwNG43NXF0Rk10enlaU19lRXV2RkVDSU9acldrN1Nrb3JlYW1iT3RFQmpvYklTb3lFSWkwWFRaU2lEOHA?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-12-02T20:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX",
-        "M&A"
-      ],
-      "summary": "伊藤忠、マレーシア社を買収 東南アのDX支援拡充 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "13a05b8f031413ac",
-      "title": "住商、バングラ地下鉄工事を受注 900億円規模",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ueFB4N09WRWRoUUE3bXJ0NVItTS1sdk5EaXJJTm5zOENKRlpNMVlZd0NRYkh6YUsxclRJSDFtYk5qaENvMVVkQjA5ZXRkNm81NGxaNC1WbTE?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-12-02T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "住商、バングラ地下鉄工事を受注 900億円規模 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "3d2b5a80d45af635",
-      "title": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4zRjdJMF9rOGhNOHV3X3d5U0FtMHQ2LVRGaVdIclB6enY2TUZmRHFkUnJ3YzNzVzRpcGh3dHZfUVM2OUVXc0dLWUl5N0RONzhjWXh5NzYwMDU2WDQ0NXJuSEd3?oc=5",
-      "source": "Sumitomo Corporation",
-      "published": "2026-12-02T15:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "海外",
-        "脱炭素"
-      ],
-      "summary": "WORLD BIZ＋ －現場のリアルに迫るVol.12－ 洋上風力発電を海底から支える、巨大な風車の基礎づくり ～ドイツ発、欧州のエネルギー転換への挑戦～ Sumitomo Corporation",
       "source_count": 1
     }
   ]
