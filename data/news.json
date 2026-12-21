@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:53:27.979254+00:00",
+  "updated_at": "2026-12-21T10:03:25.388974+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,219 @@
   ],
   "articles": [
     {
+      "id": "5bdcd046b6af35b6",
+      "title": "豊田通商、タイで再生アルミ合金に参入 中国企業と合弁で",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05MjRXckZwQjZFZUszTDZCSTF5SVNYVFUwQXdwT0JITm5UWmlFTVlHbC1YUE9hUWpkRWRyNHZuaUczVmx2cUdPVjJoUHFVRWVHU1RKMmt3cWZmUkZfSmRVVEtycG5hYnlWOE9SZw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-21T09:13:36+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、タイで再生アルミ合金に参入 中国企業と合弁で 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "af22259ef9b860fc",
+      "title": "豊田通商の50代後半、主任級の年収は？【1万件の口コミ情報データ】",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81UXAtcjJUUEQ1V0pvWlMybjdDeXQxWExxdFd3dlA2clBXRGFkQ2tLZFY4RllhdXQ3RVQ4MGZwRVlHU3cxN25vSEdhaHo?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-21T09:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "豊田通商の50代後半、主任級の年収は？【1万件の口コミ情報データ】 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "e2d93264fffbd0d6",
+      "title": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4MjV3QlJMWUhLb0FJc2p5Z3F3V1pzMlN6aTN2Mkk2dDE0ajNrWUVFT0taQ1hTbGdQR3JJY2ZTcTVNUUNQMGF1a00zRm5XcHM2SVhXRzJMTDlURHdma002RFJFbmFNdXJBVjNZ?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-21T08:46:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入 時事ドットコム",
+      "source_count": 1
+    },
+    {
+      "id": "9aa8996b9c1bd963",
+      "title": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始～組織・人事領域の協業と人材交流を推進～",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iOS1NdTRBa0pjV0Y4SXpldUViZWpUMEFBbmZpMUM0bllGTV9IQU9DWF9CQjlfREFkR0VyQnhfZUNRRFF0VEpRSlVyUTVMZHJxQ0dyOXdyYW0wT2c?oc=5",
+      "source": "valuepress",
+      "published": "2026-12-21T08:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事",
+        "提携"
+      ],
+      "summary": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始～組織・人事領域の協業と人材交流を推進～ valuepress",
+      "source_count": 1
+    },
+    {
+      "id": "ef194882bf131b8f",
+      "title": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ（食品産業新聞社ニュースWEB）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnT1Nlb0dQWmtjVmVtUmhzMmdYR21YZUpMOThYQjhFRExtMjdzaWRSWmNyWWNBNjJaeEVXSTBMMldFMzB6WlJLNDhtT0cwekRmOVBsMTgwbnB6OEd4WkxUOC1SNDZjbWtfNEVtbnZRalFTRWhPemFNbFA4bVhUbkU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-21T05:27:32+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携",
+        "食料"
+      ],
+      "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ（食品産業新聞社ニュースWEB） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "dc64c27e115ed3cb",
+      "title": "中国マクロ経済情勢（2026年12月）～内需主導型成長への転換を探る中国経済～",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VVDgteU45c3hwMVZqQ1RPSGZfZjVTejJWYVVzUXJGVUVnY3JKYjZ5cjhLVDE2S093TnVmUk14TmtRMFRScW9NejJFeEdjdFE5dGh2UElvY3pmRmpKMVB2Zw?oc=5",
+      "source": "住友商事グローバルリサーチ",
+      "published": "2026-12-21T05:08:44+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "中国マクロ経済情勢（2026年12月）～内需主導型成長への転換を探る中国経済～ 住友商事グローバルリサーチ",
+      "source_count": 1
+    },
+    {
+      "id": "70c654d7c72198ed",
+      "title": "【伊藤忠商事】なぜ今、AI倫理憲章なのか。哲学者と作った「稼ぐための倫理」が拓く日本の勝ち筋",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBXYzRLRjFZWUlnRHpkZlRWa1I2UDVSUnRfaEc2MEt2cURUdnB5cHdWWGJ3dnMwb0hvbU1mZGh3V3l4V0NUYkJ1dG5pTmk?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-21T04:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "【伊藤忠商事】なぜ今、AI倫理憲章なのか。哲学者と作った「稼ぐための倫理」が拓く日本の勝ち筋 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "00dacb9d2eab8838",
+      "title": "三井物産が初の個人向け社債！利率は年1.8～2.4％、10万円から購入可能、利息や優待は？ [資産運用] All About",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5JdzRVX2wyVGhvYjM2a05QVEh4WUFmMWZicWVnWWd4NS1HWGFOZ3VQX192eFZGT3d4dUk5VzhxbmxsaUZhY1djNUZWaUc?oc=5",
+      "source": "All About（オールアバウト）",
+      "published": "2026-12-21T03:30:05+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産が初の個人向け社債！利率は年1.8～2.4％、10万円から購入可能、利息や優待は？ [資産運用] All About All About（オールアバウト）",
+      "source_count": 1
+    },
+    {
+      "id": "e3d3390b4f82f59a",
+      "title": "2024年1月に新NISAで買った三菱商事株100株、配当は6回で3万700円に。累計配当+含み益は30万円近くに",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE56aXZJN0ZnZlpvQWZTLXFRcnhDSTRXczhSMk40UW1Zd2wySE0wdS1maFRySERoRlo5U0tfbVJmbUtxWnQ0NXZrV3RlOTc?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-21T03:05:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "2024年1月に新NISAで買った三菱商事株100株、配当は6回で3万700円に。累計配当+含み益は30万円近くに LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "f26120c052070acc",
+      "title": "丸紅がインドで不動産ファンド設立へ 最大730億円、住宅開発に投資",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9kR3U1YWM1cU5FT2lHdVFmQ3ItZVIyd3BXY1RwSmlwZXVrS2NjNGkwMXR2aVZOS1FLWXkzaXRjN19USTF5SWZJN2ktd3d2bE05LUkzbm9tWjNkeUUyNGFpSjd6d0tYcTRKN0VQaQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-21T02:30:29+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "summary": "丸紅がインドで不動産ファンド設立へ 最大730億円、住宅開発に投資 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "bd36a0596a5e9144",
+      "title": "三菱商事エネルギーと上野輸送、B5軽油「くまエネ®5.0」でCO2削減を開始 5％混合で既存設備のまま使用可能",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBsUGk4Wkx0dmkzWlljZl9NVXFmLW03M0FwMTZKVXZEYWdNcHJzZHFYVUxoZkc0RDZLcko4dHlLQmNNX1FwRDhZ?oc=5",
+      "source": "MSRweb",
+      "published": "2026-12-21T01:42:07+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "三菱商事エネルギーと上野輸送、B5軽油「くまエネ®5.0」でCO2削減を開始 5％混合で既存設備のまま使用可能 MSRweb",
+      "source_count": 1
+    },
+    {
+      "id": "17985f7af99596aa",
+      "title": "《28卒男女別》女子は丸紅が首位獲得、男子は伊藤忠商事がトップ。商社・金融が上位を席巻 (2026年12月21日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5qVzZHYnRzSWRkcU55R2w4M2swQlVMNjFYQ3dmZ0Q0NGNuQzJTQ0NmWXdSekt3NWlzbWdNS3Foa1BKeUNoanV1OXpWcTRZMHlfYWd1cUxISDdrRlZJZ0tDUDR3?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-21T01:20:40+00:00",
+      "company_ids": [
+        "itochu",
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "《28卒男女別》女子は丸紅が首位獲得、男子は伊藤忠商事がトップ。商社・金融が上位を席巻 (2026年12月21日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "62713af02ecc4f75",
+      "title": "ストラタシス製3Dプリンター向け材料に黒の新色、「ToughONE BlackS」取り扱い開始…丸紅情報システムズ",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9RbkM5eS0yZWJ2V3lKQ2t5VERtVUdkbVlEdHVsa2NQWnBpZTBGeUtnWmkxZlUzbmk3cExNdEFBd0FzWFJYcVQzMHJ6TFBhY2NqWGstRlA0TWFkNGlSTC1VeThB?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-21T01:15:03+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "ストラタシス製3Dプリンター向け材料に黒の新色、「ToughONE BlackS」取り扱い開始…丸紅情報システムズ レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "84592d8828b2aad0",
+      "title": "伊藤忠商事がエア・ウォーターに 525億円の出資へ",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvRU9kTnNPT2hSM2czUHNueG5IVzR0Rk1pWmlDTGo4WlFVdzZLaWs2TGJOSlpQNW9zY3lTYXpNN0dTWmJEZEJzN184NkM2VHdybU9hV2dCRU5iLTZxZGdBNk9XRWplNWZnUGJwWDBjNnhpRlQzaXo5dXJB?oc=5",
+      "source": "RAXUS INC.",
+      "published": "2026-12-21T00:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "伊藤忠商事がエア・ウォーターに 525億円の出資へ RAXUS INC.",
+      "source_count": 1
+    },
+    {
       "id": "625e0aa221ee5b7b",
       "title": "伊藤忠商事繊維カンパニー 純利益520億円で満足せず IP など新領域に挑む",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCdEpYbmRtMXJTem5Jb0J6RkQyRXVOR1FkeWxhU28yMUx2ekJ6Ql85d1VieVZFaExEdjUtUEtITTRKWHo4ZXNOalFEeWNodGx1c0Fma0Z5S3pKU2M?oc=5",
@@ -130,11 +343,12 @@
       "published": "2026-12-20T22:00:00+00:00",
       "company_ids": [
         "itochu",
-        "marubeni"
+        "marubeni",
+        "sumitomo"
       ],
       "tags": [],
       "summary": "《28卒男女別》女子は丸紅が首位獲得、男子は伊藤忠商事がトップ。商社・金融が上位を席巻 valuepress",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "450ee42be2c8b063",
@@ -231,6 +445,37 @@
         "DX"
       ],
       "summary": "商社がつくる「金融のリターン」 三井物産がデジタル金融に本腰 | 日本経済新聞 電子版特集（PR） ps.nikkei.com",
+      "source_count": 1
+    },
+    {
+      "id": "c7a861fcb149776d",
+      "title": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBST2JJRlgzZUlPcXlzcU1CRWswcmtVTGp0TFIxVzBfamttUGxHM25FclRlZ1RaTEVPY05lWERheERzNndBR0hzdGFRYi1tVXFmNFZDNDFQZE9CUmVXeUo3Zk9UNXA5Qy04eDZtTjVrQQ?oc=5",
+      "source": "HRプロ",
+      "published": "2026-12-20T15:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始 HRプロ",
+      "source_count": 1
+    },
+    {
+      "id": "f8277c80936e5f5b",
+      "title": "医療食事業で提携、伊藤忠など３社",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBYWGhFYTVkVGg0UHlBSVR6dnNEdlQtNlJrY1FQWjNQcEg1MFZURlQtLUg1OWE2MU5CRE1QUU9JRTF6ekxfMnc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-20T15:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携",
+        "海外"
+      ],
+      "summary": "医療食事業で提携、伊藤忠など３社 NNAアジア",
       "source_count": 1
     },
     {
@@ -549,6 +794,21 @@
       ],
       "tags": [],
       "summary": "双日(株)【2768】：掲示板 Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "f58b8c479a974161",
+      "title": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRcTNaZXNtYmhWWGpicUlhMEVFbnBfam1CMFhFb3Y3dHF5bDdPem9kS3hPeVJRSXZ3VnE0UzV1Nnl5UlN4RlZfcXlLbC1LR29xOUJvLS1wNkZsYW00bTc4?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-18T07:00:32+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商(株)【8015】：今の株価の理由は？値動きの背景をAIが解説 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -1162,6 +1422,19 @@
       "tags": [],
       "summary": "伊藤忠商事株式会社が文化シヤッター株式会社＜5930＞株式の変更報告書を提出（保有増加） Excite エキサイト",
       "source_count": 2
+    },
+    {
+      "id": "ade123a2e9977d61",
+      "title": "【企業内代理店向け】丸紅とWizleap、2027年1月14日に共催セミナーを開催。比較推奨・ロ方式対応の「実務」を、協会ガイドラインの最新動向を踏まえて弁護士と企業内代理店が議論 | 株式会社Wizleapのプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZmtQSEk0OFJDakV6NXRHSkJ1dDdPbU03Zllsem5udm5zV3BjeE1qeS1yMHV3NDRfQ1NnZW9Kc1BKalAwZ0pwcUtYTHdDT1B3U3UxeThWaVgwTTRvejNmUWZZNFQ1cTlLbjhF?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-17T04:00:02+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【企業内代理店向け】丸紅とWizleap、2027年1月14日に共催セミナーを開催。比較推奨・ロ方式対応の「実務」を、協会ガイドラインの最新動向を踏まえて弁護士と企業内代理店が議論 | 株式会社Wizleapのプレスリリース PR TIMES",
+      "source_count": 1
     },
     {
       "id": "dece7baba2dfa5d4",
@@ -1784,10 +2057,11 @@
         "nagase"
       ],
       "tags": [
+        "DX",
         "提携"
       ],
       "summary": "長瀬産業社員が国際マッサージ大会で総合2位 共同通信PRワイヤー",
-      "source_count": 4
+      "source_count": 5
     },
     {
       "id": "6f775d894bb3d9b7",
@@ -8522,266 +8796,6 @@
         "株主還元"
       ],
       "summary": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 ライブドアニュース",
-      "source_count": 1
-    },
-    {
-      "id": "1e65c8c7a7745326",
-      "title": "伊藤忠がマレーシア企業買収、ＤＸ支援体制強化",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBpeG84TzZCTlBYTG92UEN3ZXhKNEZBX3hBRzZlcldrdmVQR1FYaTg3Z0RacE4ySHg2bmJVaENNZUxucUJXUGc?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-12-03T15:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A",
-        "海外"
-      ],
-      "summary": "伊藤忠がマレーシア企業買収、ＤＸ支援体制強化 NNAアジア",
-      "source_count": 1
-    },
-    {
-      "id": "b7f8a62dcba490b7",
-      "title": "伊藤忠商事[8001]：臨時報告書 重要事項 (有価証券報告書) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4MGNwb0F4T0xWWGtTRzZXbmo1UXI0eDhIYzVlOUwySVZLMmk2Y0lMalpXd05oRi16Z0RJdzl4WjZhdjNnOWRHbXpUaUtmc3J2RFFMVm9uZzloZ3dlcWNYeUNnYjJqLTRfeW43TA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-03T13:30:26+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事[8001]：臨時報告書 重要事項 (有価証券報告書) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f4045502992e460d",
-      "title": "ダッカMRT1号線、住友商事が軌道・電力設備工事を受注",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fWnEyU1ZkX2ltaFhPV0lZNVBHSGNKTG9Sel9tWnE2M2hDVEVWZGtqeFluZEpSUUV4UERwQTVkSEI4RlVLZ252Sw?oc=5",
-      "source": "航空新聞社",
-      "published": "2026-12-03T12:45:20+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "ダッカMRT1号線、住友商事が軌道・電力設備工事を受注 航空新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "617a68a59c5f9fcb",
-      "title": "伊藤忠商事の電通総研に対する1株2880円のTOBが下限突破、スクイーズアウトを予定",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1ycEt0TzBwTmFBNTl5NUtDZnJYLUE3a09fYjRoZ1ZwRF9WSUYtZkk1cFI0UkV1Y3RmVnZJS1RZNHdxUE5ibzFoRVhsVXdveTJWLWJHOWdMTkdDUG9ZZVdhX21CbnF2dDJMY3Ywb3NUMWJFU3FqVmJaaDJ1S0RSRzJwbFpLWE11RXhIRnJEVEtRR0ZnMHZaLU5vdmZrdW5OUnc?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-12-03T10:55:13+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠商事の電通総研に対する1株2880円のTOBが下限突破、スクイーズアウトを予定 Tokyo Brief",
-      "source_count": 1
-    },
-    {
-      "id": "dbf4bad81da4b686",
-      "title": "伊藤忠商事による電通総研への1株2880円のTOBが下限突破で成立、スクイーズアウトを予定",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVS1ycEt0TzBwTmFBNTl5NUtDZnJYLUE3a09fYjRoZ1ZwRF9WSUYtZkk1cFI0UkV1Y3RmVnZJS1RZNHdxUE5ibzFoRVhsVXdveTJWLWJHOWdMTkdDUG9ZZVdhX21CbnF2dDJMY3Ywb3NUMWJFU3FqVmJaaDJ1S0RSRzJwbFpLWE11RXhIRnJEVEtRR0ZnMHZaLU5vdmZrdW5OUnc?oc=5",
-      "source": "Tokyo Brief",
-      "published": "2026-12-03T10:55:13+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠商事による電通総研への1株2880円のTOBが下限突破で成立、スクイーズアウトを予定 Tokyo Brief",
-      "source_count": 1
-    },
-    {
-      "id": "a2c78eb733b054af",
-      "title": "インテグラル、かどや製油のTOB価格上げ 三井物産は対抗提案を支持",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OUmRaTlBweVRvbnNEcmttbFJsSE03QkdNY3dKeVc0TTY4VE1xTEo1R0xOUzZtbWZ2U0FEdnU1a2hyQlA5Uk56dnFVOTd1NkZKcVgxazExRDc0V2pZSGYtM0g5SFdLTk14aGZQQQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-03T09:15:23+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "インテグラル、かどや製油のTOB価格上げ 三井物産は対抗提案を支持 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "933c819fb8e52c46",
-      "title": "三井物産セキュアディレクション、サイバー攻撃後の事業復旧に備える新サービス",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvbk82Q2R6aTVRYlJ4U2pvNkZ6QnBzdFZ6NDFuR3FiaHlQbFdkOTNlMEZveXdoZmp6QUJQanMzSGlRaDJsZ0FBZVhPNm9PRjJ4MElNRmZUZ0JKM0lRM0dnM1JTMVkxTnBT?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-03T09:04:35+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産セキュアディレクション、サイバー攻撃後の事業復旧に備える新サービス マイナビニュース",
-      "source_count": 1
-    },
-    {
-      "id": "26bb2a34e4e1cce6",
-      "title": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1YOVd3VVdya254Z0hqeE1CWlJWMFZlZnd2RlYydE1LM01iRE94c2pMd0JxdDF1UmN4QVZ0N3BYOW9JTkxzVTgyVFF6QlZDUDZRTE1WNl9iWkpLYS1wTkU3ZllmNUZjTUNiSFJWQklWOU5qdnRtRHZrNUVxWW81M1E?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-03T08:15:13+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "d259b69dd31d7b22",
-      "title": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1MZWVnLXVNOG5yTW9CRU5IZmtpckh2b0xYSnREeHEtVWdlY2FoOXVnWTVHaDVZOXhHQVN1N1JvREc2UC14VFVCdmxVdTJFNmdMWE9F?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-03T08:02:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠のTOB成立で電通総研は非公開化へ、株主は電通グループと伊藤忠側の2者だけに ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "819c1b5ace53662b",
-      "title": "「第8回日経SDGs経営大賞」で大賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95RDBuNTRMZzE1bjFhMkZaUFQtZHloOGlVNllWaGQyWlZGWk9kMnFsZkZZZFo0V0s0c3RDUXp0U29xbjhDSkptSHpiUFJNVHRJQVJ0Uzlha1dOZUoteUJaSElYUkVVSndrbWhPMy01YV9UcV9nUEw5QQ?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-03T08:00:18+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "「第8回日経SDGs経営大賞」で大賞を受賞 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "20d8727211bd1378",
-      "title": "伊藤忠商事[8001]：株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5hMGF0WVptSHlhdENhQmNnZEJRWThaZlhtcjAwMVRwNmdCeENHMXpyVmRBVHF5RWZ3aVQzY3ZkUEE2bmR0OWpXaWRfLVFqWUZxWU1LZmowYjJLM2tUc3ltUWVldWdaNE5qMmc?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-03T06:30:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事[8001]：株式会社電通総研（証券コード：4812）に対する公開買付けの結果に関するお知らせ 2026年12月3日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "1cbd20af61e962e1",
-      "title": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0xUGNOcW5OTXdMVVkzd0FtQmswbUNXd29oTHVnQ2dyWU5hNzhxUWRtMmZiUnJrYkNFa1EwODA0RVFnR1RwRnF3R0E2bFJjZ1dNVnhMWVgyUVlwSVdlUEE4em5IZS0tdzVLRTB2U1c1OEE5eEQzSG15NElUNnZoV00?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-03T06:05:06+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "29824e124b086587",
-      "title": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBSaVZaYWxXR3VZTlBORGs2Z2FMR05MZmNnNzFhVUdDclFXclEzcTczdlRUaVk5S2J1OEdJblVJd2lGR3llU3BqUEVxNk9OVE5oVHRz?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-03T05:55:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "丸紅が目標700億円の新ファンド設立、アイ・シグマ過去最大 事業承継や再編に照準 ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "285fddbd01973ec0",
-      "title": "三井物産、350億円でブラジルガス権益拡大",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hMEJTVVZrRTRCd1VzdWVGUmlQWndZYzF3WUNJTWpWeTFocDJkU1pLRHdLTllmSVo2djNFNGJHbkZsd1lOTm5wTGVn?oc=5",
-      "source": "LOGISTICS TODAY",
-      "published": "2026-12-03T05:32:39+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外",
-        "資源"
-      ],
-      "summary": "三井物産、350億円でブラジルガス権益拡大 LOGISTICS TODAY",
-      "source_count": 1
-    },
-    {
-      "id": "8886fcb13a492d4c",
-      "title": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfWU55engzWW10ZE9NRTBJQkRGZHU4dV82d3JCVE82WHQwekdWWk9kM1BoNjBnZUU5ckFBYmtHODl6aWF2Q0FSN0JSTkNudk9HNTFRWkVSc0xzTmNDRl9F?oc=5",
-      "source": "千葉テレビ放送株式会社",
-      "published": "2026-12-03T04:57:39+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算 千葉テレビ放送株式会社",
-      "source_count": 1
-    },
-    {
-      "id": "81ce9c673c230dc1",
-      "title": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算（ファイナンシャルフィールド）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QZjVHc0l2WUN1czRrZm02b2JHRDNpR0VpTnFuSk9hU3JyTjZOR3oxVTVtV1pWWjQ0T19Hb3VRV3AyR2ExakltUlpHWGVCV2Rpek5ISmZ3V2ptTF9wNXNEamljYTBJeHhBTmJuRWNRUkZwWmIzT0tHNUQ2Z25zRVE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-03T04:50:06+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "【三菱商事株】“100万円分”買うと「配当金年2万5000円」！ 過去10年で株価“4.6倍”と聞き、夫は「10年後は年11万円超もらえる」と期待…本当にそんなに増えるんですか？ 配当実績をもとに試算（ファイナンシャルフィールド） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "a4cb194715c2a269",
-      "title": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 (2026年12月3日掲載)",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SUWhyUlBRay1LVU54aW9nQlRhaDJZNExLUTFyaUxPU1dLS0J0a0s4a0dfNElJLWRIc3hvVzlSV0haRzFiM2FSNjk4R2FvajlIa0d3UUktcmlFSEZzelE?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-03T04:40:15+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 (2026年12月3日掲載) ライブドアニュース",
-      "source_count": 1
-    },
-    {
-      "id": "10a9a27cea9459c1",
-      "title": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Vlc29uQlZHZmJnWlpEQ0tSOUhSdDFqV3dsUUJud3hobTRkQlN3VGVLazBfc0N6eHlGVzg0ZERpcTZTSy1vMnZERk0xRGFmZW5fMWtaTmtsVDVHNXVZX3FVQmc3N2FBbHU4clJuT3ZlUU5rbnRtTjBORzFMUEFHTW9WcW1RMjg?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-03T04:37:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "人事",
-        "投資"
-      ],
-      "summary": "住友商事－反発 社長、リースなどで「成長の連鎖」を 次期中計でも積極投資と伝わる(トレーダーズ・ウェブ) Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
