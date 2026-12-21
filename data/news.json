@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T10:03:25.388974+00:00",
+  "updated_at": "2026-12-21T19:37:56.205419+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,128 @@
   ],
   "articles": [
     {
+      "id": "86d4e30cffb73cbc",
+      "title": "住商、フジマート30店舗目開業",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5wbE1OU0JYT24zNjdwMHZDU2l3d003Z1Q0VVNjMlJVbFFKa0xKdmFWODhyU0dHdkNGZ01wOE01LTB2MDhCM1E?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-21T15:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "住商、フジマート30店舗目開業 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "5e0d4c9e11886b73",
+      "title": "豊田通商、中国企業と再生アルミ合金事業に参入",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5WdEotcnVWRGg2Wl9rQ0ltMWlpbFFnaGZuQXQ0dnpWcGhwSjQwa3hXR0F6UmpFc1dveFo0TjQwbTc4VUx0S1E?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-21T15:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、中国企業と再生アルミ合金事業に参入 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "560e7f5366c4dd82",
+      "title": "創立９０周年記念特集 第３部 長瀬産業、でんぷん由来ＳＡＰ",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9MX1Y3M1FSYUl6TFUzcXJJaUtWVG9CV1FqU3ROQWFCN1ZDQ0IzZWNlWHcwUTFvMUFZeXp2cTYyOXF6REd3UnRLbGY5MnJmeDRMeFFZ?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-21T14:56:26+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "創立９０周年記念特集 第３部 長瀬産業、でんぷん由来ＳＡＰ 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "7493ea8409281304",
+      "title": "豊田通商、タイで再生アルミ合金に参入 中国・立中合金と合弁、年10万トン超体制へ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB6amY3aUg1UVgyMjJjc0VYZkprX1A4YjV5d2lvNjFFVFF3ZEl6RElNSHpQMEViMF9qa2ZaeTQ0SHNpRDBLY3IzTXBBZUpRYmZNaW1rMXdIbVU3MDFjREtTbXEwNTdnX21BLU1HemVpTkhGRDFu?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-21T13:25:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、タイで再生アルミ合金に参入 中国・立中合金と合弁、年10万トン超体制へ BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "567e43eae1f11984",
+      "title": "豊田通商が立中合金とタイで再生アルミ合弁、30％出資し10万トン超の生産体制を目指す（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9sR0hxdFY3NjVzUlhZOGsyTjJVTHd6NHJVYVJpTUNpQ2tXMVJiV3RhYjI2cjZtTTNYQ2s2UzdvczJIX2ZHZk1nWDByVVdQcUNleHlUUGo4SnFIUnR3dk03M3lqekp4ZXM4V3RFdUpqX0JZazFzYmRVdDEzVzVRcVU?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-21T13:00:07+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "豊田通商が立中合金とタイで再生アルミ合弁、30％出資し10万トン超の生産体制を目指す（ビジネス＋IT） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "293c34a00b590cbf",
+      "title": "豊田通商が立中合金とタイで再生アルミ合弁、30％出資し10万トン超の生産体制を目指す ｜Seizo Trend",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE53WS1OUFczYS1ZLUxBa0xkMFhhdHdPMHc4VDM5WGljcTh4WEZSMGFvUzBzaXpxeVRwV09NRG1tczJWTTdnbHlDai1OTmc3T28?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-21T12:47:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "豊田通商が立中合金とタイで再生アルミ合弁、30％出資し10万トン超の生産体制を目指す ｜Seizo Trend ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "00a3fbd6ef2afa6d",
+      "title": "伊藤忠商事の株価が反発して終値2,342.5円、前日比3.70%の上昇を記録",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwYV9ZdTNlaDFxb2dNY3BUd05Cc0hxUHMtdGRXT1FBZ0plUmo2M1FHVjFsUVQ4LW1wb3U1M182cXJxZ0NUek5TbFc4NW96UkJ3RWw2S2t0Qk05YUNUNUhGZDRacw?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-21T11:12:07+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事の株価が反発して終値2,342.5円、前日比3.70%の上昇を記録 재경일보",
+      "source_count": 1
+    },
+    {
+      "id": "34332dddb5c02325",
+      "title": "豊田通商、中国の立中合金とタイで再生アルミ合金事業の合弁契約",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1NS2Zpb1QwRk45MDlpa1JTT3haSWhkZGpseGVBU1MtUjN4YUZUbHFQVm0tYVdZTkk1dEYzR20zMnZWV0VxQmxxbzdrdFhDUVBCS0xsMTdHVjdQUDFSdWRj0gFkQVVfeXFMTUJacUNnSVVURlE1ek1SVEdvaVdLdzdCTWxYQnFiS0JKSVlaQWR0cUU2cVlBLXA5ZG9qLTRhZ19ELS1tU2p5WEVZNC1fV1IySzZHVU44WjZ6TmxuTG1EMURoRVpnNg?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-21T11:09:04+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "海外"
+      ],
+      "summary": "豊田通商、中国の立中合金とタイで再生アルミ合金事業の合弁契約 Infoseek",
+      "source_count": 3
+    },
+    {
       "id": "5bdcd046b6af35b6",
       "title": "豊田通商、タイで再生アルミ合金に参入 中国企業と合弁で",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05MjRXckZwQjZFZUszTDZCSTF5SVNYVFUwQXdwT0JITm5UWmlFTVlHbC1YUE9hUWpkRWRyNHZuaUczVmx2cUdPVjJoUHFVRWVHU1RKMmt3cWZmUkZfSmRVVEtycG5hYnlWOE9SZw?oc=5",
@@ -138,7 +260,7 @@
         "海外"
       ],
       "summary": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入 時事ドットコム",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "9aa8996b9c1bd963",
@@ -8675,127 +8797,6 @@
         "海外"
       ],
       "summary": "三井物産の事業投資と資本配分アジア医療・タンパク質への出資史 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "f949b2e1731c47da",
-      "title": "住友商事の事業再編・M&A軌跡メディア・デジタル統合と不採算資産の入替",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT1FCNTZzWkNTYXJlWVFwWHR5TzhrdnVyVmJsSVk2T04zM3pqUmViSjhpdWRLa2hULXhTUnJJcGRoUmVjekVFSThwQU1LZjRfa1ZqV2p0Mk1WYmFva2pLSDEzaUxlU01fc3FDMldRT3FyelpKTHI0QU1wbjNDaHJZaw?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "住友商事の事業再編・M&A軌跡メディア・デジタル統合と不採算資産の入替 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "46c73a38b9219b7a",
-      "title": "丸紅のM&A・成長投資史消費者向けブランド出資とグループPEファンドの活用",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY0lPSDhKWWliZWpfbWFXMWF2Y2lUWFc0VjRwNDJiN1ZoVnZFN0lWWHU5N0dyRFNVSmI2TDdmSnRHd2RwYU1kc3dJU1NSZUpTM1hpMHJudElxTlI4MlRhSl82YmZiblk5M3VjdHRmbTF5dGQ0b2d5WWdsMGUzOVFNYnJHaw?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "丸紅のM&A・成長投資史消費者向けブランド出資とグループPEファンドの活用 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "216d0fdaf788eb39",
-      "title": "総合商社系CVC(ITV・丸紅ベンチャーズ等)の投資モデル 海外先端技術の探索と本体提携への接続",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSXR4VU1FQVVvdm1MMWE0Mmota2RLc1E1dW9xdVdySm5QRWNibDFPV1lLa3RsY0Y4TnlJQjZSdHpieGo3RmthemRlSjh4ajNNeXBKZi0xRnlndG5FN1ltU0luZk0za21CZlhlc3ZCcnZ5aDZZUEwzSWMwWmpEVmRIRzBFTQ?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資",
-        "提携",
-        "海外"
-      ],
-      "summary": "総合商社系CVC(ITV・丸紅ベンチャーズ等)の投資モデル 海外先端技術の探索と本体提携への接続 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "cac12633abcdf2eb",
-      "title": "豊田通商の再エネ・モビリティ再編史ユーラス完全子会社化と資産入替",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdnFCVE1FMG1tQXFkZGdfdGJLQVlIRmUtTGlQcVBJMWJvbDlNZTdubUxzQUszN3IzTDJ2Vk5kak5EWFhwbHhXcGZsQk16VDg5TW9yMF8zRkNSTUNVQkxfNXVpZ01aX0s3cG9mUFNkSHptYmVjRmF5YzF2RlhVUVZLZVR3?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "M&A",
-        "脱炭素"
-      ],
-      "summary": "豊田通商の再エネ・モビリティ再編史ユーラス完全子会社化と資産入替 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "418ae23fba531edc",
-      "title": "専門商社大手のM&A方針転換稲畑産業・兼松エレクトロニクスに見るマジョリティ取得",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0FZbTgxRjdTODhmNjJmZktCTEt0ZXlhYUZIdUVIcTB3RDEyOUlxbVNJc2RHMEtZWkp4X1NkTFZHVThXSDJOaWxQdVZhYUwtTm5STXZzVnJFYjFnZkROQWtyWkhKaTBBZjlWVEpMaktyQmZabFRMNTRsYk5lYWdOZw?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "kanematsu"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "専門商社大手のM&A方針転換稲畑産業・兼松エレクトロニクスに見るマジョリティ取得 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "f8f7c1e686a97825",
-      "title": "日本KFCのカーライルTOB(1株6,500円)と上場廃止 筆頭株主・三菱商事35%売却の資本リサイクリン",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOMi1EekZURmRHRjIxd2pZZUU1YmN5aWY4ZmQ0bUlWTnhUQ00tY09ERVNYVDdCZEZGbDdyNDROLVU4MzBjSVVLbzdVclRPQjdUaVI5RjRkNWNYcjVtWWZlMEZEbmVpRlVZblZZbFZ3dzZ6UHNqekhCZk9rdlJxUmhjTlFKTTNTREo2X2c?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "日本KFCのカーライルTOB(1株6,500円)と上場廃止 筆頭株主・三菱商事35%売却の資本リサイクリン RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "9f6eaee7e4ba7a7e",
-      "title": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Vei1ZVzN5elVuanZmaDBRWGVNblRNcWJjQkN0MWhLMTc5bnRTLTdzZlk4Z1JJbWxPOV84QW9hQ1VUYlhfXzROZTdEdlE4T2taUndnXzN2Q0ttWGkyU25xWGFiYk1HX3RGbG1wRDA0ZWJWLUdYekgxUXBRZlk?oc=5",
-      "source": "estie",
-      "published": "2026-12-03T21:11:08+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "九大箱崎跡地、福岡市初の国家戦略民間都市再生事業に 住友商事ら estie",
-      "source_count": 1
-    },
-    {
-      "id": "e06cc9bb837ebfeb",
-      "title": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kS0NCLVpHd3JpR3Q2X1QyZmNUekYzOVVkX2hjSnBadmN6cEp3RERNUTNNemFheEh0OEluM1E3UHg3YXFQRmxWV2kyWDcyUFB0ZXhyampKSkh4X2RPMUdF?oc=5",
-      "source": "ライブドアニュース",
-      "published": "2026-12-03T16:54:28+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "三菱商事株に100万円 10年後の配当金は本当に増えるのか試算 ライブドアニュース",
       "source_count": 1
     }
   ]
