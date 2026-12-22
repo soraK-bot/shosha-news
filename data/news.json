@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:49:29.692259+00:00",
+  "updated_at": "2026-12-22T17:20:00.705127+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,64 @@
   ],
   "articles": [
     {
+      "id": "699bcd3400127913",
+      "title": "資源加工のティバン、住商との鉱山事業で覚書",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5lbGQ2Z3l6NUw1dTllcWVTZnZzd1JEMlp2bF9PSVJ5UjRtRVBOQk5sdnBXc2JYekJFRl9nZ3pBY2xxQnJHQlE?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-22T15:03:02+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外",
+        "資源"
+      ],
+      "summary": "資源加工のティバン、住商との鉱山事業で覚書 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "85cdc51137586968",
+      "title": "丸紅がＫＲＬ系と新会社、不動産ファンド運用",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9naE5qYnd2YWdYLW5pQk1IbGhxUnVVazhhY3VaVXM1Nk4xOVNEUG90OGVBQ09hTmZCRmNxdjhCUXZISEhaeEE?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-22T15:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "丸紅がＫＲＬ系と新会社、不動産ファンド運用 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "78fdae3aaa9a0fc5",
+      "title": "TISIが撤退、伊藤忠商事はシグマクシス・ホールディングスの取締役指名を予定",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObGItck42NHplNm5nLWdXUXBzaGxxeVR6TVM3ZGJfYndFXzlTT0JrTE1WeHU1SmdKc2VVNUxhUXZ5LWxsR3JZSVJRdjRTcmVEZEV5Y1RRSTQ2RXZpelJ6QW1fcUJHWndJOU1rVVRYemdmRE1nTGtZdGIzcnZSZXFUTmtFME9Kd215N0xHVUhWcw?oc=5",
+      "source": "Tokyo Brief",
+      "published": "2026-12-22T11:10:21+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "TISIが撤退、伊藤忠商事はシグマクシス・ホールディングスの取締役指名を予定 Tokyo Brief",
+      "source_count": 1
+    },
+    {
+      "id": "324212a344c30328",
+      "title": "住友商事、ベトナムの工業団地2倍に拡張 製造業の需要に対応",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SdFZldTliNlJhZzNaUjVqd1B2eUdxQU9nVDJNLWJLckpPY0ZEY1VsN3BRV040allwWUpvazlCSllQWXZaalJ6M2dpVmdrcFltRFU1ODIwZWFIc3VoenNnUFc2YUJCcllibmdkcw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T10:28:05+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事、ベトナムの工業団地2倍に拡張 製造業の需要に対応 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "7a51e72e78359c66",
       "title": "住友商事系ファンド、沖縄の首里石鹸に出資 海外など拡大へ",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnX0t4RHl4U01xYnMwRVBQb3VUNXptS3haYWgyekl3b3RfSF9xRDlHdDB5dklpZHQwY0xNcWdCUXdWM2s5Z2JJSkNqSi1ORU5TNHRxWG1LRmM4RlQ5Y3RXdS1GeTdENWtET2RNbA?oc=5",
@@ -121,7 +179,7 @@
         "DX"
       ],
       "summary": "豊田通商システムズと豊通シスコムの統合について ニコニコニュース",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "8d71138c87b27a20",
@@ -291,6 +349,22 @@
         "海外"
       ],
       "summary": "住商、ハイフォンでＬＮＧ火発事業を初期検討 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "47bdef97a4e2ea24",
+      "title": "豊田通商、IT子会社2社を2027年4月1日付で統合 従業員980人の体制でAI事業化も検討 (ビジネス＋IT)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNnZial9mQXhnalFCTFpYc3cxM1JuWC1XaEZFYXRad1ZtdHJMRVY1dWlydjFwQWc2V3Rnc2hNb0REdHBLQkRUdDljdHZOT3ZBd2tCTmZ4cklIYk1obXNOS1Rkb3RHVzdRbzQtbTJvSHQzUG9DY01TTlY2bl9Va3I2SHZWMWdvWUNFam5JNTFn?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T05:05:05+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX",
+        "新規事業"
+      ],
+      "summary": "豊田通商、IT子会社2社を2027年4月1日付で統合 従業員980人の体制でAI事業化も検討 (ビジネス＋IT) Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -8777,81 +8851,6 @@
         "株主還元"
       ],
       "summary": "新NISAが始まった2024年1月から「三菱商事株100株」に投資。12月1日の中間配当で6回目、手取りは特定口座といくら違う？ Yahoo!ファイナンス",
-      "source_count": 2
-    },
-    {
-      "id": "fb355ff388078f99",
-      "title": "新NISAスタートの2024年1月から三菱商事株100株、配当6回で特定口座との差は「6234円」に（LIMO）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbXpVTmRrSzBsM1dLOGNBZkJKcklBY3dfSHFXVW9lSXZRUy1nNlZteENzRWhrZGVTclhiWmZQMXNoX0QyN01GeGRDS0J5VnhjTm9VdjRnZVFaVF9VSzd4Q3lpb19VMEhfVWNnN21oX1B2UG53M2R6RGFpb2dURkk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-06T01:20:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "新NISAスタートの2024年1月から三菱商事株100株、配当6回で特定口座との差は「6234円」に（LIMO） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "20c816394494f217",
-      "title": "伊藤忠商事によるデサントTOBと完全子会社化の全経緯 持分引き上げから非公開化完了までの段階設計",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQTWtIUnVZUXlTbW9EVWdSa3VoWFRma1ltV3BCVWdsR2p4Wi1zbTBMSGRUdUhNdUN1eEE3VjBzTjlEMW1IQ0VQLUVXNzJ3S0ZnRkNWMHU3Ry1oU3hyRzVRTDM5ZjVDQ0tWS0FnWEJOTzM1Q3c0RERYcU1WYzllRVo2TEdrWQ?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-06T00:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "伊藤忠商事によるデサントTOBと完全子会社化の全経緯 持分引き上げから非公開化完了までの段階設計 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "e092531d677ecbc8",
-      "title": "JFE商事エレクトロニクス 物流トラッキングJiotのECサイト開設へ",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pRWxKbHVyVnpVSVlEbFVRcFFMY1VTNHd4QlhnSV9GOS1hOXA3QUhQY3JWYmtqQWZzSWc0Q3VzY1FzdF8yeHc?oc=5",
-      "source": "Dellows News",
-      "published": "2026-12-05T17:31:58+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事エレクトロニクス 物流トラッキングJiotのECサイト開設へ Dellows News",
-      "source_count": 1
-    },
-    {
-      "id": "72c4504e9c222fa9",
-      "title": "三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rcUdORHRwY1Y0a2JwVGxkRW9FeUtzT3BYNEpILTRTQldTcGVVX1M1YTNYWXpJdUc5T1d0TWJCTnptNHZ2MzUzSVZSOThZR1FUOE9SWktTXy05ZWxibDZDZXVibExUbW1iZC1JUQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-05T08:30:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "新規事業",
-        "海外"
-      ],
-      "summary": "三菱商事、米国で「ガチャ」100店 セガ・タカラトミーと新会社 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "7e1fb833ee7e3d58",
-      "title": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9SUDlxZW9fMFZIV2Y2bi1pZFdWajlWSzdwMW5UZjk1X3psbmtnLVdKNlhSMFVobTcxeW4yWGkzU3Z4SXVQWUsxZWJxbEVFZnFBa2Q3RWtPcVNtU2Y2eFdn?oc=5",
-      "source": "コトラ（KOTORA）",
-      "published": "2026-12-05T03:05:52+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A",
-        "投資"
-      ],
-      "summary": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化 コトラ（KOTORA）",
       "source_count": 2
     }
   ]
