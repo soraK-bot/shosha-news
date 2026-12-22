@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:59:30.256433+00:00",
+  "updated_at": "2026-12-22T09:49:29.692259+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,270 @@
   ],
   "articles": [
     {
+      "id": "7a51e72e78359c66",
+      "title": "住友商事系ファンド、沖縄の首里石鹸に出資 海外など拡大へ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBnX0t4RHl4U01xYnMwRVBQb3VUNXptS3haYWgyekl3b3RfSF9xRDlHdDB5dklpZHQwY0xNcWdCUXdWM2s5Z2JJSkNqSi1ORU5TNHRxWG1LRmM4RlQ5Y3RXdS1GeTdENWtET2RNbA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T09:35:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "summary": "住友商事系ファンド、沖縄の首里石鹸に出資 海外など拡大へ 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "3cef06e87103aa1c",
+      "title": "豊田通商システムズと豊通シスコムの統合について",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42VjFPMEhBU0JPeUFWd0FGblVxS0ZLSjg0UklQcDhsLUxPVUp1XzJKMmswcVhGZkZ4d1Roek9EbEsyeUVsZkI2d2MwcWtCWTRnazcwdTdNYlc4TmpDMUJCekxIZ1pBc21vcFU0ZHJyclY0RmFzTmJzNjJwMA?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-22T09:18:47+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商システムズと豊通シスコムの統合について ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "8d71138c87b27a20",
+      "title": "住友商事、住宅に太陽光を無償設置 屋根で適地不足を解消",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IYzc3RjYycmo4Yk9DU3pEUE9TSEFiNmhyU0NQeE8ybTVQbjBqclZxaW1YRzVXMHl2MVpiYUpuSUYxaURfVnB5WTNDWUFfSkxTM0dfdS1zX0kxM0dEblQzbm9YRDUyMktSYnkyaA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T08:30:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "住友商事、住宅に太陽光を無償設置 屋根で適地不足を解消 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "2fbc9936f26ae6dd",
+      "title": "「JERAと東芝株を売れ」株主の不満噴出でも中部電力が売却を拒否する理由・【27年の商社業界】三菱商事・三井物産が「純利益1兆円時代」へ突入・【独占】「来年はトヨタを抜く」鴻海の重鎮・黄清苑シャープ会長を直撃！",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wLUZlaGlUOU5rSzFhMGJVOWhEOEVxRkk2QTdVb3I2Rnptamt6U09UdmJTZUJRTXc1Vi1nOTI4bWxhbkQ5UTF1UmtTM3Y?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-22T08:00:00+00:00",
+      "company_ids": [
+        "mitsubishi",
+        "mitsui"
+      ],
+      "tags": [
+        "M&A",
+        "人事",
+        "決算"
+      ],
+      "summary": "「JERAと東芝株を売れ」株主の不満噴出でも中部電力が売却を拒否する理由・【27年の商社業界】三菱商事・三井物産が「純利益1兆円時代」へ突入・【独占】「来年はトヨタを抜く」鴻海の重鎮・黄清苑シャープ会長を直撃！ ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "0a0c57f8bc376497",
+      "title": "豊田通商、システム子会社2社を統合 AI活用サービスを強化",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tQnBJQl9pa09UNmU5VW13RHkwTnNvUGFrLU5Hc1IwQmRxSmFxSk5JalFBaUx6bWMycktzQ0dlV0JiS0FiT0lhQkNPc0VOWTYwZXd1ZGJzQjJpaU9GUnJSOGRyLUViLXI5QkFMSA?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T07:48:48+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商、システム子会社2社を統合 AI活用サービスを強化 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "415ac37a9ba8a932",
+      "title": "豊田通商、立中集団傘下と合弁でタイの再生アルミ合金事業に参入",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE51ODJVMkY3M3EyQ0RMU25mTTU0TkF6X21Bc0JhUVlQUmFpWnNhcWtyTXRTZVdJcHJzMFJla3ZKYjQ1OVB0OHI2aVpwLTZCOF80eVk2Wm52NmpaOHJONnFN?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-22T07:42:09+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業"
+      ],
+      "summary": "豊田通商、立中集団傘下と合弁でタイの再生アルミ合金事業に参入 ライブドアニュース",
+      "source_count": 2
+    },
+    {
+      "id": "997d7d44bd681164",
+      "title": "住友金属鉱山、ニッケル製錬子会社を完全子会社化へ 三井物産子会社などから25％取得 ｜Seizo Trend",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CSENDS3RBdnRjRmhpSGlCdDRlbElZcXExODU5djd4NTdFSjQ2WWU2TzNYb3VaRTFpV1p6YS1mTUNZZl9UdmdXVk5QRUxRVFE?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-22T06:54:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "M&A",
+        "投資",
+        "資源"
+      ],
+      "summary": "住友金属鉱山、ニッケル製錬子会社を完全子会社化へ 三井物産子会社などから25％取得 ｜Seizo Trend ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "aa51633499cfc9c7",
+      "title": "首里石鹸、住友商事系の事業投資会社と資本提携 国内外で出店強化へ",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ndkw5LU5zN1prWmlBSUxjU1Voc0NLTHFtU3pfYmxNNXNqUHQyMnBES2tnUklkUlBPOE1HU0NBY2k0dFlqV2VpTlZrSUR4Mi1TNHVrUUNGSlR3TVE?oc=5",
+      "source": "琉球新報デジタル",
+      "published": "2026-12-22T06:51:14+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX",
+        "投資",
+        "提携"
+      ],
+      "summary": "首里石鹸、住友商事系の事業投資会社と資本提携 国内外で出店強化へ 琉球新報デジタル",
+      "source_count": 1
+    },
+    {
+      "id": "7e3c9c1a5023ad34",
+      "title": "ＴＳＳが急伸、伊藤忠系企業とクラウド分野で戦略提携(ウエルスアドバイザー)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQb1BURTBRVFJ5b3BHdThMZzFzOHhYYkhxd2lxV3owREQ1Y3E3ZVl2OE9IUEJ5RTFVZTVUdEpnMkJoYzZ5TUZ2RFVVVzBqSUU3Q2xLQnFzUWxnUGdZVlJjdWRXeUxSSHo4X2RhZXZRcklqa3RKQ0RwbW1rUlNrMC1feXNTYlk5QVk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-22T06:51:11+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "ＴＳＳが急伸、伊藤忠系企業とクラウド分野で戦略提携(ウエルスアドバイザー) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "fc99c280295e9a00",
+      "title": "三菱商事株式会社が明和産業株式会社＜8103＞株式の変更報告書を提出（保有減少）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYUJtajJJWTRQWkRza3p5U1QwUFFYZXNJMmdFY3VNSTFzNkpmeUxseXdGM09BRl96Tk4wNVFfbGtiZkVNbHVmWkZVWURTZU1qd2IyeGxIVmtiXzJOM1hldE9wMURrUGxvaE1aOGQ3WTRvN3BfRVA5RUR1LU14VFpqTE9fOVHSAYoBQVVfeXFMTkVQR0VHeWtpdG5RMTB3VjQwbHZNMkVPSFBpQlBVcS05THdTMWV0NkViZ3lScE9QdnZGeVpVYkpBMTJESnNTbGhlWU9qUWotN0FNdU50S3c1WTd4VndZVE9iNmxCODVvWXBtTnI4T3BybnF4T0tPNkowQzJHLXkycERaWVp3NkNXM2F3?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-22T06:40:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事株式会社が明和産業株式会社＜8103＞株式の変更報告書を提出（保有減少） ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "6860aef41176dec9",
+      "title": "伊藤忠商事株式会社が株式会社シグマクシス・ホールディングス＜6088＞株式の変更報告書を提出（保有増加）",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWG9rcXI3cXNFWEVLcy01b2FVdzh1WS1XbTgwTF9Pb0loRXJGYURPSzZCcV9fUUt4QlI2eVB6N21BWVR4VjJCYmdEWi10clJ6LWpnQ0ZZbmU1bzdMa3pDYThqNDl0TzdvdWtGM1FTS19lNXJLSlhwSUlkMERuQ2RHNzFhVF_SAYoBQVVfeXFMTzlGamVFWTdrdnRSdm1oQ3lFR3ZVOFVSUmZ5bGVSSV9BVFhOT19fd0NfZzl3cC1wWjlVLUpjTTJMZ0ZtZ3pTQktFb0g4YXF0OGk1RW15bFpWRkV4ak5kb0tjZEQ5MWFCUHpDVEh3M2Rrd3dZNGFJQUotRVJnNWZ2T00zY2JGSDJJM1RR?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-22T06:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事株式会社が株式会社シグマクシス・ホールディングス＜6088＞株式の変更報告書を提出（保有増加） ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "354198916c892773",
+      "title": "【速報】首里石鹸、住友商事系の事業投資会社と資本業務提携 国内外での出店拡大へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNeHVwOV94U000YVFvRUhEOEtETWxZUm10SVIxOGc0aDFKZmlNU201bWhyQVYzTGRyN1poR2NNbVg4T28yT0gzNXduazY2TVIzY01hMEVRLUQyV2swMkE?oc=5",
+      "source": "沖縄タイムス社",
+      "published": "2026-12-22T06:23:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "【速報】首里石鹸、住友商事系の事業投資会社と資本業務提携 国内外での出店拡大へ 沖縄タイムス社",
+      "source_count": 3
+    },
+    {
+      "id": "9a3a04534a3b98d8",
+      "title": "住商、ハイフォンでＬＮＧ火発事業を初期検討",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5HTjhlRGhzV3NFWEt1ODBEekd6d3ZNMndON29TNmdpcm1KLWZ6VVdmTVRsZG8tMnMzTkl4MFlUeEp0bWhkdnc?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-22T05:07:27+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "住商、ハイフォンでＬＮＧ火発事業を初期検討 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "c4c9d4a17e75aa79",
+      "title": "豊田通商 中国アルミ合金大手とタイで再生アルミ合金事業に参入 鍛造ホイール用アルミビレットも製造・販売（日刊産業新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kS0tFTk1XX3oxdXp5YXNyMGRBbmdVbHVBUzNkcExfTTVidGdGTlhlOWNoc3lmVUhMaTQyY2Z0ZTlQSWxWUEJxd3V3RUVtX1l5UUNTbTZEbHp2UW83TlRKOFJ5NEtNTU5pVWlDNGRyR0VFNTdMVk4xVTctUEVMOTQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T04:54:50+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商 中国アルミ合金大手とタイで再生アルミ合金事業に参入 鍛造ホイール用アルミビレットも製造・販売（日刊産業新聞） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "bbee2ba4123662b4",
+      "title": "豊田通商、IT子会社2社を2027年4月1日付で統合 従業員980人の体制でAI事業化も検討",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5tdExfd09yS3BUb3FKMlVKcmpZUXFrS1FHdzdQYnVuR2hiUThpWEotOXBFam5xVmsyQ2otQVkxQkJQdUJmRjM2QTE0TVAxVEtVRHFv?oc=5",
+      "source": "ビジネス+IT",
+      "published": "2026-12-22T04:54:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX",
+        "新規事業"
+      ],
+      "summary": "豊田通商、IT子会社2社を2027年4月1日付で統合 従業員980人の体制でAI事業化も検討 ビジネス+IT",
+      "source_count": 1
+    },
+    {
+      "id": "f35a04041afc129e",
+      "title": "豊田通商システムズと豊通シスコムの統合について：時事ドットコム",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zR3VZc2ZRRTRtcE1wazZaQ3BtU1VCenFTWGd0NnBlV3FRUWVMeXBBNGxBOHpZT2YyMXh0d1k0UFVFV2l1V1lzUEZ1eUFWU0ZGdVl6Y1dJVy0tMHJaMjduN1c5VUIyY2xjZnVn?oc=5",
+      "source": "時事ドットコム",
+      "published": "2026-12-22T03:46:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商システムズと豊通シスコムの統合について：時事ドットコム 時事ドットコム",
+      "source_count": 1
+    },
+    {
+      "id": "a9e5eafbdad316e3",
+      "title": "豊田通商、タイで再生アルミ合金の合弁事業に参入",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBrdUVwam5ndTJROGo0Z245SVhiNGxSYUVyMGRGNnNJV1lZaEc4OGZGNWM3UFJLQzVxX1FuVGJTdkVBeDhYZmhEQ29B?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-22T03:40:55+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業"
+      ],
+      "summary": "豊田通商、タイで再生アルミ合金の合弁事業に参入 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
       "id": "e489d441e3841efe",
       "title": "【ベトナム】住商、フジマート30店舗目開業 １号店から８年、中間層拡大追い風（NNA）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ValFxdk9kOGVqa1B4YzE4ZUw5X0ZibmZ2REFjdFR0dkxpM19UU2JwSmNPVUtLNzF1cFd4UENac0MxWFFfOUNNc20tcXRobE1LR09VdldGemtJdUVwMFFYaTNlejRMQlhLS1NzV25kQzMtelpEUE5xdmRHQTg0dmM?oc=5",
@@ -118,6 +382,21 @@
         "人事"
       ],
       "summary": "「勝ちパターンを加速させる！」 三井物産・次期社長に山口専務が昇格へ(財界オンライン) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "bb77eaf673720227",
+      "title": "「勝ちパターンを加速させる！」 三井物産・次期社長に山口専務が昇格へ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5aZ3JFa01RbTgwWHF6aXRXT05MNnBoWlJ5MWlZN21BU1c4THEtSnduMHFvSVZBaFdOZkRwU05WM2J5Y2F0b3ZJS01IRWtITzRSelU2d3d3QkJxdW53Z1ln?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-22T02:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "「勝ちパターンを加速させる！」 三井物産・次期社長に山口専務が昇格へ ライブドアニュース",
       "source_count": 1
     },
     {
@@ -197,6 +476,19 @@
       ],
       "tags": [],
       "summary": "ベトナム 第三タンロン工業団地において第三期区画を拡張 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "f94ac9ab6ff433f9",
+      "title": "NTTドコモビジネス株式会社 A-Drive株式会社 道南バス株式会社 千歳相互観光バス株式会社 千歳市 公立千歳科学技術大学 国立大学法人室蘭工業大学 北海道エアポート株式会社 公益財団法人北海道科学技術総合振興センター アイサンテクノロジー株式会社 株式会社東",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1TRklQMDA3SVRWd0stV1lVcm1SeUlCSFBLcFVIVTV6UEVrWlVad290b3J0angwUnBsamdkWlRrVDJobXFCVE53?oc=5",
+      "source": "Newscast.jp",
+      "published": "2026-12-21T23:46:12+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "NTTドコモビジネス株式会社 A-Drive株式会社 道南バス株式会社 千歳相互観光バス株式会社 千歳市 公立千歳科学技術大学 国立大学法人室蘭工業大学 北海道エアポート株式会社 公益財団法人北海道科学技術総合振興センター アイサンテクノロジー株式会社 株式会社東 Newscas",
       "source_count": 1
     },
     {
@@ -363,7 +655,9 @@
       ],
       "tags": [
         "投資",
-        "提携"
+        "提携",
+        "新規事業",
+        "海外"
       ],
       "summary": "豊田通商が立中合金とタイで再生アルミ合弁、30％出資し10万トン超の生産体制を目指す（ビジネス＋IT） Yahoo!ニュース",
       "source_count": 1
@@ -506,6 +800,21 @@
         "食料"
       ],
       "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ（食品産業新聞社ニュースWEB） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3fe4d58d90500dc2",
+      "title": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ (2026年12月21日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5xc1EtOWM0Q3FLT1ZwQmN5dGtiRmNDcG1QaFFnS25SbXhQOXNLQjdaZ1pCZHhpdExpZFpkMnBTeUpYeVh6TzlYbWwxdUh2dXdWNjlQMzN4ek1Ua0R2d2c?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-21T05:24:55+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ (2026年12月21日掲載) ライブドアニュース",
       "source_count": 1
     },
     {
@@ -8544,279 +8853,6 @@
       ],
       "summary": "蝶理、丸紅系投資会社アイ・シグマ・キャピタル傘下で化学品商社の昭光通商を子会社化 コトラ（KOTORA）",
       "source_count": 2
-    },
-    {
-      "id": "9b6bed390c80aed0",
-      "title": "バフェットが買い増し続けた「日本の商社株」…三菱商事の配当は10年で4倍超、年配当804万円の元会社員が株を売らない訳",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sYzc1QnFsSXN3T0dOaXQ2T3RmYmp5NFdjbWc4TmNRdkdlNUh3dzg3b3d5YkJXMU43RDBLYnlXMERMT3kzbWJzMjdGUXFNU3pBdmFiNElZeE9BMmJzWTRqcWFwUjhJRG1rM0JCVk1xMXJ1Uk1KdkxfVTRua0U3bFk?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-04T23:00:40+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "バフェットが買い増し続けた「日本の商社株」…三菱商事の配当は10年で4倍超、年配当804万円の元会社員が株を売らない訳 Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "526460f96081a80c",
-      "title": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05dWpybVhHUGpnTzV0dUxhUUl1Mm5US1JnYVVCalptNldrWnczNC1GTHVXS2d4bS04S1JfMXJhcmpYdHJGMHRzQ195Ym0xbVVGcFhyMXBoU0NHZUU?oc=5",
-      "source": "東洋経済オンライン",
-      "published": "2026-12-04T23:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "バフェットが買い増し続けた｢日本の商社株｣…三菱商事の配当は10年で4倍超､年配当804万円の元会社員が株を売らない訳 東洋経済オンライン",
-      "source_count": 2
-    },
-    {
-      "id": "1d1798fb0bdfe6dd",
-      "title": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.3%上昇。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWHc3VXFud0gxUl8tTm9fNF94NWFJam5wZU0xZl9BZ1VSNGpvOENZNnBreHkxbFl4NUZobDNya2F3eTY3dkdZMm8tejVmczI1d1gweUs2aUhnNVdtT01famcwMkhIVXVicnJhRjk3Y1hKV3RhLUZjYXIweUUzdlhmbVRmb01wTEk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T13:46:44+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】三菱商事、27年3月期経常予想。対前週1.3%上昇。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "46268d30f75e8b17",
-      "title": "【アナリスト予想】三井物産、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbUFScENQWjlrd0ZNRHRhRm1MZmxtZzdra2ZxaG5oV2hLNG9VOVZiZXl5Y0dZcFRkSFBVNk5rUi01eVdmbFVvRzZ1UnJiMWlYQ2lGb2FtdC0wVDd1TWtVRVdhRHZIbW93TFdfV2cyTFdTdDRTZ3ViNGI5Y1NMWnBxbXJNWG5iV3M?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T13:46:44+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】三井物産、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "9d388bccc194ec1a",
-      "title": "【アナリスト予想】丸紅、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbHpZSE9wdGFBMlNOclc2ZGZOYmYweVZtVU9DRjRxSUlsMU9LclQ2NGVhdXhTOFZJWnowakVVdTVTd1c2OGpibnhjWTQwbHU3dmFOcEFZU3RVcDdSdzhoQzJrQnlHUVo2YzNMSmMzYmZmU0UzUWNxak9qUmJkelo1NGQxX3lzc0U?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T13:46:43+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】丸紅、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "a2d09128a9187c94",
-      "title": "【アナリスト予想】豊田通商、27年3月期経常予想。対前週0.1%下降。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbkZEY3FGNFN6eHNsYlctbWw4QTFzcFdtUjBQWk84NFptSjJLT1lxUXE3aGtUSDRhODhxM1JaZnMySnJaRnowT2JoTUJ4NDE3ano2SDlaLVpmUGFnMEVBNUVya3JXZWpRSnJDY3NCV05HXzgwWWRLNW5sTXNHNnY5bGtrR2dsVGs?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T13:46:43+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】豊田通商、27年3月期経常予想。対前週0.1%下降。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "46e28621519c4568",
-      "title": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.2%下降。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQkdqcUpOdnJGOFhZbmdMbDhQelFfc1BoUXlsemtVRDZZSnctQS1DcV9JSTVjQWhabGpzY2F5RHBRNW9vaEVNa2lYX2Fid0xucmxicE44X3h2czFFaXNMM3VOd3Y4OFlINi13Y19BT2F2cUYzX3NTRU85Ukkybl9SaXB3ejRwRmc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T13:46:41+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.2%下降。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "04e19b16cde5a5bf",
-      "title": "本日の【上場来高値更新】 大戸屋ＨＤ、内田洋など24銘柄(長瀬産) 2026年12月04日[株探]",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5JeTNLVEpSMWVSeVN2MjNHb2s5SjN0QVlfU09ScUZHWS1tWHpFMU4zX0d5bXc0UUc0dmt5T2RzS0ROSU1KR1BocDZ2RHE3cmVXZWxweg?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-12-04T11:10:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "本日の【上場来高値更新】 大戸屋ＨＤ、内田洋など24銘柄(長瀬産) 2026年12月04日[株探] みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "297cbeab69ecaf44",
-      "title": "蝶理＜8014＞、丸紅＜8002＞系投資会社アイ・シグマ傘下で化学品商社の昭光通商を子会社化",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPUEZWTzNNRXdEOWpTTnlxeUZiR3dWOUhLanN4emUxak9idmctOWpyZm5DcW1RNXNoY3dGWkhiRVN0SjVTSk52dnNXVU11STZTMDZFYlIteFNJQmRveVRuRTBCMkVwMzFDVnNOT196MnFQVzVtaWxoVU1xcmV4bmRNdDllRjJZSG80ZWttSW9FLWY2QTRWZ0FxOU5teEhPVDRzMDJ4VUdZTkhXbXlRS3hfaGEtUmFMSFY2Wk1FS25HU1EwdkcyMWxzaWNfOUJzLTNRUjNFTFN4RdIBhwFBVV95cUxQb0lXQXp4SF8tSGJoNWUzc2pscEtKOHkzUG9KWTA4cUVYT2JsSTU3ZlNjMGtPcUJ5NzI3Y19EY2xTNEg2b1FfTVQ2UzBGQkdSb2dHek9TT2hMcklYallEeGZDSUR0SVRPLTROYXVKUU1Sd2R3djR3dkNna2NubmZUbFVwYzJ0cE0?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-04T11:09:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A",
-        "投資"
-      ],
-      "summary": "蝶理＜8014＞、丸紅＜8002＞系投資会社アイ・シグマ傘下で化学品商社の昭光通商を子会社化 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "74497fd985b02007",
-      "title": "争奪戦のかどや製油、三菱商事もアドバンテッジ提案を支持",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nY0ZMQTc3aC1KWXhqb2tiSEFHUmdMSkFYSW5ITmF0MjdwYy1JcGVpZzBmMjZ6LXp6VGpwZ1JfaFJ0MGx3eER5eTlUSmJ1OW1Jb1ZmMkxzeXhiMDhMWGxvc3ZNOGRzZWRnXzBseg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-04T11:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "争奪戦のかどや製油、三菱商事もアドバンテッジ提案を支持 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "646166e48094a8d1",
-      "title": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNOVg1Z3NYUVktNnlHTzBUaU43MjhmQzJMVklZYVVtX2l2MGlBcVpCb3FBcUQ5cC1yRjAtRDQtQjV1c0thSFYzX2I2ckMtTW9wanRqMElqRVlJWlptT21zbWxrejJFRktFODBaZ1BfRzdWcTJhVi1JWFg2cTZUcnVWZnU0aTg5R2RTYV94WmZ3?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-04T09:24:47+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事",
-        "資源"
-      ],
-      "summary": "伊藤忠社長、オセアニア銅鉱山開発で初期的交渉－資源事業強化へ一歩 Bloomberg.com",
-      "source_count": 1
-    },
-    {
-      "id": "caa9b72774e83f39",
-      "title": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0tTnRXVEN4ejJJcF9mMl9NTmpvVS1ubEFyTFJEME5jeGNFdmF2b3N0SXB0ZGV0RGY0czhtTVVYaFY1b0ZWMHlPcFd0Zmp3Y0MtRTAycDdnZEwtdGc3TVNWSnFuMlR3RmpDbmpFVzY1QThCM3V3S3dR?oc=5",
-      "source": "Bloomberg.com",
-      "published": "2026-12-04T09:24:47+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "人事",
-        "資源"
-      ],
-      "summary": "伊藤忠社長、南米銅鉱山開発で初期的交渉－資源強化へ一歩 Bloomberg.com",
-      "source_count": 1
-    },
-    {
-      "id": "6b10674918ed28b1",
-      "title": "カナダからのバイオメタンの輸入について",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA5eHJkQ0I0d0E4Q2FOTzVsMjRkU3BuOHV1LVBoWHV5NVA3cm9FV2ZrWXpHTnRFV1F5OUJqWmwzYkVxdl9MNVMzQjJXZ09JM3h1dzlIYVpJaF94eEFJNG4tU0lrcmhKQW5OcTYyb1BaRnVNNDR3X2JnTg?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-04T08:21:19+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "カナダからのバイオメタンの輸入について ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5b6b3a27ed7d4b65",
-      "title": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rU2tUeVVaaTRLTFk2WnpMTDBBS0FacXRCVkVZR0cwTm5vNjcwa3ZETVRHVFZjV1dZYkZWY1Ewdi1jYUVBZ1lRUjd3cEYzNW04VWc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事(株)【8058】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f0d0959bc97789b5",
-      "title": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5kYUd6UzJTWS1vY3FGcnVrT1pXTi1qU1BSMXRQUnBkekhKeTNuT3NFZmZsY2VYRlNSdFh1SnZaV2treDRfVnBQaThVNkRaN1pvY3c?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産(株)【8031】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "36cb57fc3b9dd663",
-      "title": "三井物産(株)【8031】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSUpQVHV3REM0R19MN3hGa0tpblJiOU13OU9rdDRtWHpZSU0taU5sVEVlSDQwVU9rS2t5Vjh5RzdsbUU5aUZMa2hDek1aY0pVZmxoajF1UWpxQQ?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産(株)【8031】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "aa6e2a2e2406a97e",
-      "title": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5tV2xSMlh1eXB0dEFYdGtSU25WVlpDYVhwRnAxS282R2ctQURlVWhhcGNBRGdSc05SQzFEamc0LXFrdnVYaklrRXZjTGwxUklkLXc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事(株)【8001】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "6d72b9cb6bcf2b4f",
-      "title": "伊藤忠商事(株)【8001】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QcE04SzBETGczMV9WUU5qdi13SDNBeFMxemNhRHQ2bl9YenFJRFcwdEJpWW04N0FhWTZEbEdJSW8wLVhzOEduTjlDZVA0dXZZU3N3UHpHOXRJZw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事(株)【8001】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2b46c85244509106",
-      "title": "双日(株)【2768】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zVFhWdVQtNXV5dzV5Yzd5dHdfd2tfUXdGZnpjbXVpNDExU3JwT0dCUkZhajVXRThHUU5INGdoZTZVcGJlamctclM4UjRXNEF1NVE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [],
-      "summary": "双日(株)【2768】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "791e29009c9f49b3",
-      "title": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む）",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5oNW5tNTBZU0ppVDJlX251NG1iUlZjd0NJVTFsNzY5UzJoUGhPNF8zWllYN29RWWZwdnZ3V05ndm1IZC1lOE90M1dCRnNGYWQ2N0E?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
     }
   ]
 }
