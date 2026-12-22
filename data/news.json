@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T19:37:56.205419+00:00",
+  "updated_at": "2026-12-22T02:59:30.256433+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,205 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "e489d441e3841efe",
+      "title": "【ベトナム】住商、フジマート30店舗目開業 １号店から８年、中間層拡大追い風（NNA）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ValFxdk9kOGVqa1B4YzE4ZUw5X0ZibmZ2REFjdFR0dkxpM19UU2JwSmNPVUtLNzF1cFd4UENac0MxWFFfOUNNc20tcXRobE1LR09VdldGemtJdUVwMFFYaTNlejRMQlhLS1NzV25kQzMtelpEUE5xdmRHQTg0dmM?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T02:30:41+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "【ベトナム】住商、フジマート30店舗目開業 １号店から８年、中間層拡大追い風（NNA） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "a75612d1c743bbf4",
+      "title": "「勝ちパターンを加速させる！」 三井物産・次期社長に山口専務が昇格へ(財界オンライン)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTW4xVkI5V21FT1FjNkhOclFielJIcVA0aWtPTnRTTU5kZmtNRVZTVGNRQ1EySjl5YzA4TnNqRjF0b1cxZ0swM1RFWDI0eTB1dlZHeHRsQkdrM0FRS3hHVUZnRDBTVVVmRDB0bHE1RFJXSFc2eHRYZEpDWDh3Z2hiS05mblNncGM?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-22T02:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "「勝ちパターンを加速させる！」 三井物産・次期社長に山口専務が昇格へ(財界オンライン) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "c907bdabbec83caf",
+      "title": "丸紅、インド不動産アセットマネジメント事業に参画 現地大手と新会社",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX1R5bi1QUFA1NTVHQ1lOUW96c3ZnMHQ5T1EtNUNIRTFwS3JVQlgzRzVEVEJ4dmdHejRjV0dlNzR1X244MV93MF9ZYlpkVFN2SEw5WEl4bVBUMmFqRVI2MmYzRDdVTFVLeGFILU5zZkJ1NnRyVmVpN3QwR2Z2dm5QMTYxNUJEWm1MODFFQ2t6ZFBnZw?oc=5",
+      "source": "Reuters",
+      "published": "2026-12-22T02:26:57+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "丸紅、インド不動産アセットマネジメント事業に参画 現地大手と新会社 Reuters",
+      "source_count": 3
+    },
+    {
+      "id": "512cd55baae3844d",
+      "title": "丸紅、インド不動産アセットマネジメント事業に参画 現地大手と新会社（ロイター）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5RRXZOY09ibGpoYUgtaElGcVFLREYyRTJxOTZLUUtnQU54bXFQWWdLSzdLS1k1OXVtMExibDBUeWVtcEhvdDZvYTB2dDVDQkZoRTN3R19iQzl6dkRhUW1qUm5ZaDlxR2FzUmVjOHJfWW1wMmJ5bkZiWkszcWIzOG8?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T02:26:45+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "丸紅、インド不動産アセットマネジメント事業に参画 現地大手と新会社（ロイター） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "5ce7d532c20b1e54",
+      "title": "インド不動産アセットマネジメント事業への参画、およびKRLとの包括的協業について",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5tanZfXzJja3JWM2NMVkU0Z1psbnl2X3YzaFdlLWR0RUxpb0ZzbS1odWVkdG16UkFrSmc5MlhzRFcwYWt5YXkzTDNlSmY4OGU1aHpSZVNFZDZmRHpLNExIdDlzVklqX3c?oc=5",
+      "source": "Marubeni Corporation",
+      "published": "2026-12-22T02:03:48+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "インド不動産アセットマネジメント事業への参画、およびKRLとの包括的協業について Marubeni Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "288437826f8851ee",
+      "title": "ＴＷＯＳＴＯＮＥ－急騰 伊藤忠系のジーアイクラウドと戦略的パートナーシップ締結(トレーダーズ・ウェブ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcXhNRXpVMnBPSlBvRE5wQ1NsanlkLVEtdzJNMEFLLVBoQnB3eV8xa2tuT1hmNVlQVTFzb0FGZkxBMnYyUkRDdUJrWVVfZVRxdWRVbXpBWjhOLVlNQ0h6U1lIdGxjN1I0cXBmZnQ4eVlFZy1ucThNV1NKV3NZb0JMdk4zLTB4OVE?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-22T01:30:03+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "ＴＷＯＳＴＯＮＥ－急騰 伊藤忠系のジーアイクラウドと戦略的パートナーシップ締結(トレーダーズ・ウェブ) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "4bd97608d8249c3f",
+      "title": "ベトナム 第三タンロン工業団地において第三期区画を拡張",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1mdXBFSHlSX0g0bkdJN1VtX3FHUlNZNlpWQTBXVkdlbXFJaER0dmswdks5TzU2TmJsWTZENUZzMDluaGQxdkVxSmpBY09VZkRyOU1PRWdxeWxCR3g1bFB6OEl6MXVTSUp6UVVMMFFoaV9PczZL?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-22T01:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "ベトナム 第三タンロン工業団地において第三期区画を拡張 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "fdbd45a97387fdf3",
+      "title": "杉並区で52戸の賃貸マンションを着工 三井物産都市開発",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1LelVMNUQyWjJKNTNaeDhIZDVXOU5fTnRLTzJRTjZ2RU0zSEFnV2FxV1lVdE9pXy1PRHQyd0xpRUVuOW41WW1wR0hYTWNFazE2Nm43OG5iU09SQUZYdXhkQ2NpNVFNSTRPck9SWC01Z1Q2b1o3OHpmNDA5UUI?oc=5",
+      "source": "estie",
+      "published": "2026-12-21T21:10:02+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "杉並区で52戸の賃貸マンションを着工 三井物産都市開発 estie",
+      "source_count": 1
+    },
+    {
+      "id": "bd8ad18c50ca979b",
+      "title": "豊田通商 中国アルミ合金大手とタイで再生アルミ合金事業に参入 鍛造ホイール用アルミビレットも製造・販売",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5PLTE2aGVwelZZZWotakJfTkZ1ZHVVY0NRb0VLWUNzVWVsSjVzbnNFSjBYRzN5Y21vb1dJSTFGb25QNm1xSGluZDNNTnRQYS1YNnk1YzN1WVVscU0zeGFpQ1hn?oc=5",
+      "source": "WEB産業新聞",
+      "published": "2026-12-21T20:00:39+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商 中国アルミ合金大手とタイで再生アルミ合金事業に参入 鍛造ホイール用アルミビレットも製造・販売 WEB産業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "9e55ef99795cdcfa",
+      "title": "伊藤忠系、ITのツーストーン子会社と提携 クラウド技術底上げ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vc2o2T0NNT3Atd1NUbFR5RE1KamdBUTI2ak5YVW1PZ3Z0Rk9qMjVOVW1WS3E3QU1QbE9yUTlQeUd1cGxpaXJOTUdsREpKNDd6UlVlZkQ3Q1lEdTA3Z2NHMmNvUkN2V01ZWE5HcQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-21T20:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "伊藤忠系、ITのツーストーン子会社と提携 クラウド技術底上げ 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "6f1bbe1e53b39a4f",
+      "title": "住商、ベトナム工業団地を拡張 28年完工、総開発面積倍増",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE52OW5vbk5Ca0FQb211RFIwNkF1SW5IaU1DR1VwemJ5dlRhTExRaENtalEyeGI3Z01sci14aWRXYVFiTndFUHYwUXJ0ajFrbnNES29VSmlmYnk?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-21T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住商、ベトナム工業団地を拡張 28年完工、総開発面積倍増 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "d5702ba8d62354a3",
+      "title": "タイで再生アルミ合金事業参入 豊田通商が中国大手と合弁",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE10NWV3NDZuMXVVSjdrekFhVHlLNnBVZmZVZ0ZyczFiZHcwX3NNNHJWMDlJQmZ0a2JKMVBTN1RpWGc3UmpZcEd2TkdBLTI1bnZpLUo4ZExCSG92YmppM1dyQlpTQzYtcFBwS3Y1bDc5d09iWTA?oc=5",
+      "source": "www.chukei-news.co.jp",
+      "published": "2026-12-21T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "タイで再生アルミ合金事業参入 豊田通商が中国大手と合弁 www.chukei-news.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "7aa0e76f32c4fd81",
+      "title": "【27年の商社業界】三菱商事・三井物産が「純利益1兆円時代」へ突入！王座陥落の伊藤忠が踏み切った巨額投資の勝算",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HNUlhNkFJWExRYmd3bDhmeWdXazhPa1Zyelp6NDVzbWNsRENlMTZkbU9aYXRscXA3akJiaW5NVWdlXzZUZGNqQ25teWE?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-21T19:45:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi",
+        "mitsui"
+      ],
+      "tags": [
+        "投資",
+        "決算"
+      ],
+      "summary": "【27年の商社業界】三菱商事・三井物産が「純利益1兆円時代」へ突入！王座陥落の伊藤忠が踏み切った巨額投資の勝算 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
     {
       "id": "86d4e30cffb73cbc",
       "title": "住商、フジマート30店舗目開業",
@@ -247,6 +446,21 @@
       "source_count": 1
     },
     {
+      "id": "6e6eedcf52537186",
+      "title": "豊田通商の50代後半、主任級の年収は？【1万件の口コミ情報データ】 | ダイヤモンド・口コミ情報",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE81UXAtcjJUUEQ1V0pvWlMybjdDeXQxWExxdFd3dlA2clBXRGFkQ2tLZFY4RllhdXQ3RVQ4MGZwRVlHU3cxN25vSEdhaHo?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-21T09:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "豊田通商の50代後半、主任級の年収は？【1万件の口コミ情報データ】 | ダイヤモンド・口コミ情報 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
       "id": "e2d93264fffbd0d6",
       "title": "豊田通商、中国アルミ大手・立中集団とタイで再生アルミ合金事業に参入",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4MjV3QlJMWUhLb0FJc2p5Z3F3V1pzMlN6aTN2Mkk2dDE0ajNrWUVFT0taQ1hTbGdQR3JJY2ZTcTVNUUNQMGF1a00zRm5XcHM2SVhXRzJMTDlURHdma002RFJFbmFNdXJBVjNZ?oc=5",
@@ -292,6 +506,21 @@
         "食料"
       ],
       "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ（食品産業新聞社ニュースWEB） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "2c73a28e5f4ac786",
+      "title": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBPYkRoX0R0QVh2bVd0MndDZDJGcWNRQmZDOUZ4NGo4QTVWZ0FRaWo2alNESWpLV1NYbDJPcGp2aXd4b0NHalhWWVd5eFRGa3dpZkdlRF9ySktKYlhfTUE?oc=5",
+      "source": "Excite エキサイト",
+      "published": "2026-12-21T05:24:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ Excite エキサイト",
       "source_count": 1
     },
     {
@@ -630,6 +859,19 @@
         "人事"
       ],
       "summary": "プロ野球コミッショナーに就任した飯島氏（元三井物産社長）／「球界発展に全力」 ニッキンONLINE",
+      "source_count": 1
+    },
+    {
+      "id": "a91240d53894cfc6",
+      "title": "社員寮３０年ぶり増加、交流促し人材育成・孤独や孤立感も軽減…他企業とのシェア型も好評（読売新聞オンライン）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nYWx0TGVlYkJYV0NSdGZPaDNUQUM3TWFwMngzQU96UHJwZ2N4SUluQTFKQTlNRmRSOHllYllCS2s5ZXZLT2sxTzJwZFZqbEQ5TWNyQlhIYndROV96akw3NGVhUk12Tnd4UmpnM2xQT1FhNFZ5dGhhSUpMeWwwSHM?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-20T06:14:15+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "社員寮３０年ぶり増加、交流促し人材育成・孤独や孤立感も軽減…他企業とのシェア型も好評（読売新聞オンライン） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -1556,6 +1798,19 @@
       ],
       "tags": [],
       "summary": "【企業内代理店向け】丸紅とWizleap、2027年1月14日に共催セミナーを開催。比較推奨・ロ方式対応の「実務」を、協会ガイドラインの最新動向を踏まえて弁護士と企業内代理店が議論 | 株式会社Wizleapのプレスリリース PR TIMES",
+      "source_count": 1
+    },
+    {
+      "id": "46e3b1ce98e483b5",
+      "title": "【企業内代理店向け】丸紅とWizleap、2027年1月14日に共催セミナーを開催。比較推奨・ロ方式対応の「実務」を、協会ガイドラインの最新動向を踏まえて弁護士と企業内代理店が議論",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNZmtQSEk0OFJDakV6NXRHSkJ1dDdPbU03Zllsem5udm5zV3BjeE1qeS1yMHV3NDRfQ1NnZW9Kc1BKalAwZ0pwcUtYTHdDT1B3U3UxeThWaVgwTTRvejNmUWZZNFQ1cTlLbjhF?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-17T04:00:02+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【企業内代理店向け】丸紅とWizleap、2027年1月14日に共催セミナーを開催。比較推奨・ロ方式対応の「実務」を、協会ガイドラインの最新動向を踏まえて弁護士と企業内代理店が議論 PR TIMES",
       "source_count": 1
     },
     {
@@ -8561,242 +8816,6 @@
       ],
       "tags": [],
       "summary": "長瀬産業(株)【8012】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "cfa6add6f0799885",
-      "title": "長瀬産業(株)【8012】：株主優待",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N25tZjVyRXlnay1URG1XU2dRWW9lakNXMTYxakI2dmREdERpYlRLdE84RzBGS1pyN3ZRM1oyNkppQnYzZmN2bzlySkVCX0FCVEptTE9SUVRJd0tFR0xn?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：株主優待 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "c2e1c83b4ea83552",
-      "title": "長瀬産業(株)【8012】：掲示板",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAteWZ0NlRXb3o0ZE1HWWFRaTUzSFBfdW5ZTGMyOW9CZFZVaVhBUHRCQ1l3S2JOZWtiREplQTlQY0pkMmlkNEsyRkZWWEJtaXZZUldhZGJkaXhOZw?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業(株)【8012】：掲示板 Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "a59fcaf34a6809ea",
-      "title": "長瀬産業(株)【8012】：企業情報（決算時期・代表者名・大株主情報・IR動画など）",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9zd1JMRkVFMERVX0VLblRLVzZPSGJTQjJsMXBiVDFEN1BpZ0s5Nm0zWDBPZ0JwNkVmcklIVUo3ZmptUVlJbXhCdXlqRzNUajRLdmZjdC1aZGNTQU5fN3dPQTZyUVpESURUM0tfUEEzX2VFcE94Tmc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "長瀬産業(株)【8012】：企業情報（決算時期・代表者名・大株主情報・IR動画など） Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "fd1c177e2d784609",
-      "title": "日本橋小舟町の大みこし長瀬産業新社屋に常設展示 江戸の祭り文化を街へ（みんなの経済新聞ネットワーク）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zcUVjUlpQclRZNGlLTF82V2JiUVB0UW5heXFNNDhzRUg3VnNFRVFiWW9RWmFkUDhFOW9uQldnaVE0YmU2ajlybjNWQ3kyRk52UmdiRWxXM3AyTHJlRlNrLVMtMjROVGZ2aFdRYzdORVMwTG1vNF90dFdfUkpUZlU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-04T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "日本橋小舟町の大みこし長瀬産業新社屋に常設展示 江戸の祭り文化を街へ（みんなの経済新聞ネットワーク） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "546065dc19af83ba",
-      "title": "住友商事系CVC、倉庫シェアリングなど手掛けるsoucoに出資",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4za25Zcmc2YndiRHVlcmJ6Yk1MT2ZKbWxJMk5nQ1lXcWhiMnB0R0w3QWNKLXl3TlV1dXhfendfQVVlZ0xzWVFaNFZydw?oc=5",
-      "source": "LOGI-BIZ online",
-      "published": "2026-12-04T07:09:24+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "住友商事系CVC、倉庫シェアリングなど手掛けるsoucoに出資 LOGI-BIZ online",
-      "source_count": 1
-    },
-    {
-      "id": "54c4ffb2b6d950f7",
-      "title": "三菱商、大和証が「１」に格上げ(ウエルスアドバイザー)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZnNRdDA5THVuRElNLWtZT3dJbzJwYmpuVGZ6ZVN6M3MzQklRYkZSNjFNZHlSMGNWdjNqS29jcng5SS14Nm8xNjdhN0pPNkExR2NMX2phRXdXTjhJOThHczkzNzQ3UDBPZC1wVk80dTJsTjl6M1dpdDdTOVZHUi04aXg1bWtMSkE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T05:05:44+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商、大和証が「１」に格上げ(ウエルスアドバイザー) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "868ee68d1c1a7425",
-      "title": "【アナリスト評価】三菱商事、レーティング強気に引上げ、目標株価7,900円に引上げ（日系大手証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ253X1JvX1VVa1ZYdm9JMGQ3Nzk0VlM1anVsMm92WmY4Z2JpQ0hrbkZuOHRxTFJfTDQwQ2hJaW44c0FscnVuWnQ0TlpZcVJGZnVOQWJPVTY1dVViY1hXbFVrMGNjeU94cHV0ZG1KeEUxeXRKaDBfQmJDZHpWMUlJUG5QN05POUE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T05:05:20+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】三菱商事、レーティング強気に引上げ、目標株価7,900円に引上げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "aaa3d701f04edaf9",
-      "title": "【アナリスト評価】豊田通商、レーティング中立を据置き、目標株価7,000円に引下げ（日系大手証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFVZVW5SZkM5TVQtZHFPMmNkV0lmWGtEYmNobzU5bjZuSUN1cWtubU1rVDhmVm92Nkt5QlExV1J1RGszX3hqQmVIMWVNa3ZmVFZkaGRrY28xVXZrS0FLSWx6UGVfcGtOaXhfdWd2TmExYzJzeWlSU0RSazFBWUtuekl0Vzg3dkE?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T05:05:14+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】豊田通商、レーティング中立を据置き、目標株価7,000円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "65695e69bb8991f5",
-      "title": "沢井製薬、開発センターの電力約12%を再エネに - 丸紅新電力とPPA契約",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SQXZNWmxvdXB0U28yOXp3cUZfT09FTkFZWF9wZHNQYktKQ1k4MkFlQXVPYWxaSG1Mb0szU0RNcWYwZTdCcm9KTzBKTXFuNGJDREpVSlpuZWNrR0QxWm1nZGUzS2oxUTJtRGE4U0RibnJqMjJkNG1j0gF8QVVfeXFMTVQ0NDVaMXVvajhFNmpmM0lPME1FWDY0dGpjVTRkSlB2N3IyS0dpbnFUd3VHSkdQVWNkQ2x6V3YwX3JEWWk3eHFheFZ3N0VUUG9jbkkxbUhHMFRJRFRkTWZqRmVtak1QOFdVTWJtY2lQOGhzd2hnUkxxeWlrRA?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-04T03:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "沢井製薬、開発センターの電力約12%を再エネに - 丸紅新電力とPPA契約 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "dff10434a8fe94c9",
-      "title": "前場コメント No.8 キオクシアＨＤ、三菱商、ニフコ、ディスコ、ふくおか、ビタブリット(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVjNEdkR4TFZadUxibUhVWlMxMUlrZXdqeF9pR1h2REJnR2NzcElsai1UMjVnQmp4X1FZdVp1ME50ZEtNWkU5dmpCa3JjLTdqaEtnS3o5ODRCY08zSkhEWWlzVDdPNDZQdWVOSXFvdjZISzV2SXVYUm9HckFtWW5MMWEyVk1FejA?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T02:31:05+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "前場コメント No.8 キオクシアＨＤ、三菱商、ニフコ、ディスコ、ふくおか、ビタブリット(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "7cbf3cf88052e728",
-      "title": "【アナリスト評価】三井物産、レーティング強気を継続、目標株価8,200円に引下げ（日系大手証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdjltSktScjlkWWt6dVhnY1ktcmF5WHdYcU13eUw3UGJxWllrYURCa2VSN3JJUFBCOWhVNTdLcDFnYU15dlNwYlpwWmUyYkJwS09odkJaeVZHRlN2bUJMOWJwRXdVczZIR1llNWdnYjdtbkhCYlVSdW9JWXBqaUp2cWxfaDNVMlk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T02:08:24+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】三井物産、レーティング強気を継続、目標株価8,200円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "62332d90b1e339d0",
-      "title": "【アナリスト評価】丸紅、レーティングやや強気を据置き、目標株価6,000円に引下げ（日系大手証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDRWSkxuWFdTZWMzZWd2RkNrLS05TDZXS3ZyOUd6VWxETU5PWFlzUUlWWmt0UU1uX2MxUFJfRllCbW5hRnpBXzFoTkdRdGZnZlc0alhzVHMwRzZQdHhqOG1GR0xIX1UyUmhoZ1U2a3h0UThQV3lQMzZkY0ltX3VnUVZUM3dWbUU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T02:08:20+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】丸紅、レーティングやや強気を据置き、目標株価6,000円に引下げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "e81839c8891994ec",
-      "title": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価3,300円に引上げ（日系大手証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNnFLYzNvejFvSnM0YzFJZHRwRXpBOWVWQ3dBbkQzeTR5eTVKbEoyUkptcmhMeEdyeXo0d3l0VjIwSnZhQk9QVC1yTmw4dVhIZldfcEhuMjlXZ3FBRWpxRG9NdWhqcnE1cm9oOUh1MVJieVI3YzY4eGd3ZG9BbkxfcE0tMVhOX3M?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T02:08:16+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価3,300円に引上げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "ef1c8270d0090080",
-      "title": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結",
-      "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1lTjBYcVhHYldncnh4MHhLUnlDWVYwVlg3dnN6TE5DTm1LajVPV215OUk2VGxEczFKWnN1bnZ1UTN0amc?oc=5",
-      "source": "Digital PR Platform",
-      "published": "2026-12-04T02:00:19+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX",
-        "脱炭素"
-      ],
-      "summary": "沢井製薬と丸紅新電力、沢井製薬開発センターでオフサイトPPAによる再生可能エネルギー電力調達に関する契約を締結 Digital PR Platform",
-      "source_count": 1
-    },
-    {
-      "id": "fd1b9a8a5f9c794b",
-      "title": "三菱商事－大和が投資判断引き上げ 株主還元改善の姿勢などを評価〔DZH 個別株情報〕(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaVpDTGVzOUw2ZFhwcHltNXVSUFlIQWs5NUZSWWE2UktVYTROOWNDdERZTXlxVnZCb3VzQWFNRHlSbmNtcF9aREZPaGZEMXFrWUVvQnl1cjc2TVlqd1NlemtQTmdIUWtmTmZfanpOV1AzV1BKdHptUzRWSXZ4VlJhci1IWjg3WVk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-04T01:01:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "三菱商事－大和が投資判断引き上げ 株主還元改善の姿勢などを評価〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "64b2ac214950b0cd",
-      "title": "三井住友信託銀行株式会社と三井住友トラスト・アセットマネジメント株式会社他1者が長瀬産業株式会社＜8012＞株式の変更報告書を提出",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMFBwb3lzVmZISE5zNkxUTlJSaFllRGstNUdDbXVhNTUyNG5QS0E2TjVJbFFtck5nMHNXdVlHZHAwMTdSOWxPZ2xveHZYRkNUUjY1c0N0ZVBpSTNSdUl6NGpkWUZGX1JuRjJTYXkwanlibk81ZVZ2TFhxQ2xFRmlIWVRRMTVYLWJJQ3fSAYoBQVVfeXFMTzBQcG95c1ZmSEhOczZMVE5SUmhZZURrLTVHQ211YTU1MjRuUEtBNk41SWxRbXJOZzBzV3VZR2RwMDE3UjlsT2dsb3h2WEZDVFI2NXNDdGVQaUkzUnVJejRqZFlGRl9SbkYyU2F5MGp5Ym5PNWVWdkxYcUNsRUZpSFlUUTE1WC1iSUN3?oc=5",
-      "source": "ｄメニューニュース",
-      "published": "2026-12-04T00:40:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "三井住友信託銀行株式会社と三井住友トラスト・アセットマネジメント株式会社他1者が長瀬産業株式会社＜8012＞株式の変更報告書を提出 ｄメニューニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e51c98a9e0784e46",
-      "title": "三井物産の事業投資と資本配分アジア医療・タンパク質への出資史",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOczNtbVhJVkdMWU40dld4bmtRSnBnWWlJVEVMRDVYc25mUVNEeVZWRkV4THBDUmdFUjF3V1NxaFAtYlZQdi1CS2g2Ri1BVjkxeUhqdXV3cGdHX2JlVVlFRVR1RWRtS0NXVXRyMWRSMVJRS25rT0RTc1pUUXdRYW5IU3l5UGlxLUE?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-04T00:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "三井物産の事業投資と資本配分アジア医療・タンパク質への出資史 RAXUS INC.",
       "source_count": 1
     }
   ]
