@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:31:40.899311+00:00",
+  "updated_at": "2026-12-23T16:57:37.106112+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,108 @@
   ],
   "articles": [
     {
+      "id": "266543794b03eef7",
+      "title": "豊田通商、タイで従業員の疾病予防を推進",
+      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9mY1FYUGFsMFltQ1dJcTZQRk5mSGpBaU9kYktJbGhMTllyRVJJdi1sZXMtMW13YlQyTTRqdFFwQTRhNEIySEE?oc=5",
+      "source": "NNAアジア",
+      "published": "2026-12-23T15:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "豊田通商、タイで従業員の疾病予防を推進 NNAアジア",
+      "source_count": 1
+    },
+    {
+      "id": "4ca497efa4987dc5",
+      "title": "【独自】三菱商事系、釧路町にメガソーラー 来秋にも着工 独自の保全区域",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xTjhDNHBzOFk1dW9XU28ySDQ2R2VOTS1JSExRRjVuRUlWdGlsNU9qV3djQW1PcWJsQWJ6bl9vM2tIYlk2bTNvUXJ2RmM0MERxU3pQeU1XYm1KQQ?oc=5",
+      "source": "北海道新聞デジタル",
+      "published": "2026-12-23T12:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "【独自】三菱商事系、釧路町にメガソーラー 来秋にも着工 独自の保全区域 北海道新聞デジタル",
+      "source_count": 1
+    },
+    {
+      "id": "c9a75b4fe5a82f6a",
+      "title": "三井物産が初の個人向け社債 10万円から購入可能で優待も (2026年12月23日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQT2J3RVdURjFNYldDRGwyaF9Vd041UGlKekhybHdCaUNqWGNQdFM3a0lXcm85OGRUUG9pWkJxZ0FPSmpiVlJzT3draU5sT3JjQzB0NjhXeWFLVlJTZVE?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-23T11:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産が初の個人向け社債 10万円から購入可能で優待も (2026年12月23日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "dff84d416ab2f34c",
+      "title": "三井物産が初の個人向け社債！利率は年1.8～2.4％、10万円から購入可能、利息や優待は？",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OSzNSRU5yd0VUd1VPNkc5OHZlRkJQNGtNRE1vWVpjMkVyUUlKTUcyWlFFb0JUTzloRDBselpyQUc5RDMzX1JVNzFmdVoyc2ZfVDc1LU9yVEJaUGRBbmY0?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-23T11:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産が初の個人向け社債！利率は年1.8～2.4％、10万円から購入可能、利息や優待は？ ライブドアニュース",
+      "source_count": 1
+    },
+    {
+      "id": "1b930d910a86571b",
+      "title": "秋田県沖の洋上風力、三菱商事撤退による再公募 「時期や条件見極める」と経産省",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE92UEZfUkE2T1RIUFhocHNXam1hOVJvWnlaT2dGR2dra3NaZEJXTEMzZHNuMkVWdWRYUDhNNHRDQk0zTEExbXFHMXB1NA?oc=5",
+      "source": "47NEWS",
+      "published": "2026-12-23T11:17:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "秋田県沖の洋上風力、三菱商事撤退による再公募 「時期や条件見極める」と経産省 47NEWS",
+      "source_count": 1
+    },
+    {
+      "id": "b1a170bd411f96fd",
+      "title": "三井物産の初の個人向けデジタル社債、想定発行額を50億円に上積み 申し込み好調で2.5倍",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBWUFdzTEhVUFdKLUdtcGtWRDduRTNPekZaREJFY1BwWHh4X0l6azNlOWlsTTd0MXN4S05xNElXRGRDUjh6cTU4elV1ZzFSeWxDQWFkODFpbUxucHZmQ0w2d0FKeXZoT203ZHB4QUtjTjNzNVdV?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-23T10:25:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三井物産の初の個人向けデジタル社債、想定発行額を50億円に上積み 申し込み好調で2.5倍 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "8e6b208a2bdb46e9",
+      "title": "ＡＩで種雄牛を選定し、質の高い子牛生産を 帯広農業高校× 丸紅連携プロジェクト",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93cHZadXlNV1U4R0hkYkhTMk1oSEs0eThiUjRqbXRmdGVqNEQ1dW9wQm1GekdTWUJlN0dvNVJSMFkwYWF0REVQMDU3TXRyb1BNcTNRVDg0ZWd5aWlaV1NtSlNDd2g?oc=5",
+      "source": "十勝毎日新聞",
+      "published": "2026-12-23T07:40:08+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "提携",
+        "食料"
+      ],
+      "summary": "ＡＩで種雄牛を選定し、質の高い子牛生産を 帯広農業高校× 丸紅連携プロジェクト 十勝毎日新聞",
+      "source_count": 1
+    },
+    {
       "id": "7f8029038cdeef12",
       "title": "住友商事、フート省の第3タンロン工業団地で第3期区画を拡張へ［日系］",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMS1zZEFiTjJlVGRMU1RtYTRGSTZJYktDRno1bXFBclN1cUlmTUZnZ0hMQWVrbF9faGVsRXZqWndQS0duOVN4V3lfOC1zWTk3ZWZkLWxqUnZVU0xRVTZLTW9yYw?oc=5",
@@ -182,6 +284,21 @@
       "source_count": 1
     },
     {
+      "id": "dfc99ebac6222c80",
+      "title": "三井物産初の個人向けデジタル社債、発行総額の想定を50億円程度に引き上げ (2026年12月23日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5YTmFrdWhBWnBTNzJaQ1VNSzJBcWZ3aHBwMEdnN0VIWlQ1TUhNTVUyMjREa29JcmFyUEJsT0JTdEh6eXhNVF9FR053Q3BBVnRoYTRXRWszNEwxelR3VnFUd3RR?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-23T03:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三井物産初の個人向けデジタル社債、発行総額の想定を50億円程度に引き上げ (2026年12月23日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
       "id": "b252ce6eb17350d7",
       "title": "丸紅食料株式会社、イスラエルGalam社とフラクトオリゴ糖の日本国内独占販売契約を締結",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tdVVzRjdJdXpOUmZueVJfeGVialRJVkJIdWM5bUYxbDgyNHJTSDE0eVVhLUIzNVdwSVN4WVcxbVdGTEZ1TjE2MUhZdE0tTGMtUDFQb2piaDlZZw?oc=5",
@@ -210,6 +327,19 @@
         "提携"
       ],
       "summary": "首里石鹸、住友商事系の事業投資会社と提携 国内外での出店拡大へ [沖縄県] 朝日新聞",
+      "source_count": 1
+    },
+    {
+      "id": "99ec9ab39dd15e38",
+      "title": "経済界トップ「学生の勉強がうんぬんって、そんなに勉強しているのかね？」発言からみるアップデート不足 #エキスパートトピ",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXk1R1hmMGYzbHNHMm9DY1J4MFZJd1hEczQybGJ5bjljQVkzZ0lKd19PempBQ1ltZmc3X2k5QW1FcERqUElXend5SUNJUnJEbWllZnR0V0xRcjJIWURjS0NMV2pWUWpZZzM2aGVNam1YSFo3M0NvaDJ0Qll5ODdRRUpZcTNoOEtB?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-23T02:29:32+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "経済界トップ「学生の勉強がうんぬんって、そんなに勉強しているのかね？」発言からみるアップデート不足 #エキスパートトピ Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -283,6 +413,23 @@
       ],
       "tags": [],
       "summary": "総合商社の化学品戦略特集 伊藤忠商事、質的向上で成長余力創出 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "2d35b979cc427f66",
+      "title": "首里石鹸、海外出店の加速へ資本提携 住友商事スポンサーの事業投資会社と 取締役受け入れ 新規上場目指し成長基盤の構築へ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PQ3ltTUJaUVlROWFkRXo5bUpUTUpHWUs4LXpYMjU5UDFoNDRkaUZNeUNHOFUxZ1I3SU1EUDBsVk9ZMU9XXzhFYTdXUGJZR0s4V1RXaUJPNTlpcDJ6T3c?oc=5",
+      "source": "沖縄タイムス社",
+      "published": "2026-12-22T23:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "首里石鹸、海外出店の加速へ資本提携 住友商事スポンサーの事業投資会社と 取締役受け入れ 新規上場目指し成長基盤の構築へ 沖縄タイムス社",
       "source_count": 1
     },
     {
@@ -8718,155 +8865,6 @@
         "脱炭素"
       ],
       "summary": "豊田通商、ナミビアで水素還元鉄の供給網構築 ドイツのハイアイロンに出資 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "26ebf397aafceece",
-      "title": "長瀬産業とナガセケムテックス、「DENAGREEN」の農業用グレードを開発し肥料登録証を取得",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02d3djQTJKeVFjS2dTMWY4eERJOGFpSEwxeGJvbVAwRU5vZk0zbTVGbGZENVVGVkRpZ2twcjRlZ21YSXZJWTBBYlFvamlyRWROaE5EMTM1M0tsbkNZamprZmxvRjZENmV2N1hrcA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-07T08:00:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "投資",
-        "食料"
-      ],
-      "summary": "長瀬産業とナガセケムテックス、「DENAGREEN」の農業用グレードを開発し肥料登録証を取得 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "2499143cc0511ff5",
-      "title": "宇宙で実証された国産半導体技術を、地上の産業へ | JFE商事エレクトロニクス株式会社のプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9fMkZrNTRteVlIRjN2YWkwdk5yY3pzclphNmY2SlQyTG16R1V6cExKM21yVDg2Q2xGMmRCOEFVd2NJMWVDeUpmQ1Vyd1JoQTdnWktlTjBOTHFsbWE3aktaLVotWW4tME1wTEZV?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-07T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "宇宙で実証された国産半導体技術を、地上の産業へ | JFE商事エレクトロニクス株式会社のプレスリリース PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "895d847bbce1464f",
-      "title": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TFViLTN4d0VuSFo2MmdkLWFJZjI5ZFR3dmZkUkgtVUUzNHZNemFMcC1aYW92cU5BZGRSa0w1NV9qYy04MkhuWmdsV1F4bEZoU1M3aWNlMWc3Z3NJLUpuc0hheWNpXzBUbWI2UjVrQ2dtb0Ju?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-07T07:35:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資"
-      ],
-      "summary": "豊田通商、独ハイアイロンに出資 ナミビア産グリーン鉄の供給網づくりを加速 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "51cb3ad7438828bc",
-      "title": "ＪＦＥ商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携、宇宙実証済みの国産半導体を世界へ",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1qeUZkWWN5RFdCV2JQaWxmd0ZaTUJvTDFNRUZ2NnRzYkdFbmJCbkZUOW4wU2lBOGNuT1VJZnE4dzFleEQzNEZWTDJJeFlZbGY3eFlRMQ?oc=5",
-      "source": "https://kabu-ir.com/",
-      "published": "2026-12-07T07:34:31+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "ＪＦＥ商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携、宇宙実証済みの国産半導体を世界へ https://kabu-ir.com/",
-      "source_count": 1
-    },
-    {
-      "id": "2e478f89e449217a",
-      "title": "豊田通商、ドイツの水素還元鉄企業に出資 ナミビアで供給網を構築",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iak1HeV9RSkpSQ0dGczFzV0tWRUphNW5MeGhNd2pVNEdSUzE5eEpHNkh1QWhBMGJpa2RQYWhjeXJvZDVkbDZsZGk4NVdUaUdJdDB6NHJJZXhsTGNzY1pYeTNGVmROcmpjcTJMZQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-07T07:14:48+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "豊田通商、ドイツの水素還元鉄企業に出資 ナミビアで供給網を構築 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "e94bc3d15bc15782",
-      "title": "豊田通商、独HyIronに出資―ナミビアの水素還元鉄生産の事業化を支援",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSFMtTk9PcDV2ejRNcnVFQ3VsVmU3MmZsaWx4RmZySWkwMlZmbEl1RWotR0dmaXY0MXAyU0g5RDY1a0lNZkVwcUFmR2lOcDBhOXlXNHdRRHlRcXh4MnBj?oc=5",
-      "source": "千葉テレビ放送",
-      "published": "2026-12-07T06:39:33+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "新規事業",
-        "脱炭素"
-      ],
-      "summary": "豊田通商、独HyIronに出資―ナミビアの水素還元鉄生産の事業化を支援 千葉テレビ放送",
-      "source_count": 3
-    },
-    {
-      "id": "b5084e2fd9c38ec5",
-      "title": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yNXJHT3Y5YjM3MUVlQk5zU2ZtNmhtdzFkdEJqSGs3aENVTWZGN1BDWktLNXM3MWxfZ1F3VmpGUFJaWWtzMndZTHpndFdfNVFJSEhnQXJva3NyWkFubG16dDc3Ny1xckhL?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-07T06:38:55+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 マイナビニュース",
-      "source_count": 1
-    },
-    {
-      "id": "1129fdb51b913584",
-      "title": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 | TECH+（テックプラス）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1yNXJHT3Y5YjM3MUVlQk5zU2ZtNmhtdzFkdEJqSGs3aENVTWZGN1BDWktLNXM3MWxfZ1F3VmpGUFJaWWtzMndZTHpndFdfNVFJSEhnQXJva3NyWkFubG16dDc3Ny1xckhL?oc=5",
-      "source": "マイナビニュース",
-      "published": "2026-12-07T06:38:55+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "宇宙で実証した国産FPGAを世界市場へ、JFE商事エレクトロニクスが販売支援 | TECH+（テックプラス） マイナビニュース",
-      "source_count": 1
-    },
-    {
-      "id": "283843357a44e047",
-      "title": "宇宙で実証された国産半導体技術を、地上の産業へ",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPcC03R3NGR0ZoYWhZLXJBQ2NwRXRuVFRWVGczRE5HcFhXWWJuTEZYM0J3cmNrUWdnZGFSOTAwdVdHS2xmUXFDT1FfM1gxSEZCa1ZKbHM4T2paSzRGQXhfYjZ3Tm1XaVp6?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-07T06:15:46+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "宇宙で実証された国産半導体技術を、地上の産業へ ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "36504dc4ca2688f7",
-      "title": "気候変動COP31－成果と課題、企業への示唆",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRjRQd29ybXBKZF83RkFkNzl2T25JWEktdkFIa2lydkZSREgteUdkZC1hUFlXOWhYQnZtNUJTYWZHY3FiLVJtcHBqYVMtYWk3RzRqdndCTmQxU1V2UjZLaA?oc=5",
-      "source": "住友商事グローバルリサーチ",
-      "published": "2026-12-07T06:15:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "気候変動COP31－成果と課題、企業への示唆 住友商事グローバルリサーチ",
       "source_count": 1
     }
   ]
