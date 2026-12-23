@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:20:00.705127+00:00",
+  "updated_at": "2026-12-23T01:56:38.781100+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,186 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "2817a779bf961ed0",
+      "title": "住宅向け分散型エネルギー事業を担う新会社「住商スマートエナジー」を設立",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE93cDJINFNWOTdsUnVHSjUtNmRqcGladHJLWTdocGJ1SUF0QlJyVzV3eEhiSUNJc002X285N0kyNXpBMXIzNDZ6b2R5ZVlDMVNkaXpzcG4wYTh2bC10QUF0cEJuNk92U0lvTlJOWkVfbUs2VmQ4Mld3WA?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-23T01:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "新規事業"
+      ],
+      "summary": "住宅向け分散型エネルギー事業を担う新会社「住商スマートエナジー」を設立 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
+      "id": "78c02a797b42fe62",
+      "title": "丸紅〈前編〉 重視するのは変化楽しむ力とチームワーク【人事のホンネ】",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBdy1USzNidnlFazQ0dF9rQVV0LWVySEZMRThPMHQzTzlQbzdxeFgteUE3b0tacm1lajZ2c05NZ0ZOZDh4OG84MVMwa0xYUGQybkN0SnZ6ODR1NE5WYnhlSFh2cmEtaGVUMkE?oc=5",
+      "source": "就活ニュースペーパーｂｙ朝日新聞",
+      "published": "2026-12-22T22:07:15+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "人事",
+        "就活"
+      ],
+      "summary": "丸紅〈前編〉 重視するのは変化楽しむ力とチームワーク【人事のホンネ】 就活ニュースペーパーｂｙ朝日新聞",
+      "source_count": 1
+    },
+    {
+      "id": "fac4be2a018bc3e3",
+      "title": "《28卒文理別》理系はソニーが首位獲得、文系は伊藤忠商事がトップ。理系はメーカー・IT、文系は商社が上位に",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qaG0taE1sQ0VRZGtXT3FDSmJvY09pZGRYRFJsMENTYUVadUIwaVplTXh0TlhJUkFUQmxtVGp4cW53cnNLcEhhMDIybXEzdVJTVThKelJMdkp3TTQ?oc=5",
+      "source": "valuepress",
+      "published": "2026-12-22T22:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "《28卒文理別》理系はソニーが首位獲得、文系は伊藤忠商事がトップ。理系はメーカー・IT、文系は商社が上位に valuepress",
+      "source_count": 1
+    },
+    {
+      "id": "55fd2145196f2893",
+      "title": "豊田通商、中国の立中合金とタイで再生アルミ合金の合弁契約を締結…新工場は2027年10月稼働へ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE53MGhfRUF5ZzM3QVA5MW8yM3RIbi1RYXFoWU5EY28yVjhnVVhCUkVXWU8xWFJHVjlkbDc1Z1A1SnN3QmFpQ1JmcU5keGItYVQ2ZU9ITGRzNWdURlpCOE9Z?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-22T21:30:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "海外"
+      ],
+      "summary": "豊田通商、中国の立中合金とタイで再生アルミ合金の合弁契約を締結…新工場は2027年10月稼働へ レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "b611a42e811ef59d",
+      "title": "AIで仕事を変え、人材を育てる。三菱商事はどう実現するのか",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56RFlSdnltS0oxU3NZYXVIcjV4bVpMOGpCeHYwVWNIVF9ILUpJTlFnZVZRVjh0UC1EZTlVZ3Y1dllPRzhqOUFwQ0JybUc0emhsSUlyU2kzUmF6bEk5WkNNNktVb3I1S0hjWGxoX0kyMkljclZKajhIamIwVWo?oc=5",
+      "source": "日経BP",
+      "published": "2026-12-22T20:04:50+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "AIで仕事を変え、人材を育てる。三菱商事はどう実現するのか 日経BP",
+      "source_count": 1
+    },
+    {
+      "id": "e2da6daca866cdc0",
+      "title": "豊田通商、タイで再生アルミ参入 中国大手と提携",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5LdmJ4bm9BTHhQX0YyTmdUTzJpWHNSOHRpNThPcFFtQ19WYjFIcGxxMEZKZ01DcFdUVGtyYl9DU2h4X2hnS0c4RGZPa0p5MUdSVDZR?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-22T20:00:26+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、タイで再生アルミ参入 中国大手と提携 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "53f108972ed1bf56",
+      "title": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTmNsa1BrWUU4aWVpS1ZaQ3lTb3lFLU1TbS12alVObWU3bkdWcTFoMEVGeXRSeEVwcEFVOTlVMThLMGdDOWw3eHNWMTg3ZGRqazh4Zll6cjhPWC1mY2hfUUszaXhuckVLajV0Qml4RE9SMzF2ay1B?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T20:00:00+00:00",
+      "company_ids": [
+        "marubeni",
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣ 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "64a7784d93c42d12",
+      "title": "丸紅、アルミ来年予想 価格2700―3400ドル",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMaGthOThLbEtEYkhxODZtUHUtcmxVSlVGQThuMDREbjFQQVZFOV83bjZ4bnY1bjQxWUxFSGZqcVl6cUZrRHBtX2NaWkFGblQ0SUZkamRjOVQ?oc=5",
+      "source": "日刊工業新聞",
+      "published": "2026-12-22T20:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "丸紅、アルミ来年予想 価格2700―3400ドル 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "4dcc3e010bad028c",
+      "title": "豊田通商、タイで再生アルミ参入 中国系に出資",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE4wUHdVZ3RXc0tXM0tyNHRTcHhJbnVqQXJlOTI0SzdKTDJ4LUV1aTlzekx2a1FxVkFOeFhF?oc=5",
+      "source": "Howl.link",
+      "published": "2026-12-22T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "投資",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商、タイで再生アルミ参入 中国系に出資 Howl.link",
+      "source_count": 1
+    },
+    {
+      "id": "984da282deb6e8d0",
+      "title": "首里石鹸 海外展開へ提携 住友系ファンド 新規上場目指す",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PQ3ltTUJaUVlROWFkRXo5bUpUTUpHWUs4LXpYMjU5UDFoNDRkaUZNeUNHOFUxZ1I3SU1EUDBsVk9ZMU9XXzhFYTdXUGJZR0s4V1RXaUJPNTlpcDJ6T3c?oc=5",
+      "source": "沖縄タイムス社",
+      "published": "2026-12-22T19:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "提携",
+        "海外"
+      ],
+      "summary": "首里石鹸 海外展開へ提携 住友系ファンド 新規上場目指す 沖縄タイムス社",
+      "source_count": 1
+    },
+    {
+      "id": "79155a3617a44be9",
+      "title": "大豆相場、27年半ばまでに12ドル割れ 丸紅の宇野氏",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMemRGY3Exc2l2SFBCcXlKUE9IdHZnbU1Pc1Z6ZldTb1JLVk1GZTQtQ0g3cTRnR0gwSllWUV9EWEtPZ0VzREVGYV9JMWZyWm1qbWEyTkRxc0s2VzBmY1AxRmVCVU05RS01YTNxZg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T19:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "大豆相場、27年半ばまでに12ドル割れ 丸紅の宇野氏 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "366c0e3d87b1d235",
+      "title": "白湯とコーヒーから見る中国",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE13bGZXZ25GeWU2YmUzMVBMNXZhMGNJTnhDN2RST0ZETUw3aG1mdFR2dnFjcU1nT1Y2TzJ2d2ZIMWplY2pnX3B5NlhPTVpGQmJweVZfYk9td1lyNjh5NVFQdA?oc=5",
+      "source": "住友商事グローバルリサーチ",
+      "published": "2026-12-22T15:26:20+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "白湯とコーヒーから見る中国 住友商事グローバルリサーチ",
+      "source_count": 1
+    },
     {
       "id": "699bcd3400127913",
       "title": "資源加工のティバン、住商との鉱山事業で覚書",
@@ -197,6 +377,21 @@
       "source_count": 1
     },
     {
+      "id": "577eaafa39b3d8c3",
+      "title": "三井物産、不動産の管理作業10分の1に 独自AIツールを本格販売",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXcWIydnA3bWV4QlR0X1Z4LWxXcDI5VXZ4c3B0M3BBZTlfcnBDSkp5ZGlnZUEyTmpGTmFtQjVMdk01OFJsdTN5UXYyRlVpVVYyazl1Z2pvXzFnZGZwa3FRV0dmN2htSzU3NFl3Mg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T08:30:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "三井物産、不動産の管理作業10分の1に 独自AIツールを本格販売 日本経済新聞",
+      "source_count": 1
+    },
+    {
       "id": "2fbc9936f26ae6dd",
       "title": "「JERAと東芝株を売れ」株主の不満噴出でも中部電力が売却を拒否する理由・【27年の商社業界】三菱商事・三井物産が「純利益1兆円時代」へ突入・【独占】「来年はトヨタを抜く」鴻海の重鎮・黄清苑シャープ会長を直撃！",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wLUZlaGlUOU5rSzFhMGJVOWhEOEVxRkk2QTdVb3I2Rnptamt6U09UdmJTZUJRTXc1Vi1nOTI4bWxhbkQ5UTF1UmtTM3Y?oc=5",
@@ -246,6 +441,23 @@
       "source_count": 2
     },
     {
+      "id": "f96332f59c2a66ed",
+      "title": "住友金属鉱山、ニッケル製錬子会社を完全子会社化へ 三井物産子会社などから25％取得（ビジネス＋IT）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1uaGdnbXVIeDQ0WUhua1I0UE1wdVdmMzBEeC1ibDZnVEVpaGNYaHFBY3dqZ0huOGNMcjkyb0ZhWkJIM3dzb2s0OG9vNWotdlRGcW01eHRBak1HZHhhNXJHODk3S2NMbzg2YjFobG81TDlGMXZhcFU4MXc1a1ZFbDg?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T07:05:06+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "M&A",
+        "投資",
+        "資源"
+      ],
+      "summary": "住友金属鉱山、ニッケル製錬子会社を完全子会社化へ 三井物産子会社などから25％取得（ビジネス＋IT） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
       "id": "997d7d44bd681164",
       "title": "住友金属鉱山、ニッケル製錬子会社を完全子会社化へ 三井物産子会社などから25％取得 ｜Seizo Trend",
       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1CSENDS3RBdnRjRmhpSGlCdDRlbElZcXExODU5djd4NTdFSjQ2WWU2TzNYb3VaRTFpV1p6YS1mTUNZZl9UdmdXVk5QRUxRVFE?oc=5",
@@ -292,6 +504,22 @@
         "提携"
       ],
       "summary": "ＴＳＳが急伸、伊藤忠系企業とクラウド分野で戦略提携(ウエルスアドバイザー) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "049d3ec277c01b3c",
+      "title": "【速報】首里石鹸、住友商事系の事業投資会社と資本業務提携 国内外での出店拡大へ (沖縄タイムス)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR19GcXBFVFFhQXJpZWgtUy1YQkdxX2xHbEV0NUl3VjUxSXZtVEZOWXF2Wk1XZzNSbHZqdWE4YXdFWWdIVi1vWHE0SnZzbURpMzBTXzVSWG1yZ3BraWM0a3p4dFFwcHFfRkZYeFM0ZHZwM25KMGpvWXRkOUp5V0hVOTNPYTZ1dWl4WVJ5MUFB?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-22T06:41:17+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "提携"
+      ],
+      "summary": "【速報】首里石鹸、住友商事系の事業投資会社と資本業務提携 国内外での出店拡大へ (沖縄タイムス) Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -428,6 +656,21 @@
         "新規事業"
       ],
       "summary": "豊田通商、タイで再生アルミ合金の合弁事業に参入 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "ef91be234a762106",
+      "title": "丸紅(8002) 既存事業の磨き込み、成長投資の推進が業績拡大を牽引",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9GWDU2Z0txQV9RTnpPZm5vcHk2Wm9VY1pCYkI3OHBTdnVZc0YyeFJrVXcxaWJ5cHVtaVhhRTJpZHd6VTkyMmhZU2JFaGpHckRrWjNHVEJB?oc=5",
+      "source": "QUICK Money World",
+      "published": "2026-12-22T03:30:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "丸紅(8002) 既存事業の磨き込み、成長投資の推進が業績拡大を牽引 QUICK Money World",
       "source_count": 1
     },
     {
@@ -901,7 +1144,8 @@
         "itochu"
       ],
       "tags": [
-        "提携"
+        "提携",
+        "食料"
       ],
       "summary": "ファーマフーズ、伊藤忠商事、ロート製薬が資本業務提携しメディカルフード事業拡大へ Excite エキサイト",
       "source_count": 1
@@ -8622,236 +8866,6 @@
       ],
       "summary": "丸紅－東海東京が目標株価引き上げ 戦略事業や新規投資の収益貢献に期待 Moomoo",
       "source_count": 1
-    },
-    {
-      "id": "8c07e2fc9b6bd6e6",
-      "title": "長瀬産業－大和が目標株価引き上げ エレクトロニクスなどが業績に貢献",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YZ0p0ZjhnYktvSzJnUk4tcVhpQkJ0YVZ2RjZJQmlmYmFyc3pBOXItVEltdVNoNFBBNmlmb1kzU285RkQtZDdmV0d1MmlzcFhJLS1hUkttcFJSWHYxb1R3Nl9sX3Z5VGZDLWhGbF9nRm4?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-07T00:13:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [],
-      "summary": "長瀬産業－大和が目標株価引き上げ エレクトロニクスなどが業績に貢献 TradingView",
-      "source_count": 1
-    },
-    {
-      "id": "4f366f557f4b1c7a",
-      "title": "三菱商事－底堅い 米国で「ガチャ」100店 セガ・タカラトミーと新会社＝日経(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVjlwVk0tUUpkMEU5ZEppYWdyZUdXRGRPTkFJZXd0MVNZcndlV01YaXRwRTIwcXhNVE15Vk4tWFo0ZkRsR3lMLWYzVE1ySEJvaFB5Y21uS2pkd0lVQUluUTR6OFJCOFFJYWhETXpWVzh0ZjRQRlFQQkZfcjJXaHAzemxaME9sQjA?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-07T00:02:04+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "新規事業",
-        "海外"
-      ],
-      "summary": "三菱商事－底堅い 米国で「ガチャ」100店 セガ・タカラトミーと新会社＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f171a41cf2230891",
-      "title": "良品計画のイデー買収・欧米再生と三菱商事提携再設計の資本史",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ESDcyUVh5VTNVN2J5VHNmdEVmUjFlS21lRXdWeFJlWGVSM0w0OFE3R1RzTkJwZzFQX0lGS3pqOTBXcHJFcGxldTA3UEhlUHFvRnA0NXg2aDc4bnd4VDRnWENOYkVYY1p3bTRVYzhuRTE3Y3VBaDBoaDY5MDZ1bTA?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-07T00:00:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "M&A",
-        "提携"
-      ],
-      "summary": "良品計画のイデー買収・欧米再生と三菱商事提携再設計の資本史 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "d9696f85acaca231",
-      "title": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？（ねとらぼ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CRUpXYVRBSXpoNkNGMDFhUnQ3MW9PZTNuSXRGNU5tWEZmVmtaV1MzNXJlb00ybVYyMndxQk9ZTmdDb25Ca2JfMF9rbEtBZXdHR3NFTngtZURvd1RlU284QVF3d2lFR09aMDZwSUVpalRYLXVLYVlqZGltVjRaYTA?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-06T22:40:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？（ねとらぼ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "2c6dc440f10f4298",
-      "title": "【28卒の女子学生が選ぶ】「就職人気企業」ランキングTOP30！　第1位は「丸紅」【2026年最新調査結果】（1/6） | 就職・転職 ねとらぼリサーチ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA2a1BiSGFncjAwN3hDaXk4cXR5Ry1hOVREMWZyUFBhV2tJRnVjc1dndGZLazJDdFdMc2dIZm0xbncyWTl5clBoMFJ4N2Y4bzBUaEktd3hFbWc3dWYweGhSUWRPd9IBaEFVX3lxTE9lQ1hpSVlFS0Q3YVJYaFpvczJTSUdMWGdSTHNoMWpRVHIzSVZpUUU5MlViam9QUHNLQmRnTUlVX0R6Uk4zTkZVM1BQWnRjOEQzRy1DbVRiUTU4M2FuWm5SckxRYWJVYmVG?oc=5",
-      "source": "ねとらぼ",
-      "published": "2026-12-06T22:40:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "【28卒の女子学生が選ぶ】「就職人気企業」ランキングTOP30！ 第1位は「丸紅」【2026年最新調査結果】（1/6） | 就職・転職 ねとらぼリサーチ ねとらぼ",
-      "source_count": 1
-    },
-    {
-      "id": "720d25b250d60403",
-      "title": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？ | 就職・転職 ねとらぼリサーチ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UG1QaGkyeGRCMjgyakc5b1lyV2Z4VjRCMl9OY21BeGQwRWlFRWFHYmpreGhxUkM3MGpadlp4Q0NGWGwtZUNXZ3lxQmV3c0tXNmtLTE9hQXo1NGNiZ09pUk9tcGU0UQ?oc=5",
-      "source": "ねとらぼ",
-      "published": "2026-12-06T22:40:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【28卒の女子学生が選ぶ】「就職人気企業」ランキング！ 2位は「伊藤忠商事」、1位は？ | 就職・転職 ねとらぼリサーチ ねとらぼ",
-      "source_count": 1
-    },
-    {
-      "id": "7f5cb14636aa6af2",
-      "title": "【個人マネー争奪戦】三井物産とトヨタも動き出した…注目の「デジタル社債」新勢力図（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOXRpR1NhOVloczNudkQzWmVCRkNaZ1ZKQkZOZkdYaVI2QUZJdjV5eEJrVlFVNWh5ZFNMclluc01WamJJeXFtaVFqQ0hDcWVrY0g3QmFaVGQ3M19KUmZYclNya3k3LVhVYUpsU1Z3dHd2MkxaQVFHekEyWFRPTDlwbE5qTElxcDlu?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-06T22:33:27+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "【個人マネー争奪戦】三井物産とトヨタも動き出した…注目の「デジタル社債」新勢力図（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "087208bebcbe3034",
-      "title": "【個人マネー争奪戦】三井物産とトヨタも動き出した…注目の「デジタル社債」新勢力図 ｜FinTech Journal",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YQTc4aTRUZEZsQU5LRGdvWnpQdVRJOEJzeFFtUWlrcExtNG1EX2N1VEtKMF9WT21GN1RsSFZwaVdpelVXSHFiWm5LbWRHVTQ?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-06T22:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "【個人マネー争奪戦】三井物産とトヨタも動き出した…注目の「デジタル社債」新勢力図 ｜FinTech Journal ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "00af983dfad9d142",
-      "title": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9oSzY4TmprZ2ljT1pSdHhLN1BMdkMxYnV0dWNITFlCZktXMURTcWprVzh3aUFkVnJfVUpZZl9hdmpnVkNtVVMzNXItN2l4d0NwWnQtTnFvclZlTThiOEc0eDBWUzFCU3pDanFJdk9DbkxhbUQz?oc=5",
-      "source": "ITmedia",
-      "published": "2026-12-06T22:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "AIエージェントの全社展開とガバナンスをどう両立させる？ 伊藤忠が明かす安全な実装法 ITmedia",
-      "source_count": 1
-    },
-    {
-      "id": "2462c69ed9301a8c",
-      "title": "《2028年卒・業種別人気》金融は大和証券G、商社は伊藤忠、マスコミは博報堂が首位。ITはSky、外食はサイゼリヤがトップ",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50UUd5RjJfMTlrczRGQ25xeFlJY1cxNUwxeTNqWHJQdlcwTW45WmJmSFhFa2RhYlIwUjZZcHY4dEUxRUxqS1dsaTFGMVZjZTZXMWpkYXRUTVBlTkU?oc=5",
-      "source": "valuepress",
-      "published": "2026-12-06T22:00:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "《2028年卒・業種別人気》金融は大和証券G、商社は伊藤忠、マスコミは博報堂が首位。ITはSky、外食はサイゼリヤがトップ valuepress",
-      "source_count": 1
-    },
-    {
-      "id": "35cb7182b262450c",
-      "title": "トナミ運輸３連勝 バドＳ／Ｊリーグ 豊田通商に３―０ 奥ら大卒ルーキー躍動 ｜スポーツ｜富山のニュース｜富山新聞",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPaU9HeWJ2cnhxenhBUUxOaGpVOWpDWkpwNjAwWE9OaVl2dWxPS25qZEkzZTFmMW9jckUzdHZPUDBlaE11SkIyMlJDVl84cVF3ZF9pVnRIdw?oc=5",
-      "source": "北國新聞",
-      "published": "2026-12-06T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "トナミ運輸３連勝 バドＳ／Ｊリーグ 豊田通商に３―０ 奥ら大卒ルーキー躍動 ｜スポーツ｜富山のニュース｜富山新聞 北國新聞",
-      "source_count": 1
-    },
-    {
-      "id": "f9e9f83d024250dc",
-      "title": "トナミ運輸が開幕３連勝 高岡でバドＳ／Ｊリーグ、豊田通商に３－０",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mVlpmOHNMOWQ4TTNVY0NCMXBkOEhGc3F2RnZGUU9ZRlV5bUVxdUkwVmtzc0FHQUtSTWlvWWxhaUtJZEdNaGw5Tm5Mcw?oc=5",
-      "source": "北日本新聞webunプラス",
-      "published": "2026-12-06T20:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "トナミ運輸が開幕３連勝 高岡でバドＳ／Ｊリーグ、豊田通商に３－０ 北日本新聞webunプラス",
-      "source_count": 1
-    },
-    {
-      "id": "4bb370f26fcd9fa8",
-      "title": "プロ野球第16代コミッショナーに元三井物産社長の飯島彰己氏 7日正式就任",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3OXlkZVpZM1MyTExjSnZDcXhkYkxfa2JJMEJjNHBVUnpsdVBRV2I2d2FHeHBxdm4xcXVLdUZlMVBCTWZRcnl0SFpYWEozRlhQUU1pTnUyM09CbTBxQUp0RlhsMklMclpJNlNRSzExWlJnMl8yUXc?oc=5",
-      "source": "サンスポ",
-      "published": "2026-12-06T07:28:48+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "プロ野球第16代コミッショナーに元三井物産社長の飯島彰己氏 7日正式就任 サンスポ",
-      "source_count": 1
-    },
-    {
-      "id": "0635fae26d2e7e61",
-      "title": "広島市銀山町でホテル着工、丸紅都市開発など ブランド名は「未定」",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1XQVl4eGpfYUs1R0ltR3VrV0hOQkpYaGpFMmVvRXRsYzZYcjhjSmdRSXNvNzZ3aUZ3S1h1TE5nZzlmWFJFTzBYbHNBOFZITFFuUlNZajJiVDV1dw?oc=5",
-      "source": "中国新聞デジタル",
-      "published": "2026-12-06T04:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "DX",
-        "海外"
-      ],
-      "summary": "広島市銀山町でホテル着工、丸紅都市開発など ブランド名は「未定」 中国新聞デジタル",
-      "source_count": 2
-    },
-    {
-      "id": "0a16291472c63373",
-      "title": "沢井製薬と丸紅新電力、オフサイトPPAによる再エネ電力調達で契約締結 大阪・吹田の開発センターで使用電力の約12％をまかなう",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0xbHVPZHlfNU14elg2WTN6RHZ6MENzYm9xMmJ0Q2hPNmZiX1dPWC1hNVlxM1VuTFBSUk16OWpueG91N2tTeDI3QXRNTUNQdTVJbXRneHhLOFR2TjRWVnZoVENn?oc=5",
-      "source": "AMP[アンプ]",
-      "published": "2026-12-06T02:02:25+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "沢井製薬と丸紅新電力、オフサイトPPAによる再エネ電力調達で契約締結 大阪・吹田の開発センターで使用電力の約12％をまかなう AMP[アンプ]",
-      "source_count": 1
-    },
-    {
-      "id": "c7aca02706e9bc6a",
-      "title": "新NISAが始まった2024年1月から「三菱商事株100株」に投資。12月1日の中間配当で6回目、手取りは特定口座といくら違う？",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVldlMHB2RFZRTTk4MENJOENKdFFUWllBbk1wMkxLM2tkTkJMNTB5Uk5URDRncjVrcHVyall0V2plZ055Ukp6V3U2dlJ5Uk04bFpOYjhwZm5sQ3hKRTVMUmxfTEVYRkc1bHhpbXFoQndaWm9hMVNWSWZKb3h4NWE2ajN0NDA5N28?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-06T01:25:36+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [
-        "投資",
-        "株主還元"
-      ],
-      "summary": "新NISAが始まった2024年1月から「三菱商事株100株」に投資。12月1日の中間配当で6回目、手取りは特定口座といくら違う？ Yahoo!ファイナンス",
-      "source_count": 2
     }
   ]
 }
