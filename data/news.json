@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:48:49.691566+00:00",
+  "updated_at": "2026-12-24T16:56:36.577983+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,94 @@
   ],
   "articles": [
     {
+      "id": "3c8301f8c3976359",
+      "title": "豊田通商・今井社長「異能で50億人市場掘る」 インド・アフリカ軸の第三極に商機",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XT0hxdkZzUm9xaDVsSkpPbE5xRFdIZlFJN0JRM0RneThsSDBvTEVfYXpBMmpjTEs3NWpjUGhaZHczUnZOeTJWekRCRkwwSkZkdTJqOVhzQkJSdTI5aURkeHJn?oc=5",
+      "source": "日経ビジネス電子版",
+      "published": "2026-12-24T15:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "人事",
+        "海外"
+      ],
+      "summary": "豊田通商・今井社長「異能で50億人市場掘る」 インド・アフリカ軸の第三極に商機 日経ビジネス電子版",
+      "source_count": 1
+    },
+    {
+      "id": "da97e8fff1cd66d6",
+      "title": "ベンチャー・グローバルと丸紅、20年間のLNG売買契約を発表",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mOVE1VTYyZjVyWURZM1FjdjZ1b2hYa1pQU2lnUjg3YTNibzVseXBEbVhtNTBFejJiaUdGN1RhRE5RRXk0SGMya3ppX0NhQ05HUmVmVDVoa19tVm80VjcwTmhDTVhEeW8?oc=5",
+      "source": "Business Wire",
+      "published": "2026-12-24T14:30:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "資源"
+      ],
+      "summary": "ベンチャー・グローバルと丸紅、20年間のLNG売買契約を発表 Business Wire",
+      "source_count": 1
+    },
+    {
+      "id": "94f838be12de0409",
+      "title": "ベンチャー・グローバル、丸紅と20年間のLNG供給契約 9日間で3件目のアジア買い手",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrbWlWbThTYUxWLTBDcmIwMWpLTFlsbERmUnAzLXg1X283Q2YtazhMVkF4SGFKWUtiREk4ajJHd2ZxakRpUDFtWHpoRk82ZUoxWEhrX3Q2dThwekFCWTN0aEQ3UUZTSGhRRG9jVGlOTHpRQnpK?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-24T11:35:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "海外",
+        "資源"
+      ],
+      "summary": "ベンチャー・グローバル、丸紅と20年間のLNG供給契約 9日間で3件目のアジア買い手 BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "ed70cfa2fb49f251",
+      "title": "豊田通商、アンゴラに自動車整備人材の育成拠点",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUbzY4a0d1dUJwemtmbElPVUZOOE1GRzhmZG45aDBqM3VHS19CQmRpTWswLXc3all5ZEk2UEhBMl8wdkV6VnZyU0dn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-24T09:43:08+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商、アンゴラに自動車整備人材の育成拠点 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "746ef98516912c16",
+      "title": "九電、米産LNGを年50万トン調達 丸紅経由で20年契約、調達先多様化へ",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1UM0xLZEhLMlpYZzZNOEJPeFk1NGpWbVVwdFItUjVCT0doMHUtZFhKd1JwdFhJUVFBcXk2NEFBVFdoRjNsUDRROF9SZ2plVGtQSjI2UDlCVWsyV2VWVFJ2RnEyazV1SVZuX3JZTF9EcTdKcExx?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-24T09:25:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "資源"
+      ],
+      "summary": "九電、米産LNGを年50万トン調達 丸紅経由で20年契約、調達先多様化へ BigGo ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "187702278412acaf",
+      "title": "ドクター・中松インタビュー（第3回）帝国海軍、東大、三井物産",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDhMRDFacXp0VFM0TjZWSk9TMHdqaE1BdUZsazBvWHBlbnJJZDVqTWUyVV83U0ZRalcwcXFLSlBNS0JwS3VNTk4wV2Rvcjl0MUx6RWxHMFNVRS1JbGNaZXpRTVhSbVlfUC1xZUlPTG43QWpmTTBnajRrb0RVQ1UzUGR1bUV2aVVQOWZNZmZXOGR3MFhUbW9WV2pqalduOVZNRVJIYThsR0pCQjVwRXBXRlNJVW9hcURvRDNxSzAwMkZfbGpzRUFr0gF3QVVfeXFMTXlIWTgwd3Z1WGcycGZSYWNVLTZpWm1KWmdkT1BMMHVjNzRTaURDdllUTDlrVnE0Y19IS01ycjgxTGJ4LXdKMWpkWUUtT0FlM3lBTDU4UlRLdnVkYnRVdUYtS2l3MmJ0dnNhWlcwYlh5aHIwSTNrRmM?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-24T09:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "ドクター・中松インタビュー（第3回）帝国海軍、東大、三井物産 ｄメニューニュース",
+      "source_count": 2
+    },
+    {
       "id": "75c0962785a16434",
       "title": "住友商事と双日、オーストラリアからLNGを初出荷 東京ガスなどへ",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1fWlhqTEY5WG03ZkZWS1lIeE1ETXNjS1h2akZDX3NzbVBIV2hQTWp5RGxWUW1tSjh6TXFfOVRYUTI2VXNqRVRwbUlNNDVPX09FQWlkMmhIM1VEbUdSVEVzdHFqMnJsWXlsSUhLbQ?oc=5",
@@ -150,6 +238,21 @@
       "source_count": 1
     },
     {
+      "id": "9102690e871305fc",
+      "title": "ファーマフーズ、マリン・プロフーズ、伊藤忠商事、ロート製薬の4社の強みを集結。新たなメディカルフード市場の創造へ向け戦略的パートナーシップを締結 (2026年12月24日掲載)",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfZWhiMXluelFCaXBxQS1fY0pjUTdQZHZtRi00cHRQTWZlMTcxYWJVaEV0M2FQWjJTMHR2RmxoWHNSTXl3TTRtQlg3YkVzaDhqTjFsOUlFenVfQ0FDWmtrbHJR?oc=5",
+      "source": "ライブドアニュース",
+      "published": "2026-12-24T07:05:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "ファーマフーズ、マリン・プロフーズ、伊藤忠商事、ロート製薬の4社の強みを集結。新たなメディカルフード市場の創造へ向け戦略的パートナーシップを締結 (2026年12月24日掲載) ライブドアニュース",
+      "source_count": 1
+    },
+    {
       "id": "96312857da006ac9",
       "title": "28年卒、理系はソニーが首位獲得、文系は伊藤忠商事がトップ=文化放送キャリアパートナーズ調べ",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBmVVlXSklTSlQxQ3pjLWdTTUllVzJqOWEyQnRnYzNRMGw4N0xUenlDeDFXc3NJMUpSa2wyZG1FV2hYbzVEMFF3dUtsMmozUm05UThsRTE2QTY5R2c?oc=5",
@@ -191,7 +294,7 @@
       ],
       "tags": [],
       "summary": "三菱商事都市開発と奥村組、JR平野駅前「マチノマ平野」の全13テナントを決定 au Webポータル",
-      "source_count": 2
+      "source_count": 3
     },
     {
       "id": "2fe0d5a42c4393e3",
@@ -8750,110 +8853,6 @@
         "M&A"
       ],
       "summary": "丸紅、米美容雑貨ブランド・キッチを1000億円超で買収 消費分野を強化 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "0a17a3bf045d111b",
-      "title": "【男子 ハイライト】トナミ運輸 vs. 豊田通商｜バドミントン S/Jリーグ 2026-27 高岡大会（12月6日）",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rSm9rd21HLWpESUxfUEdONk5Uc3Q1a2tCU3dIUVg1ams2TWpLUEhoREI1WUE4cnZ6QmdYeUg2YnJBZmliWUpSWFZveHRNN2dvbEo4RC1uZUwteG52?oc=5",
-      "source": "スポーツナビ",
-      "published": "2026-12-08T02:05:38+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【男子 ハイライト】トナミ運輸 vs. 豊田通商｜バドミントン S/Jリーグ 2026-27 高岡大会（12月6日） スポーツナビ",
-      "source_count": 1
-    },
-    {
-      "id": "5bdf0a7628319088",
-      "title": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iYm1SLW9hTHBla3VfVzk2cUtwTUR1aS1zTU1zdnROTTlDa00tUWxuaDR2YkZYUElISk5Ub2h6WXdsWjRuOElvdzEtUlZjOEpwdWJNRFhSWGJEVDZNS3lz?oc=5",
-      "source": "千葉テレビ放送",
-      "published": "2026-12-08T02:02:42+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入 千葉テレビ放送",
-      "source_count": 3
-    },
-    {
-      "id": "a3382439792f8270",
-      "title": "三井物産グローバルロジスティクス、AI経営管理システム「kpiee」を導入",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96aml6TWFOWU9ZbDRSRFVCNHl0eEF0RlM0eGJVcG1MVmd1bFplQjM3VkpLR1JNcy1pUTZkVmROcnFyeldfV2JpYzdHWGc5dzFwbEhDWEhjYmNkaVJDRFBQamIzcTY0STItQXc?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-08T01:00:02+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産グローバルロジスティクス、AI経営管理システム「kpiee」を導入 PR TIMES",
-      "source_count": 2
-    },
-    {
-      "id": "9ac50179b5efc805",
-      "title": "豊田通商、独ハイアイロンに出資、ナミビアで水素還元鉄の商業生産を支援",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE55aThvWEJ6OVJxa01IOUdhSkFDSGl1UnRGcTdGeUFJbnROU3Q2Q055c2NjTDN3eXRfV1I1SnZTUnctTm1sZW9VU3FBeEpINXBYTGRIQQ?oc=5",
-      "source": "https://kabu-ir.com/",
-      "published": "2026-12-07T23:52:24+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "豊田通商、独ハイアイロンに出資、ナミビアで水素還元鉄の商業生産を支援 https://kabu-ir.com/",
-      "source_count": 1
-    },
-    {
-      "id": "e52a569e52928d3e",
-      "title": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQUlFcURYOFNsMmVhTjZSZ3FtZ3BZVGxzZ2pKcU1lMkdNbW5tdU1SMkVCc0psNS1tRXo4aTlRNnkzNVQ3M2pVazNtcVEwUHJ3eVhwYi1lWnh0bGZJUWgxNTA2Z0ozaE5SS2J5NWV4bW1YbjNa?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-12-07T22:36:00+00:00",
-      "company_ids": [
-        "mitsubishi",
-        "mitsui"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "かどや製油TOBで三菱商事、三井物産が対抗陣営に賛同－争奪戦本格化 TBS NEWS DIG",
-      "source_count": 2
-    },
-    {
-      "id": "f11758ad0ec91a3e",
-      "title": "元三井物産社長・飯島彰己氏、プロ野球の第16代コミッショナーに正式就任 「野球に関わる全ての人が喜びや幸せを感じられるよう」（サンケイスポーツ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9taGNxSllCTnM3MGxZZDRrcmxlLWFfcmdUbFdmVnhsNDcxN1o5bjVIZkJZMi1iNEZic3NMdjlWSUZiZDU4ekVyMkdiRk1YQVRoS1QzSXNiMkdkaWFMaDZyX1hVQnNhYm9TLS1LTTZHX2ZRYWZkeFBJM0hxT1lsMm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T21:11:06+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "元三井物産社長・飯島彰己氏、プロ野球の第16代コミッショナーに正式就任 「野球に関わる全ての人が喜びや幸せを感じられるよう」（サンケイスポーツ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "5b20aaaf83e70985",
-      "title": "東京建物 三井物産ロジ・パートナーズの株式取得",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lT3Z4YVI3MGhUd2NOR2VYU0FBZlBGOUtLNUdkbVdIZlkwOU53azhtaTZTRXVBX2RhWmVMc2EwLTFubWFJa3dybEtPM0dOQjdWQ19ZSnpKNUZEeXlSWV9R?oc=5",
-      "source": "カーゴニュースオンライン",
-      "published": "2026-12-07T21:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "東京建物 三井物産ロジ・パートナーズの株式取得 カーゴニュースオンライン",
       "source_count": 1
     }
   ]
