@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T16:57:37.106112+00:00",
+  "updated_at": "2026-12-24T02:11:25.606144+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,51 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "db90ea020f0b1967",
+      "title": "兼松･宮部社長が語るIDAJ500億円買収の狙い､商社の強み生かしICT事業起点に｢ソリューションプロバイダー｣へ進化",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nNDdXVlM2TFkwYlpHLWxMV3RWb3V0dlMtTlFzbnF3bXpiZGduNG1lczhFNXUtQlRJc0IycUlwWkNaanZYSXpseFhHTV8yTlE4YkpFMVpTTlVBem5ZV2dz?oc=5",
+      "source": "東洋経済オンライン",
+      "published": "2026-12-23T21:00:00+00:00",
+      "company_ids": [
+        "kanematsu"
+      ],
+      "tags": [
+        "M&A",
+        "人事"
+      ],
+      "summary": "兼松･宮部社長が語るIDAJ500億円買収の狙い､商社の強み生かしICT事業起点に｢ソリューションプロバイダー｣へ進化 東洋経済オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "9c6ee04a9a532634",
+      "title": "丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由、“過去最高益”の裏で広がる北米事業の暗雲",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GLWdfT1h1Tm90NU5nM195eTZ1SXFRTmFVZUZRbUhBemd0RlB4UHFoeEVENHFYd2hqXzAzZjMtWHlSTk94T0VucjU0MHE?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-23T19:45:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "人事",
+        "業績予想"
+      ],
+      "summary": "丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由、“過去最高益”の裏で広がる北米事業の暗雲 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "09076ddb694ba750",
+      "title": "【タイ】豊田通商、タイで従業員の疾病予防を推進［医薬］",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MbzJHUC1fOWd3c0ZOUU5NWmZwZUVZWkNxS1B6N2Y3YzQtN1dnSUJNNU9xeDdQbThVdEZRa2Vjb0U5S3NGckdrWUN4Zk5QNTJDT2ZCOGRDZEkyTHZxVkRGMzhwOUQ4RTNNdkllczBR?oc=5",
+      "source": "au Webポータル",
+      "published": "2026-12-23T16:59:08+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "【タイ】豊田通商、タイで従業員の疾病予防を推進［医薬］ au Webポータル",
+      "source_count": 1
+    },
     {
       "id": "266543794b03eef7",
       "title": "豊田通商、タイで従業員の疾病予防を推進",
@@ -358,6 +403,21 @@
       "source_count": 1
     },
     {
+      "id": "6f2b395b3d0ccb3b",
+      "title": "【売買】神田司町のビルを取得、住友商事",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5anVrbEZqLVFuaFVMR185c1dpcXk1LVZUdDdmR3lteE8xQkVmNEI4bldna0dtZE96RmV6SG1tV09UMDRheTNERHZqLU1uN3ptZktDZi1wQ1M2X2U5MkJKbC13?oc=5",
+      "source": "日経不動産マーケット情報",
+      "published": "2026-12-23T01:58:35+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "【売買】神田司町のビルを取得、住友商事 日経不動産マーケット情報",
+      "source_count": 1
+    },
+    {
       "id": "a320e0794391177d",
       "title": "総合商社の化学品戦略特集 双日、トレードと投資を一体推進",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCNlpKQi13Y0VnSEV1R0VGUjFSWF80VnZQeWZUN2hvbkRmOF9DdGs0VzF4S1hvaFNmZHBaYjF2NjNiekpOMmtuTHFPcklyR0E0Wi00?oc=5",
@@ -580,6 +640,22 @@
       ],
       "tags": [],
       "summary": "点描／住商、九州で蓄電所拡大 再生エネ出力制御対応 日刊工業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "0cdecba7df8eb4d7",
+      "title": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣ - 日経GX",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBJTmNsa1BrWUU4aWVpS1ZaQ3lTb3lFLU1TbS12alVObWU3bkdWcTFoMEVGeXRSeEVwcEFVOTlVMThLMGdDOWw3eHNWMTg3ZGRqazh4Zll6cjhPWC1mY2hfUUszaXhuckVLajV0Qml4RE9SMzF2ay1B?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-22T20:00:00+00:00",
+      "company_ids": [
+        "marubeni",
+        "mitsubishi"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "三菱商事連合が撤退の秋田沖 丸紅｢風車稼働､想定以上｣ - 日経GX 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8209,6 +8285,19 @@
       "source_count": 1
     },
     {
+      "id": "3dac26f4ede27371",
+      "title": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました | JFE商事株式会社のプレスリリース",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1maXIxZWJCZG8yc29XeHFOTG5wZ1RWUzNZV2VTZXRuSXZSdWF2TlZTcGZNQWRtSGxWTGtyM0dIdkpsbGQzVGdPczNJcHlwczVlSm1lTVNVWEY4QXp2WS1hRnoxMTd3ZGR5WkhR?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-08T08:00:00+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [],
+      "summary": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました | JFE商事株式会社のプレスリリース PR TIMES",
+      "source_count": 1
+    },
+    {
       "id": "84b95db2d428bcc9",
       "title": "パプアニューギニア・Papua LNGプロジェクトからのLNG引取契約締結について",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9obm1wUC1BMzZTX25JLTZRcW1kRjROXzBSNzB6VVNZOGxXTkRSVDIzcjVJVU1iVWpRSjdkX1kzalE2Qkx6TkcxLXFUalRDRVhjZ1pyZFk0QjJmQlNmN3ItQkM4c0NSWFU?oc=5",
@@ -8774,97 +8863,6 @@
       ],
       "tags": [],
       "summary": "豊田通商、ナミビアで低炭素鉄の供給網構築 LOGISTICS TODAY",
-      "source_count": 1
-    },
-    {
-      "id": "f086d605276a1266",
-      "title": "プロ野球飯島彰己新コミッショナー就任会見 元三井物産社長「経営の経験、国際的知見を生かして貢献」（スポニチアネックス）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lNjhBYy1XLUg5ZVp6TFpSNDdad2RxSmJPWDd4LUl1YmI0WjkzekRsUGVsd1Btd0p2Z3Vwc0tlUnppLTFhZ29oOEhIYWVfOFRRb0lyVHg5MmV0YVFCNjZpSlNvaUZkd3dTOVZKUy1GY09RdVVMeEVGdWhnbGJJc0k?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T08:32:30+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "プロ野球飯島彰己新コミッショナー就任会見 元三井物産社長「経営の経験、国際的知見を生かして貢献」（スポニチアネックス） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "13dc28130e1b128c",
-      "title": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任（スポーツ報知）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5qTjdsUGlCcUl0SlJEZ09Meng2Yl9pZzRWOUVhMVVod1otLUtTbnYzajRiNjQwVGd2bFlpQ1YtRXZTZkFnd1FjYUJKWi1LLU5ZOGlDZVpyQzZXeXlEYXRSeHlnRzlQNGRYcllxbHFwdnhnOElfQXBKT29NVXZTUEE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-07T08:20:37+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任（スポーツ報知） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "1e76efd2242b71a3",
-      "title": "プロ野球飯島彰己新コミッショナー就任会見 元三井物産社長「経営の経験、国際的知見を生かして貢献」",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNFIyS1pmd25ORDdEdnEwMG9uTkE5VVQ3T1JyUVpRT094b1hPUFVJdXRwOTh5cF9OYWVnZm5XTDVCblVxeXQwWjZxY050UGdsXzNVNV91ZGdqQXlqMkk1M0ZYeGdlTlpEb1hYT3E3WWdTVEV3UWpjVkVUOTZMOERfemVndUNpRVZuOEhiQVd2MA?oc=5",
-      "source": "スポニチ Sponichi Annex",
-      "published": "2026-12-07T08:20:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "プロ野球飯島彰己新コミッショナー就任会見 元三井物産社長「経営の経験、国際的知見を生かして貢献」 スポニチ Sponichi Annex",
-      "source_count": 1
-    },
-    {
-      "id": "e4155a57ee0a5123",
-      "title": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見 三井物産社長、経団連副会長などを歴任 経済界からの就任は３代連続",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SZFlJRXZoRjUyVGtERllEYU1LVWY2dTNyNHRkYVZhWWp0VTVoajVhbTctU2VScW9YdDlsazFRODM4RDEwNGE1aFQ0Yi1lbHJVb0xscE5UeTNvRTJ2MmplZ2Fn?oc=5",
-      "source": "スポーツ報知",
-      "published": "2026-12-07T08:20:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見 三井物産社長、経団連副会長などを歴任 経済界からの就任は３代連続 スポーツ報知",
-      "source_count": 1
-    },
-    {
-      "id": "12f69c6ab752cbcd",
-      "title": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EZFRJb0RFaVd5eEs2TXBoWHI0WVlqemUwOGNIQ0FGcHBxVVFxT2hkRER0WGpXa1BZdWU1eVVGbUJnUHAtbGVhQmhBa2t5OVRMcE5DM2I1RFhBWFFZbDdVbmU0bm1OZDJsNGJtNzBUY9IBdEFVX3lxTFBFY1VvWTdlMnctekszYy1xN2prLWhwWHc5d0c0VzBxdTh4Q3pJdjJsTzRYYUsyRllRYnFMLVF0Y3RBMHdzT1c3NEpRZEQ2T1ZTTmpURDd4Nzl3ZTlJUXZuUUZ5bnlNSmVHZ2VuRjBOY1lCajFq?oc=5",
-      "source": "Infoseek",
-      "published": "2026-12-07T08:20:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【ＮＰＢ】飯島彰己新コミッショナーが就任会見「幼い頃から野球に親しみ…野球は私にとって、人生の大切な宝物」三井物産社長、経団連副会長などを歴任 Infoseek",
-      "source_count": 2
-    },
-    {
-      "id": "a2051ecd05fc4f16",
-      "title": "豊田通商、ナミビアで水素還元鉄の供給網構築 ドイツのハイアイロンに出資",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iak1HeV9RSkpSQ0dGczFzV0tWRUphNW5MeGhNd2pVNEdSUzE5eEpHNkh1QWhBMGJpa2RQYWhjeXJvZDVkbDZsZGk4NVdUaUdJdDB6NHJJZXhsTGNzY1pYeTNGVmROcmpjcTJMZQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-07T08:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "脱炭素"
-      ],
-      "summary": "豊田通商、ナミビアで水素還元鉄の供給網構築 ドイツのハイアイロンに出資 日本経済新聞",
       "source_count": 1
     }
   ]
