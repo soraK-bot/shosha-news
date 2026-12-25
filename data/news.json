@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:51:35.971017+00:00",
+  "updated_at": "2026-12-25T16:57:04.591356+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,21 @@
   ],
   "articles": [
     {
+      "id": "8fda26a8e01c9219",
+      "title": "NE＜441A＞、三井物産＜8031＞からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB6YVJtMlo2NE02SUVWSzhlZ1p0emN0VnkxMWF5ZmlMVzVVeWZjMVcyYnYzQkhmX1NueS1jLUxhYUNZWkZ3Z19IVFFkaF9QMjE0bGdXUV9xdXBwNTVEM08w?oc=5",
+      "source": "千葉テレビ放送株式会社",
+      "published": "2026-12-25T13:36:14+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "NE＜441A＞、三井物産＜8031＞からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得 千葉テレビ放送株式会社",
+      "source_count": 2
+    },
+    {
       "id": "142bba2bc08b6586",
       "title": "系統用蓄電所はなぜ異業種の連合で進むのか――伊藤忠商事らの福岡県筑前町プロジェクトを読み解くウェビナーを開催",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92MDBSUFlCYjV2UmpuS09yWDRDak1nX3JrZnlLZG5heHl5S3B0MWdBeEF1NXJqSkU1SGdoT0ZZRnp6NEFyMGFHSGdCTkxoeUxuYmQycG1HR2prd0ROSHc4cjdvZnEyc2RIMXlnQWpDOUtkYjVRZmxNN2ZTUQ?oc=5",
@@ -131,6 +146,22 @@
       ],
       "tags": [],
       "summary": "【U15(U14)】12/25(金)開幕!!「豊田通商カップ ルーキーズ 2026」出場について シーホース三河",
+      "source_count": 1
+    },
+    {
+      "id": "13f1f6745cc1abe3",
+      "title": "長瀬産業[8012]：自社株投資会を通じた株式付与としての自己株式処分に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oT3NyZVR0OGVZRmdUdFMzc005eG5xYnV5M1pHU29qb21PaVJYRDRveTVURmtSVVZkSkpKRERNRXlma1VRYWp0ZXN3LVh0OGpzVmpqMHFIQXZXencyeVRQLUFlU2NDWl93Y0E?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-25T07:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "投資",
+        "株主還元"
+      ],
+      "summary": "長瀬産業[8012]：自社株投資会を通じた株式付与としての自己株式処分に関するお知らせ 2026年12月25日(適時開示) ：日経会社情報DIGITAL 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8824,34 +8855,6 @@
         "DX"
       ],
       "summary": "伊藤忠商事、伊藤忠ファッションシステム 「しまじろうストア」の全国展開を開始 繊研新聞",
-      "source_count": 1
-    },
-    {
-      "id": "a9e882af8266f993",
-      "title": "NPB第16代コミッショナーに飯島彰己氏 三井物産元社長、理事会で正式決定（まるスポ）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jcGV4ZDJxbFA2djBobms1OF9NeTdEOWpwRXdnSjJlNHBTQlp6M1Q5VkxKNlg2Q0g1LXpwV1dWbjRwZGVDbjl6cGFJVlp5NmIyWmFJTEVEUzNKX1B6SzFxRnFVa25KcURQaHNpaXFpb1o3WWxJLVYzeGNPSnozcGM?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T08:00:57+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "NPB第16代コミッショナーに飯島彰己氏 三井物産元社長、理事会で正式決定（まるスポ） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3dac26f4ede27371",
-      "title": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました | JFE商事株式会社のプレスリリース",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1maXIxZWJCZG8yc29XeHFOTG5wZ1RWUzNZV2VTZXRuSXZSdWF2TlZTcGZNQWRtSGxWTGtyM0dIdkpsbGQzVGdPczNJcHlwczVlSm1lTVNVWEY4QXp2WS1hRnoxMTd3ZGR5WkhR?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-08T08:00:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました | JFE商事株式会社のプレスリリース PR TIMES",
       "source_count": 1
     }
   ]
