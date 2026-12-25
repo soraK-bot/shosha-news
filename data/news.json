@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:56:36.577983+00:00",
+  "updated_at": "2026-12-25T02:06:50.931559+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,158 @@
   ],
   "articles": [
     {
+      "id": "7cb747d23e25775c",
+      "title": "Apple Podcast 年間特集「Best of 2026」に、丸紅株式会社ポッドキャスト「THE INSIGHT ～分析 世界の力学～」が選出",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wb1U4ZHZrT21KeThITndiQzIwSk4yZUg3bVJ5Uy0zWmFyZzkza01BNUV0TE5ycDNta2p0M2pac0Q4aHRKUVI5MkRJTnFVeEVFaWxhYVNFTk1Cb2Uta2dfVDBvTEVaMEhzakVsSDBBbU85OTY1VGJJYlNqOA?oc=5",
+      "source": "ニコニコニュース",
+      "published": "2026-12-25T01:45:22+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "Apple Podcast 年間特集「Best of 2026」に、丸紅株式会社ポッドキャスト「THE INSIGHT ～分析 世界の力学～」が選出 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "d82c35ab4cea247c",
+      "title": "住友商事株を新NISAで2024年1月に100株、31万円台が66万円台の「ダブルバガー」に。4分割で400株、配当は6回で4万3050円",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oc1gwV2dfV2NoRWg4ZDJCc2pzRHY3MER1b0F6NUljVG5mQzhlTm9jQWhHdUkzUlIxeVh5NWQ1UWlTeEtxdTl2aEFGbFo?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-24T23:10:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "住友商事株を新NISAで2024年1月に100株、31万円台が66万円台の「ダブルバガー」に。4分割で400株、配当は6回で4万3050円 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "54549bd4054c1680",
+      "title": "伊藤忠商事株を新NISAで2024年1月に100株、約3年後の評価額は買付代金の2倍「ダブルバガー」に。配当は6回で6万円",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9FWnVwWFNrTWJadUNIZkdZQUQxdnpHVHB1VDRmcGVtNUJnWGJESWhzNVNTY010SXNxbzc2aEN4X0d2MG0zTTlnU2JJT0w?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-24T20:50:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "伊藤忠商事株を新NISAで2024年1月に100株、約3年後の評価額は買付代金の2倍「ダブルバガー」に。配当は6回で6万円 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "97419c40c395ac6a",
+      "title": "長瀬産業、先端用封止材で先行 液・シート続々採用",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WMFp1ekVRMjRmMVM1NWZOUFZLMGkxZ0tIWHdSbGNqaHI5NDNvamZnNHlJQUYtRnhYVi1qSW01WElCLUJEdXBvWTlDamRteTVSQ0RB?oc=5",
+      "source": "化学工業日報 電子版",
+      "published": "2026-12-24T20:03:04+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "長瀬産業、先端用封止材で先行 液・シート続々採用 化学工業日報 電子版",
+      "source_count": 1
+    },
+    {
+      "id": "ea81e209f50b2347",
+      "title": "商社の経営戦略 ＡＩ時代を迎えて／住友商事グローバルメタルズ 福島浩史社長／成長分野に積極投資／米で薄板加工・鉄道関連注力",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSSHBrTVNnY01JOGVjeGRjdDNvR1JTR2g5aUtWZi1MUUYweE14NHJlQ2ZCS0hOUkpRNkpGLVJRZzAzZ0VXVDdLWVRMRUc5UFh0Mm9ibndTTFpBVnJtODBGR3dTUQ?oc=5",
+      "source": "WEB産業新聞",
+      "published": "2026-12-24T20:00:08+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事",
+        "投資"
+      ],
+      "summary": "商社の経営戦略 ＡＩ時代を迎えて／住友商事グローバルメタルズ 福島浩史社長／成長分野に積極投資／米で薄板加工・鉄道関連注力 WEB産業新聞",
+      "source_count": 1
+    },
+    {
+      "id": "94d416b6eb03d11b",
+      "title": "三井物産新社長、本命「金属資源」選ばれず 脱・権益依存が鮮明に",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtOVJTMS1ZUzYzcFlFSTVlY2hLWjlsczB3bld6R1lwVlBFa2VFTlZhTUpaWlRmS0hyeldlUjJDc2hWanVSc0RETWlUZUQxUEtNMDVJOTY0bzFnOTNQeUVuV29BS0NLVGRaeW5VTQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事",
+        "投資",
+        "資源"
+      ],
+      "summary": "三井物産新社長、本命「金属資源」選ばれず 脱・権益依存が鮮明に 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "1498db1e63dea3cb",
+      "title": "住友商事・鉄鋼グループ／チェコ合弁のサービスセンター増強／鋼板加工能力、年間２０万トン強へ引き上げ",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE84cFFDRXJ2SzlXcThOb0xtTGs5M0hXOFYyR01ocjhGTlVJUkdNSE5qT1pJSGhtbmxRUXFJMk11VnFpQjhEeFNJQjRJSUU3MHZZNGVVaUxUUTlubnFCREE?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "住友商事・鉄鋼グループ／チェコ合弁のサービスセンター増強／鋼板加工能力、年間２０万トン強へ引き上げ 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
+      "id": "86a20e28bb606857",
+      "title": "豊田通商、タイで自動車向け再生アルミ合金を生産 中国企業と合弁 2027年10月から新工場が稼働",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03NUxac0MxNjZ6S3VzamRXSS1WcGZFUzZib3ZIRVRHQnlGSW1aRnB2NmJqSVhhWGpBMGt6R3BJNXRoTXF2RU14T2FlMXVoM1lVWXc?oc=5",
+      "source": "日刊自動車新聞",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "海外"
+      ],
+      "summary": "豊田通商、タイで自動車向け再生アルミ合金を生産 中国企業と合弁 2027年10月から新工場が稼働 日刊自動車新聞",
+      "source_count": 1
+    },
+    {
+      "id": "cde478379adf4b3e",
+      "title": "アンゴラに教育施設 豊田通商 自動車工学や整備技術",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBEZEE4ME1sbkVibGRUSktsOGJ4N3h3bGVKOVk1YmdDdVpSV2RHOGFkYms3MWNtWFJpaUxOODR1SzdkWVQ5ZEM3bmpyeWsxNEZ4Rkg4R2hvTkVTNEZMQktrWWtYeC1IRWdqaVo2UEFMSGllRkU?oc=5",
+      "source": "www.chukei-news.co.jp",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "アンゴラに教育施設 豊田通商 自動車工学や整備技術 www.chukei-news.co.jp",
+      "source_count": 1
+    },
+    {
+      "id": "711845cbf34db255",
+      "title": "メタルワン副社長に中本氏／渡邉社長、尾藤副社長そろって退任",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE93c0pyNXNNNDhPa2FkY3NtU2dLV2RFbmtmMk5mcXNYVlpSd3B0YUVfWDlCM1N1elhIWHdqbUlLX2RnRkdrenFmRXBjNVZzNlJEdXB5V2dYT05QUFhjWlE?oc=5",
+      "source": "日刊鉄鋼新聞 Japan Metal Daily",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "metalone"
+      ],
+      "tags": [
+        "DX",
+        "人事"
+      ],
+      "summary": "メタルワン副社長に中本氏／渡邉社長、尾藤副社長そろって退任 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
       "id": "3c8301f8c3976359",
       "title": "豊田通商・今井社長「異能で50億人市場掘る」 インド・アフリカ軸の第三極に商機",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XT0hxdkZzUm9xaDVsSkpPbE5xRFdIZlFJN0JRM0RneThsSDBvTEVfYXpBMmpjTEs3NWpjUGhaZHczUnZOeTJWekRCRkwwSkZkdTJqOVhzQkJSdTI5aURkeHJn?oc=5",
@@ -150,6 +302,19 @@
       ],
       "tags": [],
       "summary": "豊田通商、アンゴラに自動車整備人材の育成拠点 LOGISTICS TODAY",
+      "source_count": 1
+    },
+    {
+      "id": "ca88ea7a6c029d8f",
+      "title": "三菱商事ロジ、海上シフトで国交省認定",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBXbzI4MXR6bDZFUkFvdkJ2QVBnTWRTTDJVODNrWUZneWNzNHE3TE93Y2puejBTMkdvSjMydzA5bXVHQzJuWExPNWtn?oc=5",
+      "source": "LOGISTICS TODAY",
+      "published": "2026-12-24T09:43:07+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事ロジ、海上シフトで国交省認定 LOGISTICS TODAY",
       "source_count": 1
     },
     {
@@ -235,7 +400,7 @@
         "提携"
       ],
       "summary": "ファーマフーズ、マリン・プロフーズ、伊藤忠商事、ロート製薬の4社の強みを集結。新たなメディカルフード市場の創造へ向け戦略的パートナーシップを締結 Infoseek",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "9102690e871305fc",
@@ -1796,6 +1961,22 @@
       "source_count": 2
     },
     {
+      "id": "d42d56190e893ef0",
+      "title": "【営業利益20.3%増】伊藤忠商事を支えた\"稼ぎ頭\"はエネルギー・化学品と金属の資源2事業",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ORUxIUWE4TXhwaVdBbl9ZM295RXFXNHFxX0hZR3RXTnlHZW5DNVJkWVJwYk9HSUlqY2tPOXc2RnRhLVVYUmlLMU91NG85YW9RMy1TMUYwRGJYZw?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-21T08:21:46+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "決算",
+        "資源"
+      ],
+      "summary": "【営業利益20.3%増】伊藤忠商事を支えた\"稼ぎ頭\"はエネルギー・化学品と金属の資源2事業 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
       "id": "9aa8996b9c1bd963",
       "title": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始～組織・人事領域の協業と人材交流を推進～",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iOS1NdTRBa0pjV0Y4SXpldUViZWpUMEFBbmZpMUM0bllGTV9IQU9DWF9CQjlfREFkR0VyQnhfZUNRRFF0VEpRSlVyUTVMZHJxQ0dyOXdyYW0wT2c?oc=5",
@@ -1809,6 +1990,21 @@
         "提携"
       ],
       "summary": "三井物産人材開発とアクティブ アンド カンパニー、業務提携を開始～組織・人事領域の協業と人材交流を推進～ valuepress",
+      "source_count": 1
+    },
+    {
+      "id": "16b592f00363feb5",
+      "title": "伊藤忠・繊維、純利益520億円の次は「しまじろう」 暖冬で「急ブレーキ」も",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE44Xy0ydlhjRFZkeU1RU2hxdTMzcUlRbU1xVGpTc1VPemNtb055M0cteEotQkIwb0FoNGpXTE93UGJ2RnMxbVNEYU1DQWdmV0RZZC1j?oc=5",
+      "source": "WWDJAPAN",
+      "published": "2026-12-21T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "伊藤忠・繊維、純利益520億円の次は「しまじろう」 暖冬で「急ブレーキ」も WWDJAPAN",
       "source_count": 1
     },
     {
@@ -8662,197 +8858,6 @@
       ],
       "tags": [],
       "summary": "JFE商事と川商フーズ、ナイジェリアとガーナの15校に学習用品など寄贈 Dellows News",
-      "source_count": 1
-    },
-    {
-      "id": "dd747a73bf5e4fa5",
-      "title": "丸紅、ヘアケア分野で急成長するKitschの株式の過半数を取得、創業者は引き続き経営を担当",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BMFNheno5TzFIM0NXWGdOSkRhRnZVMWt1MVR0R0ptRG4zV01nREctRldxVVBaNnF5SXVlRVJPMm1IMTVqVDEybHk3OHJiMGprNnlsUnF2bHdONnM?oc=5",
-      "source": "共同通信PRワイヤー",
-      "published": "2026-12-08T06:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "投資",
-        "提携"
-      ],
-      "summary": "丸紅、ヘアケア分野で急成長するKitschの株式の過半数を取得、創業者は引き続き経営を担当 共同通信PRワイヤー",
-      "source_count": 1
-    },
-    {
-      "id": "b490521cde14910e",
-      "title": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA0ZFMzaEtWOXllaTJyQnpKZ0FKbzVDVHdPaU8wMnJfRUExMmNGclk0WXBrNUdpamZjcVh4WFdpTEMyTVpBSkZ3VlQ2OWMzTlFPZDdj?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-08T05:54:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超 ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "199613ef158c0d90",
-      "title": "JFE商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携 宇宙実証された半導体技術の地上利用を提案",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBaTHZybjFIYXVqbktERDc0TDZUZTF1YUhtQnFOcFZIRXQtU2l4RzZVRHpUMUpNaUNxa1pzNnE2RTBudTVkU1N3?oc=5",
-      "source": "spacemedia.jp",
-      "published": "2026-12-08T05:29:30+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "JFE商事エレクトロニクス、ナノブリッジ・セミコンダクターと業務提携 宇宙実証された半導体技術の地上利用を提案 spacemedia.jp",
-      "source_count": 1
-    },
-    {
-      "id": "a1ab11d84d6face6",
-      "title": "丸紅、米ヘアケア「キッチュ」を1000億円超で買収 美容事業を日米韓で拡大",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OYW5ET1Y1UHhSY1VQTlFCWFdKa1l1bHBGTE9SYmdEQ3NyUkNwWTVOaFRrT3RXVjRhUURNbmZWdFVQRmRadUNNYTZYaTdhQmc2SnF5MmtJTjlWMnBhMVZnZXlkQ1VBX3dRbG9SX05RT0Q4VVpM?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-08T04:55:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅、米ヘアケア「キッチュ」を1000億円超で買収 美容事業を日米韓で拡大 BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "a28757bbe77b14f4",
-      "title": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02a2JaNDdWYlFfUzJORlRUXzlrM3FQZ0M2a2liLVVpOWFqaWJLY0dCQlVtZWxkT1plcWdBVGE2ci13T2tzaTFleGNoQy16b3FWem9z?oc=5",
-      "source": "WWDJAPAN",
-      "published": "2026-12-08T04:26:18+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大 WWDJAPAN",
-      "source_count": 1
-    },
-    {
-      "id": "a3a3d4ee2cd130e4",
-      "title": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」に続き美容事業拡大",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02a2JaNDdWYlFfUzJORlRUXzlrM3FQZ0M2a2liLVVpOWFqaWJLY0dCQlVtZWxkT1plcWdBVGE2ci13T2tzaTFleGNoQy16b3FWem9z?oc=5",
-      "source": "WWDJAPAN",
-      "published": "2026-12-08T04:26:18+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」に続き美容事業拡大 WWDJAPAN",
-      "source_count": 1
-    },
-    {
-      "id": "7e0fa8ab8ad6b862",
-      "title": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入（PR TIMES）",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyd2prM2dXaGVIRFRMT3RWMkt6TnA2aGY3N0x1WWVQM3g5MldRQWNxb3VUZUVuaWVEaTJLVmRqaC1wOVdGc29mY09iX0Z6dmNtNUNXQjhjWFVERGVuOUFzZjI4YXo0TGNl?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-12-08T04:23:05+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠商事 繊維カンパニー、数万行に及ぶ売上・入金データの照合業務に「SMART DATA COLLECTOR」を導入（PR TIMES） 毎日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "18f9e7e245b7b0af",
-      "title": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大（WWDJAPAN.com）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jSGM4MWd4cXlFR1VpRG9BOUV5Qk44YkpzYkJ0cjI3d0F0eWo1TkNWbWRfdkctT0NOenBvMVROVkVwdTNMRHh4RlJNVGRkclpfS3BWOTNsY0tjNGdaM0ZrUXRrSlNtRXBXbHJldU43ZVk0QW93RUpBcEFNaWlLRUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T04:23:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅が米ビューティブランド「キッチュ」を買収 「エトヴォス」「ロムアンド」に続き美容事業拡大（WWDJAPAN.com） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "a0b6c035d9eb09de",
-      "title": "三井物産セキュアディレクション、「サイバー決算継続支援サービス」を提供開始",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9KVXF1TUVkLV9VdldmT0xXTVhCQmk0NVRKekhvcmRaWF9CXy1ISXdYWE1jOUpTWm1rNFZCQTdfSHlnZ2kxNTJIeDRrRW5IY1JjU1hkTXVRUW1CeHc2dUVDYnNCU1oyR1Zo?oc=5",
-      "source": "ニコニコニュース",
-      "published": "2026-12-08T04:21:20+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "三井物産セキュアディレクション、「サイバー決算継続支援サービス」を提供開始 ニコニコニュース",
-      "source_count": 1
-    },
-    {
-      "id": "bd53a61540e5f352",
-      "title": "住友商事やENEOS参加のマレーシア水素事業がとん挫－補助金の問題で",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE41cGpfNFUxN3ZNcjFyV3BNZ3ZvQXBMT3NkajZyQXc5UUpYdWRmM0pEclZESzI1S2JOMEN3UUtQaWRGUlJtZVY5ZUdtbi11NlN4ZV9LdGR3S2VnRW1FajN3ZU1sSDBRb1E?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-12-08T02:56:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "脱炭素"
-      ],
-      "summary": "住友商事やENEOS参加のマレーシア水素事業がとん挫－補助金の問題で TBS NEWS DIG",
-      "source_count": 1
-    },
-    {
-      "id": "010db23f882faf38",
-      "title": "前場コメント No.12 丸紅、ＫＡＤＯＫＡＷＡ、ｙｕｔｏｒｉ、シンフォニア、ダイフク(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSXhHeXBSMnBUMVF0YWwtc2ZwU2F6dGNmT3Z1b3h4b05UU2lMU2hzWl95QWNoSzE2UTUxWVVLWWlqMnN0dGl4N1lzU19EZEx0U3FOanhDakdOdm0yOEhVbVJVUkdtUkxVQi15SkVkOHFPREJlcWZUMW9PT3VPZno3Q2RyOFFSTEU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-08T02:32:08+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "前場コメント No.12 丸紅、ＫＡＤＯＫＡＷＡ、ｙｕｔｏｒｉ、シンフォニア、ダイフク(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b23c5ba85c3d5ce3",
-      "title": "【ベトナム】住商「フジマート」、ハノイ西部で新店舗開業（NNA）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iSW9BZUd2akJPaTl5dlNMcmNQNEZfQ2lCYkpRYm9zSndQUW0xRmxLeS1CcHkxNDY1UF84c0trQjFGZW1PSTFBcDdieWoxd1p5cmhYSkdMb2FlWWVmcXU0dmp1YktsY1ZWbTlSTGlFRXZHQ3E4TlVFejQ5T2NkcHc?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T02:30:48+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "【ベトナム】住商「フジマート」、ハノイ西部で新店舗開業（NNA） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3a9302217a7c2144",
-      "title": "丸紅、米美容雑貨ブランド・キッチを1000億円超で買収 消費分野を強化",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56MmV4UERBbkl0LWUxZlc5bHFsYnBtbDVnRF9ReEl5WVB5Ymx2SjRaYWNnZ09QaUFKSHQ3Q1Z0VFJwcDhiZTBWSUVhU3NLblNONG1NRVdtYzZQejkybzVNY2t6cHhkZ3dya0pXSg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-08T02:29:34+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅、米美容雑貨ブランド・キッチを1000億円超で買収 消費分野を強化 日本経済新聞",
       "source_count": 1
     }
   ]
