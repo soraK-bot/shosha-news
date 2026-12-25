@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:06:50.931559+00:00",
+  "updated_at": "2026-12-25T09:51:35.971017+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,73 @@
   ],
   "articles": [
     {
+      "id": "142bba2bc08b6586",
+      "title": "系統用蓄電所はなぜ異業種の連合で進むのか――伊藤忠商事らの福岡県筑前町プロジェクトを読み解くウェビナーを開催",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92MDBSUFlCYjV2UmpuS09yWDRDak1nX3JrZnlLZG5heHl5S3B0MWdBeEF1NXJqSkU1SGdoT0ZZRnp6NEFyMGFHSGdCTkxoeUxuYmQycG1HR2prd0ROSHc4cjdvZnEyc2RIMXlnQWpDOUtkYjVRZmxNN2ZTUQ?oc=5",
+      "source": "産経ニュース",
+      "published": "2026-12-25T09:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "系統用蓄電所はなぜ異業種の連合で進むのか――伊藤忠商事らの福岡県筑前町プロジェクトを読み解くウェビナーを開催 産経ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "84a301059a4cb595",
+      "title": "溝江建設・三井物産都市開発・東急不動産・JR九州の4社共同による「(仮称)福岡アイランドシティPJ」開発着手のお知らせ",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tUko0VDBsUEJ5MEZwZ3NuejZvTmFRVTBPVHlRajNBdTFjdkE5RGtlZV80SkdoRXVhWFN5V0JSN2t2UXB4U1M4dVI5TjVjRjJEQ21mcW5WZkF0c1R0Vk1yMk9QZnY5MGdSZ0tfOTdLQjc4UQ?oc=5",
+      "source": "Infoseek",
+      "published": "2026-12-25T07:15:35+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "溝江建設・三井物産都市開発・東急不動産・JR九州の4社共同による「(仮称)福岡アイランドシティPJ」開発着手のお知らせ Infoseek",
+      "source_count": 1
+    },
+    {
+      "id": "50cb94e1c137af94",
+      "title": "【U15(U14)】12/25(金)開幕!!「豊田通商カップ ルーキーズ 2026」出場について",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0zbTN5WlByTU5IR0dUWUpGUm1nRUl4ZGlhRTJvdnpQTXB6dzBVczFxal92Si1JY0hEbkRjeFdSSm9UdHcxMl9NMGEtM0FobFE0QTFfZHdaUQ?oc=5",
+      "source": "シーホース三河",
+      "published": "2026-12-25T07:07:30+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "【U15(U14)】12/25(金)開幕!!「豊田通商カップ ルーキーズ 2026」出場について シーホース三河",
+      "source_count": 1
+    },
+    {
+      "id": "a474a7eef5351a04",
+      "title": "三井物産都市開発、JR九州など4社／福岡市東区で4.1万m2の冷凍冷蔵倉庫を2029年3月竣工へ",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9JNU91eVpkTmxpME9rSTIzWWRKNWNQTGJkeTU2MFF2NURVVWZfNnhlUmNQNUV3VWU5c05kOWdkME1vbFJGVEdLS2UyV2VjX0I3MFNETw?oc=5",
+      "source": "物流ニュースのLNEWS",
+      "published": "2026-12-25T06:58:42+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産都市開発、JR九州など4社／福岡市東区で4.1万m2の冷凍冷蔵倉庫を2029年3月竣工へ 物流ニュースのLNEWS",
+      "source_count": 1
+    },
+    {
+      "id": "cc47d41d37eba16e",
+      "title": "復興支援から地域の自立へ…三菱商事復興支援財団が育んだワイナリー「復興の願いをワインに託して」",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1jYVNGLVJEVXIzZ0ExZVhkMjdhMmxPRl93c1NSVFdTT2JSNG5WRG5sZ1Z5VEliTnVHWVYtQ1puLTltbXFuLUtyQk1kVmROUzQ?oc=5",
+      "source": "現代ビジネス",
+      "published": "2026-12-25T03:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "復興支援から地域の自立へ…三菱商事復興支援財団が育んだワイナリー「復興の願いをワインに託して」 現代ビジネス",
+      "source_count": 1
+    },
+    {
       "id": "7cb747d23e25775c",
       "title": "Apple Podcast 年間特集「Best of 2026」に、丸紅株式会社ポッドキャスト「THE INSIGHT ～分析 世界の力学～」が選出",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1Wb1U4ZHZrT21KeThITndiQzIwSk4yZUg3bVJ5Uy0zWmFyZzkza01BNUV0TE5ycDNta2p0M2pac0Q4aHRKUVI5MkRJTnFVeEVFaWxhYVNFTk1Cb2Uta2dfVDBvTEVaMEhzakVsSDBBbU85OTY1VGJJYlNqOA?oc=5",
@@ -133,6 +200,21 @@
         "株主還元"
       ],
       "summary": "伊藤忠商事株を新NISAで2024年1月に100株、約3年後の評価額は買付代金の2倍「ダブルバガー」に。配当は6回で6万円 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "abfa94ac89252378",
+      "title": "【売買】大阪・福島駅近くのホテル開発用地でSTO、三井物産デジタル",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5NMmd4alFCaG9PMExwMWxsWmFrVGdmaGRGS21GXzNlRFZXQUxyTlBPdmZiYWhia2xzZ1VlcW0wQzZfVVd6MkdBRjluQUxQMnJ0bXg2UURZVDNpZXFpX1hpempn?oc=5",
+      "source": "日経不動産マーケット情報",
+      "published": "2026-12-24T20:46:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "【売買】大阪・福島駅近くのホテル開発用地でSTO、三井物産デジタル 日経不動産マーケット情報",
       "source_count": 1
     },
     {
@@ -242,6 +324,23 @@
         "人事"
       ],
       "summary": "メタルワン副社長に中本氏／渡邉社長、尾藤副社長そろって退任 日刊鉄鋼新聞 Japan Metal Daily",
+      "source_count": 1
+    },
+    {
+      "id": "7eedc93d8d451101",
+      "title": "三井物産の新社長、本命「金属資源」から選ばれず 権益依存を転換",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtOVJTMS1ZUzYzcFlFSTVlY2hLWjlsczB3bld6R1lwVlBFa2VFTlZhTUpaWlRmS0hyeldlUjJDc2hWanVSc0RETWlUZUQxUEtNMDVJOTY0bzFnOTNQeUVuV29BS0NLVGRaeW5VTQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-24T20:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "人事",
+        "投資",
+        "資源"
+      ],
+      "summary": "三井物産の新社長、本命「金属資源」から選ばれず 権益依存を転換 日本経済新聞",
       "source_count": 1
     },
     {
@@ -8753,111 +8852,6 @@
       ],
       "tags": [],
       "summary": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました | JFE商事株式会社のプレスリリース PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "84b95db2d428bcc9",
-      "title": "パプアニューギニア・Papua LNGプロジェクトからのLNG引取契約締結について",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9obm1wUC1BMzZTX25JLTZRcW1kRjROXzBSNzB6VVNZOGxXTkRSVDIzcjVJVU1iVWpRSjdkX1kzalE2Qkx6TkcxLXFUalRDRVhjZ1pyZFk0QjJmQlNmN3ItQkM4c0NSWFU?oc=5",
-      "source": "Marubeni Corporation",
-      "published": "2026-12-08T07:02:33+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "資源"
-      ],
-      "summary": "パプアニューギニア・Papua LNGプロジェクトからのLNG引取契約締結について Marubeni Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "06a67128f5a5b90d",
-      "title": "米国の大手ブランドKitsch, LLCの子会社化 ～米国コンシューマービジネスにおける戦略プラットフォーム型事業の構築について～",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1wRkJVSjljdDNVZk4wZDJZUkRlaU5YT0JKd0VyNjFDN3l2cElBbDR0bVl0SE91bWktMFJ5LTdvSFFUWklvYVlFdGk0Q0RLLWh5ZFplUU02TkF5MUdWOVJPUVFqalMtT1U?oc=5",
-      "source": "Marubeni Corporation",
-      "published": "2026-12-08T06:52:33+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A",
-        "海外"
-      ],
-      "summary": "米国の大手ブランドKitsch, LLCの子会社化 ～米国コンシューマービジネスにおける戦略プラットフォーム型事業の構築について～ Marubeni Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "f00df531ea3e5608",
-      "title": "ＪＦＥ商事エレクトロニクス 半導体企業と業務提携（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVXdhRW4yMWZNY3VxU0NqMWprZ24xVl9VeG40MDY2bV9fMk5pa1VaeklDU0NRaVA5eEcwUkE4cVlWMDdmZ01tWmFZNmRWbEhhQ1dNOEVwX3czeVZIempQVmFuMHRGTFlVMk0tT0tFVnY1bFo2MzY1d1gwcThRYnE0ZXhyZU41SzNUT05ndjhn?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T06:30:49+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [
-        "DX",
-        "提携"
-      ],
-      "summary": "ＪＦＥ商事エレクトロニクス 半導体企業と業務提携（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "0988c2f595fd8bcb",
-      "title": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXdZei1mNzlxVmRvNVJsUnVITVU0VWkxZ1hPU0VVQXhULUZydGY3NHlQOUwwaWMxd0RaYVBQbXVVZ29QYUdEd01wN2Q1Q2ZLVjJYYlZMNktuMEFRNDRqaGw3bTdUYkpnbHBBWC1VeG5nal9ZOHh3RHRrV25FakZmRm1jeFpNZkZ3RjM0UGpR?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T06:29:51+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "投資",
-        "海外",
-        "脱炭素"
-      ],
-      "summary": "豊田通商、独企業に出資 アフリカで水素還元鉄 太陽発電由来（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "af0b47833d1cfeb5",
-      "title": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超 (ビジネス＋IT)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNT2FLVTJFUkJvdHMxenN0ajJDOVI3MGpNSEkzaHBYVEk5RFhwM0NwSGdETUtGTHN4SmU5VGRKRDhjTnl1OTU5Q0FqbWczNzdQUHA2OEdlM0Z0SmtKTjc2RFgwQzVhNlRJSmJyc01sNTY5ZGljUk9FNl9rUTFfVnhMY053SHNJOHJNNURtS3lB?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T06:05:06+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅、Kitschを子会社化 年商5億米ドル超のヘアケアブランド、報道は1000億円超 (ビジネス＋IT) Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "979ef6f974d3295d",
-      "title": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YTmVWa1FoUk8wd1FPOE9Yd21hbi14S0l1R25SNFI0LWdWajFVbThYZHJQMFdLSFdlNzd0WUx3Y3lhclZlNkg0VWVjOGFMOG5LU0tZRG55bVNRRHNNdnVIdVIzcHpiRWEtV2c?oc=5",
-      "source": "PR TIMES",
-      "published": "2026-12-08T06:00:22+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "ナイジェリア、ガーナの学校へ学習用品や缶詰を寄贈しました PR TIMES",
-      "source_count": 1
-    },
-    {
-      "id": "23f8fe5dafcb0161",
-      "title": "JFE商事と川商フーズ、ナイジェリアとガーナの15校に学習用品など寄贈",
-      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5xaVd2RzNVRW91SGJ5dzdwTjUxSnoxQ3luMEt1ZDhnUmk2bTZDSDdISjh4eWJfUUJKeWxqM01WZW11S3RzN2Fj?oc=5",
-      "source": "Dellows News",
-      "published": "2026-12-08T06:00:22+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "JFE商事と川商フーズ、ナイジェリアとガーナの15校に学習用品など寄贈 Dellows News",
       "source_count": 1
     }
   ]
