@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:24:13.006844+00:00",
+  "updated_at": "2026-12-26T15:58:25.177149+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,19 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "ad431d6348391f82",
+      "title": "長瀬産業の社員32名、Claudeで業務アプリ24件を作成",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEeGJHYjJhRUY5N2FJb2UyazZIcGc2d1JGbC1xamVWQnZpM2VvYjZzN3Y4bldITkplb0ozQVA3NHlSUHBGczA4?oc=5",
+      "source": "Dellows News",
+      "published": "2026-12-26T06:44:23+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業の社員32名、Claudeで業務アプリ24件を作成 Dellows News",
+      "source_count": 1
+    },
     {
       "id": "d31b7e95b7c382c2",
       "title": "伊藤忠商事、民間機ビジネス「生態系」作り…調達からリース、整備、解体・再利用まで",
@@ -294,6 +307,21 @@
       ],
       "tags": [],
       "summary": "Apple Podcast 年間特集「Best of 2026」に、丸紅株式会社ポッドキャスト「THE INSIGHT ～分析 世界の力学～」が選出 ニコニコニュース",
+      "source_count": 1
+    },
+    {
+      "id": "c98692b950f59423",
+      "title": "複数の制約条件下で基幹システム導入をPMOとして支援 構想から実行までの全工程を一貫して推進し、QCDを満たしたシステム導入と安定稼働を実現 | 事例 | ABeam Consulting",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5acU5RNDd4Ql9WQXV1UWwxSW1MbGNmNi1aQkF3ZE1pTFc3RFJmYzFrM1BNNHVBcG95S2lrMTU0LVBaZDduQ0pXM3NoMDZKRXU4UzdjQ2hXWG1LZw?oc=5",
+      "source": "ABeam Consulting",
+      "published": "2026-12-24T23:25:21+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "複数の制約条件下で基幹システム導入をPMOとして支援 構想から実行までの全工程を一貫して推進し、QCDを満たしたシステム導入と安定稼働を実現 | 事例 | ABeam Consulting ABeam Consulting",
       "source_count": 1
     },
     {
@@ -758,6 +786,19 @@
         "業績予想"
       ],
       "summary": "丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由、“過去最高益”の裏で広がる北米事業の暗雲 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "cfa6add6f0799885",
+      "title": "長瀬産業(株)【8012】：株主優待",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE50N25tZjVyRXlnay1URG1XU2dRWW9lakNXMTYxakI2dmREdERpYlRLdE84RzBGS1pyN3ZRM1oyNkppQnYzZmN2bzlySkVCX0FCVEptTE9SUVRJd0tFR0xn?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-23T18:02:54+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "長瀬産業(株)【8012】：株主優待 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8825,47 +8866,6 @@
       ],
       "tags": [],
       "summary": "【アナリスト評価】豊田通商、レーティング強気を継続、目標株価10,500円に引上げ（日系中堅証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "b17bfb695c65b76f",
-      "title": "三井物産、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1hTFVkNllhTV9GVWlGU2hyUkVmVTNmWUtkYlVqY3RLd2ZmeGMwWHRqcGxsbl93c08xS2JEZkpmMFByT3MwOTBaLQ?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "f421d6877308253f",
-      "title": "三井物産、データ・AI活用を全社で加速 事業創出力を高め、非線形のCombinatory Valueでさらなる成長へ",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBuSFlqb1FLZV9nbVJIY2RKSGg0bzhsYkh1dUNHUFEyUkJzZVF5LU9XYTRWeUUtVUhMQWd3TElzbkZieXFGZE9idA?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産、データ・AI活用を全社で加速 事業創出力を高め、非線形のCombinatory Valueでさらなる成長へ みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "0b651953f05330c0",
-      "title": "三井物産、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5ZR05hSWNUVG1BakxaMHl4UUp2and6VlYyNDd4VUdlbFZHbWhRTEtUbnNYbUh6OVJoVDE2aEtNYlhoSDA2Q2x0Rg?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ みんかぶ",
       "source_count": 1
     }
   ]
