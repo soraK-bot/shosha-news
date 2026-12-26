@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T16:57:04.591356+00:00",
+  "updated_at": "2026-12-26T02:00:14.870039+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,86 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "1caca89c42fd7bb7",
+      "title": "NE、三井物産からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83LXdTZXNvTzhnVmtEX2QtZ215RjMtVTBiV2MteDFCcjN6MmV3Y2wtMHpOeERPMThvQ0daWjVUSk5vMjhNVDhOaEtiRW9YaE1pdHFBSFRzSy03aU9yQXBv?oc=5",
+      "source": "コトラ",
+      "published": "2026-12-26T00:42:40+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "NE、三井物産からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得 コトラ",
+      "source_count": 1
+    },
+    {
+      "id": "0f3b1877f31a4527",
+      "title": "三井物産都市開発・東急不動産・JR九州・溝江建設の4社、「福岡アイランドシティ」で冷凍・冷蔵マルチ型物流施設を共同開発",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5HZ1R0VUs2VXcyclB4cGNQa2ZzMi1hcXlpZzRHNEl5dUNDQ1Y1aHJtUFc5SjRxdFd1NFp6ZUI4bG5NYUtnWEVqbm1KOA?oc=5",
+      "source": "LOGI-BIZ online",
+      "published": "2026-12-25T21:00:07+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "三井物産都市開発・東急不動産・JR九州・溝江建設の4社、「福岡アイランドシティ」で冷凍・冷蔵マルチ型物流施設を共同開発 LOGI-BIZ online",
+      "source_count": 1
+    },
+    {
+      "id": "c6119d1ea1a4ef70",
+      "title": "豊田通商／タイで再生アルミ合金事業立ち上げ／中国アルミ大手と合弁契約締結",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBXTHY1Tzk3TjhSUExRaWd4ejhUSWhENURueGxRRGd3R2FJQ2J2UjFQdHhadzlvdHUtLUx0cTBHSFpVaTh2OXZrLV9IblhKVmNBbFlkdWR3?oc=5",
+      "source": "ニッキンONLINE",
+      "published": "2026-12-25T20:10:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携",
+        "新規事業",
+        "海外"
+      ],
+      "summary": "豊田通商／タイで再生アルミ合金事業立ち上げ／中国アルミ大手と合弁契約締結 ニッキンONLINE",
+      "source_count": 1
+    },
+    {
+      "id": "30a2df2fd47514ad",
+      "title": "三井物産が「純利益1.4兆円超」へ大型投資を加速、堀社長が語る「AI×プロ人材」戦略とリスク管理の極意 | 総予測2027",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MOUs3VFpyRkc0ekJMbHNrTzIybC1EdDh2ZHhPZk9TX2JJaGRjSDhvU1RwVXNQaUdULXNYMDBuamQ4QTNFdDNqSjdyelc?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-25T19:50:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [
+        "DX",
+        "人事",
+        "投資",
+        "決算"
+      ],
+      "summary": "三井物産が「純利益1.4兆円超」へ大型投資を加速、堀社長が語る「AI×プロ人材」戦略とリスク管理の極意 | 総予測2027 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "d3f230be79727357",
+      "title": "NTTドコモの顧客が再び大量流出、内部データで10～12月期の「MNP大幅マイナス」判明・日本製鉄が「次に止める高炉」を大胆予測！・丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB6dnppTF9WcTRTNHdBYUFuNzZwenVnLTdVeTZtN0ZTWFlTT0FLWVJLQW9mWkJvekFPdlZsMld4TXVMYWFCLXR3UFJLT1M?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-25T19:20:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "NTTドコモの顧客が再び大量流出、内部データで10～12月期の「MNP大幅マイナス」判明・日本製鉄が「次に止める高炉」を大胆予測！・丸紅の大本社長肝いり「戦略プラットフォーム型事業」が失速した理由 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
     {
       "id": "8fda26a8e01c9219",
       "title": "NE＜441A＞、三井物産＜8031＞からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得",
@@ -8784,77 +8864,6 @@
       ],
       "tags": [],
       "summary": "三井物産（8031）、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ ログミーFinance",
-      "source_count": 1
-    },
-    {
-      "id": "3ac03029e591e11c",
-      "title": "三井物産（8031）、データ・AI活用を全社で加速 事業創出力を高め、非線形のCombinatory Valueでさらなる成長へ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5HRzBBX2NialViTWtkRDZnemlxRzg1eFpfRzBHVFozQV9INlZETzR5a1dsM3k2Y2lVTDkwNV84UWpXZlhKRUx5b0MyLWlNTkg0Qnc?oc=5",
-      "source": "ログミーFinance",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産（8031）、データ・AI活用を全社で加速 事業創出力を高め、非線形のCombinatory Valueでさらなる成長へ ログミーFinance",
-      "source_count": 1
-    },
-    {
-      "id": "bac5fce7f0c429ad",
-      "title": "三井物産（8031）、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1YS29jVktZLUo5LW8yMm10V2hPNjNvc2hJQms5eHRCTWE3czI3RDhGSHBoUFJONnBTOWlObDhsdXhZbHJEQUlHWGlwZDhKdHMzVVE?oc=5",
-      "source": "ログミーFinance",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産（8031）、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ ログミーFinance",
-      "source_count": 1
-    },
-    {
-      "id": "b5b396fb1b85de78",
-      "title": "三井物産グローバルロジスティクス、データXのAI経営管理システム「kpiee」を導入",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1aYkRiNGpNMHlzdkNzbERKUWdwXzdzMVVjNmRsNlZGX2lWOEgwTzB2MjZMWGZ4TzQ2YnNnYUpkY0JuMWJybU5FVlk2RG9TZ3dwMXo4aUtrUV91aE1ISHFEMkxmaw?oc=5",
-      "source": "株式会社インプレス",
-      "published": "2026-12-08T09:44:56+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "三井物産グローバルロジスティクス、データXのAI経営管理システム「kpiee」を導入 株式会社インプレス",
-      "source_count": 1
-    },
-    {
-      "id": "a59fadfadba89c60",
-      "title": "三菱商事子会社への排除命令、取り消し認めず 東京地裁判決",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9wOUVTbTNVSTZncG1JVFpzODVMa0o4MG03QjlBd1hLT0ZjZTJ0em9LR2JHTl91Vm4zY3BwcGVfbFFRUklVZkJJSFRoZmxIejhFTk10bmNndmE3ZGJmb2s0OWlVUWQ2Q3dOREdWTA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-08T09:30:00+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "三菱商事子会社への排除命令、取り消し認めず 東京地裁判決 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "28d69afb006772ef",
-      "title": "伊藤忠商事、伊藤忠ファッションシステム 「しまじろうストア」の全国展開を開始",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1vMmh1alE4Q2Z2ZDFhMnRrZEpZd1hrR2otdF8zdE1vMFZaempZTzAwT2tCWTRTY0prOFhkT0I0b214WVVVM0ctOVVkbm9hTGFSTnc?oc=5",
-      "source": "繊研新聞",
-      "published": "2026-12-08T08:30:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "伊藤忠商事、伊藤忠ファッションシステム 「しまじろうストア」の全国展開を開始 繊研新聞",
       "source_count": 1
     }
   ]
