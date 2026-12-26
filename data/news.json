@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:00:14.870039+00:00",
+  "updated_at": "2026-12-26T09:24:13.006844+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,19 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "d31b7e95b7c382c2",
+      "title": "伊藤忠商事、民間機ビジネス「生態系」作り…調達からリース、整備、解体・再利用まで",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4zWWNWQmt4eUtUMVVoeVVnd0hxVXNkZ2hrdWMzNnQwMC1rZ1RYQXg5VE15bnRfcTBSMHJmZDBzWjBqNkx3NXNjU1RHdXhrUTBocWFYamVoZThHNG9EMDAyVmFncEE?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-26T05:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事、民間機ビジネス「生態系」作り…調達からリース、整備、解体・再利用まで 読売新聞",
+      "source_count": 1
+    },
     {
       "id": "1caca89c42fd7bb7",
       "title": "NE、三井物産からEC事業者向け配送業務一元管理サービス「プラスシッピング」事業を取得",
@@ -682,6 +695,21 @@
       ],
       "tags": [],
       "summary": "【タイ】豊田通商、タイで従業員の疾病予防を推進（NNA） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "02355c11d4d2124a",
+      "title": "アンゴラに自動車産業の人材育成施設「CFAOアカデミー」を開設 ～アフリカでの人材育成を推進し、現地産業の発展と雇用創出に貢献",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fd1dPUEhhYnh3MWJXSmJoZXBGNnFUdlU3cDQ2N05RZnlVX2lHOWozRF9GQW91WTNsRHNpRFVaWUNUVXlLYmVCeGREbkJiZkZWOWJhLUJIYURPMl9Mc25mQnZxbk1zWkpaaXpZLVBn?oc=5",
+      "source": "豊田通商株式会社",
+      "published": "2026-12-24T02:19:02+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "アンゴラに自動車産業の人材育成施設「CFAOアカデミー」を開設 ～アフリカでの人材育成を推進し、現地産業の発展と雇用創出に貢献 豊田通商株式会社",
       "source_count": 1
     },
     {
@@ -8838,32 +8866,6 @@
       ],
       "tags": [],
       "summary": "三井物産、ROE12％超の実現へ収益力と資本効率を向上 持続的な成長を加速し、次の成長ステージへ みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "912e0a59271bf8ac",
-      "title": "三井物産、経営主導による投下資本の最適化 ROIC向上と財務レバレッジ拡大によりROE12％超を確実に達成",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9xbkpkdTFsUXZRd0I3RzEzaW1aRmROSWE0NkpycGVVcGJQMDBITVRIbGNpTXdCTFkzTHFQM3FZcWVqVGc0Z0xxdA?oc=5",
-      "source": "みんかぶ",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産、経営主導による投下資本の最適化 ROIC向上と財務レバレッジ拡大によりROE12％超を確実に達成 みんかぶ",
-      "source_count": 1
-    },
-    {
-      "id": "cfe1b9699df50327",
-      "title": "三井物産（8031）、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40Ri1URFhOWjl1ZlRwMXE0NjRnLWI3WGpPUzg3bzNfNFBHaGs4Y2Q0ei1TU2lka3ExVnE5c0NuSHE4bmRuNVdsTDdfb2xtV05Ibmc?oc=5",
-      "source": "ログミーFinance",
-      "published": "2026-12-08T10:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "三井物産（8031）、ポートフォリオ経営をさらに進化 価値創出を再現できる仕組みを構築し、持続的な企業価値向上へ ログミーFinance",
       "source_count": 1
     }
   ]
