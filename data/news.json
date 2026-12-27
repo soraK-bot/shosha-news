@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:58:25.177149+00:00",
+  "updated_at": "2026-12-27T01:09:44.479625+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,40 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "5036dabf71eeb358",
+      "title": "首里石鹸が住友商事系の事業投資会社と資本業務提携 海外視野に事業拡大目指す（RBC琉球放送）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yd2paTEh2RFZsakIyWi1valhYNUVKbEZCQkZLQmRXMDloUGxxY200WjVkbFpyY1B1Wl83ZGhyMHhodC1XUDV4b0FETTBuQVU3enltNTJ3LTdfcU1yNlRlRVB3dHpial9RajFRTWJnT095R1NUVFJiMlJ6dG9MZDQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-26T21:06:03+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "首里石鹸が住友商事系の事業投資会社と資本業務提携 海外視野に事業拡大目指す（RBC琉球放送） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "2819c7b87937afd3",
+      "title": "首里石鹸が住友商事系の事業投資会社と資本業務提携 海外視野に事業拡大目指す",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HYkZNTkNIaG81WjJvUkN1WTdEYjdOeXBFamhXUTNQUnRRM0dXOThoMHNiZ2RybVlhV2FsWnlJT1JMMHNhN08wb3VLTkpDbHkzZGhsRl9OUFFzTnFKUzlxcmJyYnR4V2M?oc=5",
+      "source": "TBS NEWS DIG",
+      "published": "2026-12-26T21:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "海外"
+      ],
+      "summary": "首里石鹸が住友商事系の事業投資会社と資本業務提携 海外視野に事業拡大目指す TBS NEWS DIG",
+      "source_count": 1
+    },
     {
       "id": "ad431d6348391f82",
       "title": "長瀬産業の社員32名、Claudeで業務アプリ24件を作成",
@@ -252,7 +286,7 @@
       ],
       "tags": [],
       "summary": "【U15(U14)】12/25(金)開幕!!「豊田通商カップ ルーキーズ 2026」出場について シーホース三河",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "13f1f6745cc1abe3",
@@ -8838,34 +8872,6 @@
       ],
       "tags": [],
       "summary": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価2,600円に引上げ（日系大手証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "71fc77ebca523956",
-      "title": "三洋化成工業、インドに初の販売会社＝豊田通商現地法人と設立(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGxPZVV5cXd3RnFqUUJnSkR5T1J6RVluOVFkQ0tsQnIxVkt0YXhYbTIwT29zeldEOXRCOTkzMU9Gd0FGVlBqdUNvd090LWs5N2VXZnFnNndJZ0ZPdWlkWDAzM2V1M3drYnZQbzNrUzZaYzIzSmVPMzF6Z2lSaG4xQnp1WWdJMHM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-08T11:01:59+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "海外"
-      ],
-      "summary": "三洋化成工業、インドに初の販売会社＝豊田通商現地法人と設立(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "302673fc9a603395",
-      "title": "【アナリスト評価】豊田通商、レーティング強気を継続、目標株価10,500円に引上げ（日系中堅証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVlJZl9XbUM5M3I1Vk9VLXE0NGFDMG45TXMxWFFNcFVqWi0wLTZab2JkZTFRWXdoRFJpNUU2YndtLVhNSjdfVHhXQ1cyZmZuYnFGMTQ4a0NScFZVRWhSLTl4X0hwem16cXFMNjVkTjVmX05oX00zNVJNM2hWS0lhdTZiamI2MmM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-08T10:01:12+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】豊田通商、レーティング強気を継続、目標株価10,500円に引上げ（日系中堅証券）(アイフィス株予報) Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
