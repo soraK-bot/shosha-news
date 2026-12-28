@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:44:44.838603+00:00",
+  "updated_at": "2026-12-28T01:55:27.094484+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,102 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "800245faf9979503",
+      "title": "マリン・プロフーズ 資本連携でメディカルフード強化 伊藤忠商事、ロート製薬が出資",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUUpmQXUtdGdqQVo5RFhWLWhEQ0VLM3RfbkRJMmVTSGNEUGsyR2duc2lUNnZxOG9oY1hYMWxZVjdnWXNtd1BoeTBVRmFyZHRfQjYwcVh1VzNDYUFscnppZjY0ekM?oc=5",
+      "source": "食品新聞 WEB版",
+      "published": "2026-12-28T00:53:17+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "投資",
+        "提携",
+        "食料"
+      ],
+      "summary": "マリン・プロフーズ 資本連携でメディカルフード強化 伊藤忠商事、ロート製薬が出資 食品新聞 WEB版",
+      "source_count": 1
+    },
+    {
+      "id": "e06de8cfddb0afa1",
+      "title": "豊田通商システムズと豊通シスコム、2027年4月1日付で経営統合へ…AI・デジタル領域の競争力強化めざす",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFYTh4QjBCUGxNSWYyUXVxLV9xWlBHV3JJellYcVZVZ3UzT0pvaEhRWTZGbXJUSGM5dC1RUlZmWThwLVFEX3BqTXY0c2JrRHFqUk5seGZfcGhOeTdPVzZj?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-28T00:30:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "豊田通商システムズと豊通シスコム、2027年4月1日付で経営統合へ…AI・デジタル領域の競争力強化めざす レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "8cc5f4b5273a7a64",
+      "title": "ファンドと商社が絡む「かどや製油」買収劇の混沌",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1lWmUwZ1BVSUVaYmJ5em9yQkh0UEdJRjlFZjh6RHVEZjdzZHZRWnVSSlFGTGVfazBiWFFOZ1pIeS1XYWIwVEtfNm1DU25xcTcxTnc?oc=5",
+      "source": "激流オンライン",
+      "published": "2026-12-27T23:37:30+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "M&A"
+      ],
+      "summary": "ファンドと商社が絡む「かどや製油」買収劇の混沌 激流オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "a7458648ce7c8d3f",
+      "title": "“非資源商社”の伊藤忠が資源投資の拡大を狙う真意とは？石井社長が明かす「財閥系に打ち勝つ」秘策",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12VEFMdzR5TllCeE1EZS1DWHc5MUhUZXo1V2hqdHJOUGF3blJPX1gxek8tXzZNaVRDZU53MGczblFYWHFGRDFHYkVTeTc?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-27T19:45:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "投資",
+        "資源"
+      ],
+      "summary": "“非資源商社”の伊藤忠が資源投資の拡大を狙う真意とは？石井社長が明かす「財閥系に打ち勝つ」秘策 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "86efdf1eeb5036e7",
+      "title": "商社・卸売業界「3年後の予測年収」68社ランキング【2026年版】トップは2000万円超え！三菱商事、三井物産、伊藤忠は何位？《再配信》 | 今だからこそ読みたい！注目特集",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zbExobTZqTGlRcUZoT1hvTVFRWUhHUmsyNGZYZk9pSi1fSjM0UWxROU91OUlnbXdWZ0Y3UVZka0ZaX0ZBN3h1ckZ4QnA?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-27T19:20:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsubishi",
+        "mitsui"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "商社・卸売業界「3年後の予測年収」68社ランキング【2026年版】トップは2000万円超え！三菱商事、三井物産、伊藤忠は何位？《再配信》 | 今だからこそ読みたい！注目特集 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "88e85628926c82e3",
+      "title": "丸紅課長、空港であふれた涙／勝間和代 AI時代に「手に職」は必要？",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4tNjNZQUp0SFFnS3dPU0V2TF8tYUkzbHBGd242dnRlS0xobDluTG9mSkozRnBPTWY0eXE2cnVFWmppZ1R2TUhLQnBPV2Rtd1g2YS1KNE15RUZNN2hCaC1FX29uejRVMHRYWW9uSg?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-27T15:01:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "丸紅課長、空港であふれた涙／勝間和代 AI時代に「手に職」は必要？ 日本経済新聞",
+      "source_count": 1
+    },
     {
       "id": "5036dabf71eeb358",
       "title": "首里石鹸が住友商事系の事業投資会社と資本業務提携 海外視野に事業拡大目指す（RBC琉球放送）",
@@ -352,6 +448,19 @@
       "tags": [],
       "summary": "【U15(U14)】12/25(金)開幕!!「豊田通商カップ ルーキーズ 2026」出場について シーホース三河",
       "source_count": 2
+    },
+    {
+      "id": "574c88a4e6c3e966",
+      "title": "豊田通商(株)【8015】：株価・株式情報（夜間PTS含む）",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PdWlSMU9fMlpVOXNkeU90SUxiOWt4bklCRzg2OXVLOUJxMkJYVmtNSlg2X28wbm5JbzAwdXN3T3RYRk1TY0V6d003V3phX0JRc2c?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-25T07:00:22+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商(株)【8015】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
     },
     {
       "id": "13f1f6745cc1abe3",
@@ -1083,6 +1192,19 @@
         "食料"
       ],
       "summary": "ＡＩで種雄牛を選定し、質の高い子牛生産を 帯広農業高校× 丸紅連携プロジェクト 十勝毎日新聞",
+      "source_count": 1
+    },
+    {
+      "id": "bc70c047fa5edcb2",
+      "title": "ものづくりの課題を素材（マテリアル）で解決する会社 長瀬産業【IR広告】",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ldWpDYnBKWm94dHdIMUQyUDJtN3ZEVVVKU0ZEZnhhSGIzMDNLc3JTNXJlbVNqaFZqNVFMTElsMXlHa01NbVFhcVZTNWlKeWFaRTJTMlFFV2UxQQ?oc=5",
+      "source": "media.rakuten-sec.net",
+      "published": "2026-12-23T07:00:00+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "ものづくりの課題を素材（マテリアル）で解決する会社 長瀬産業【IR広告】 media.rakuten-sec.net",
       "source_count": 1
     },
     {
@@ -8753,127 +8875,6 @@
         "海外"
       ],
       "summary": "丸紅－底堅い 米国の大手ブランドＫｉｔｓｃｈを子会社化(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "bca5cee69c8c781f",
-      "title": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％ (ビジネス＋IT)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMjdlbVQwbVF5R25QVXA0TWc1V2UxNkYySXVuOXROVEg3V3NkNllNa29FOTlUYkI0T0VLb2tFYTRxTWRMQTFMdDVkbFlLRWlRUy1hYzROT1VSM2dMc1cwU09DUUI0eUhubF9NUldoaEJoRHRjT21YemlXaXRQa2tVZll4bXJXaVhZYl9pVFVn?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T00:05:06+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "資源"
-      ],
-      "summary": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％ (ビジネス＋IT) Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "c0ded65255f7e00c",
-      "title": "丸紅が米美容ブランドKitschを子会社化｜対価・比率は非開示",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZmxSTi0yV1RwbjVyTkhvNk9NTmZfYTd5Mi1PY3hFUkNmUExuQVBHcS1relRvV29oNGY1TVBIRzVwYUduQUlIa21haXByVGNibThnSlpfZEZ0TjdCLVluNEF2Vk1kNGZpcGJxTnNRWjFtaVFFc3dvWjc3dEs0SGlPdg?oc=5",
-      "source": "RAXUS INC.",
-      "published": "2026-12-09T00:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅が米美容ブランドKitschを子会社化｜対価・比率は非開示 RAXUS INC.",
-      "source_count": 1
-    },
-    {
-      "id": "b62320ef5d8b9d31",
-      "title": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pQmRhREx4ZVBGSUE4WnpGN3Y3ek9DMkg4R0xBRUd6TTl5MkNrT2xmWmxmbURUUjNSU21iSlhQRnlEODd6RDcteDJYR2JnbTZvRHVR?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-08T23:55:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "資源"
-      ],
-      "summary": "丸紅、Papua LNGから15年間LNGを引き取り 年0.9百万トンは日本の輸入量の約1.4％ ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "fe128f16733f220d",
-      "title": "【M＆Aリブート】長瀬産業、林原と米プリノバの大型買収で変貌 染料問屋から研究・製造型企業へ",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9EZVFmR0xNeFJ0bDNqZjEwZmJGOWRINncxbmhBaTRRcUhoRkdaY2RyalFHQW1KSUpFeV9zYXVhY2FROGhBdHNNUWtKc1pRdmp6SGhlaTRFZzZJbThMa05DN1Bscw?oc=5",
-      "source": "M&A Online",
-      "published": "2026-12-08T21:30:00+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "【M＆Aリブート】長瀬産業、林原と米プリノバの大型買収で変貌 染料問屋から研究・製造型企業へ M&A Online",
-      "source_count": 3
-    },
-    {
-      "id": "34d7dc24720e4c54",
-      "title": "新NISAで住友商事株を100株、7月の株式分割で400株に。2024年1月からの配当6回で「4万3050円」、特定口座との差は？",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53X0tHeDBFVWVfVnhsa3JTd1REbnByOHUyWGdkR3BrY1FKU1dDTGlVVkFFZW51LVg5OHctWnZHY0FocXE2dDNyZHFoTzYzQnV0TDR3RGJWRUtMVFJ5Z1l0ejZjSEgzWmlaY3hzTWRGcVNEb29WeE95N3Jtal9BbTg?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-08T20:05:35+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "新NISAで住友商事株を100株、7月の株式分割で400株に。2024年1月からの配当6回で「4万3050円」、特定口座との差は？ Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "3f6c38abd17a2dc0",
-      "title": "長瀬産業、無錫の半導体向け特殊化学品新工場着工",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1CYjVQUTB1LXU5c2hjbU5TVndQTlF5bW94VGVVUGw2dkkzYkx6SW9UbURqQ2JMQ0RqWGFxSEdJVmZQb0NlZlVRN3JhNWRNSXNGTG04?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-12-08T20:04:26+00:00",
-      "company_ids": [
-        "nagase"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "長瀬産業、無錫の半導体向け特殊化学品新工場着工 化学工業日報 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "5646d8fa4ae01cb5",
-      "title": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE0xaGRBXzJGUXlCNksteXZRWm1Tc280V2JBbTdJYXNfdVIxTGcxLXhzMThyUnRCTWcteUdRXzI2VklWNkhnM2lJYnM5Wnk?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-12-08T20:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "570fdb828732c4a5",
-      "title": "丸紅の大本社長「20年続く需要に投資」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8yVHB3T3NiSWtoWERqWXJWZi0tVktpSFVhSXpmU0ItcVRJTzFIZDRvSUt0eTM1S0dEYTF0S1BZOG4yX2FpR3F0ODcyQTc2Rmh4Z2dCZGphRW44ZkNVNjdJNmVQWjNuYWozTThQYQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-08T17:00:00+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "人事",
-        "投資"
-      ],
-      "summary": "丸紅の大本社長「20年続く需要に投資」 日本経済新聞",
       "source_count": 1
     }
   ]
