@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:49:25.732870+00:00",
+  "updated_at": "2026-12-28T20:29:06.891132+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,79 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "073c24ffbbc1ecc2",
+      "title": "2027年に「トップ刷新」で株価が大化けしやすい“名門日本株”5選",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1QV2tMTi1MdEotT0YyMGVrTkdXVmdNNWhoa0NYZlBmaFFlc1d0cEJxQk00YnRXcEpwVnI1NzRjSzhhU2FQa0xaSFFnME56XzQ?oc=5",
+      "source": "現代ビジネス",
+      "published": "2026-12-28T20:06:51+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "2027年に「トップ刷新」で株価が大化けしやすい“名門日本株”5選 現代ビジネス",
+      "source_count": 1
+    },
+    {
+      "id": "ceeaf7389c285e94",
+      "title": "三菱商事やオリンパス、営業利益の定義統一 IFRS採用300社超が対象",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WdTZ3SFFjdVdPdEhQVmdNUEFJX0tMX29lU3RwLTRRcFdnbDNsbGtCU0gza1VtcHFhenhnNVN5QU9wZFVOUHJ6YVZtcE4zLTBEUmI1VTg1ZXREd3R4YTM3dTh2MDY3YmJwTGFFVw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-28T20:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "就活",
+        "決算"
+      ],
+      "summary": "三菱商事やオリンパス、営業利益の定義統一 IFRS採用300社超が対象 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "93f2f872c842b2aa",
+      "title": "ファミリーマート小谷社長が社内で“3冠”達成の発破をかける真意、「14カ月連続客数減」からの脱却後に打つ次の一手",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBSQXlfN19wcmFTT04wUEU4bzRKOENXeUF0STlDWEZTY3JSYUd4SXBDOHNDSS1TLUFnM2Fvb3BtOFNoRHNObUZEd1dkLW8?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-28T19:45:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "ファミリーマート小谷社長が社内で“3冠”達成の発破をかける真意、「14カ月連続客数減」からの脱却後に打つ次の一手 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
+      "id": "f1d2ee4d9723f1f0",
+      "title": "住友商事株式会社",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5PQkstMFhpU3g5MGdjbEZaUmhaVWJnMEtWWlhjcTFYYlNRN3JaWDY2X1JiTVBnSTl1c0ZXcE4zNjNMVHhNdnJQdnV0dEpIRUpSSTBUUENyQQ?oc=5",
+      "source": "PROACTIVE（プロアクティブ）",
+      "published": "2026-12-28T13:42:47+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事株式会社 PROACTIVE（プロアクティブ）",
+      "source_count": 1
+    },
+    {
+      "id": "d844030a7c7b84bd",
+      "title": "トルコ食文化（2）住友商事トルコに見る輸入食品ビジネスの可能性 | 地域・分析レポート - 海外ビジネス情報",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aeXoxck10SVY1bzdLU0ZkaFMwRWFHMGQ4Wl9JR2lUQVRVVklZQXNoZkJ3R0FMRUhjRVRBVXRRa2l5RHVpTjFvcTZxelVLTV9Ta2pWZ3hqR09QTXZaYmRsS1RVdGF3RGdLZ0JLcmdBWm9nS0hC?oc=5",
+      "source": "ジェトロ（日本貿易振興機構）",
+      "published": "2026-12-28T11:22:14+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "海外",
+        "食料"
+      ],
+      "summary": "トルコ食文化（2）住友商事トルコに見る輸入食品ビジネスの可能性 | 地域・分析レポート - 海外ビジネス情報 ジェトロ（日本貿易振興機構）",
+      "source_count": 1
+    },
     {
       "id": "5be30cb1180312aa",
       "title": "三菱商事は、ベトナムの人々と提携し、2031年まで金利を気にせずに住宅を購入できる制度を提供する。",
@@ -252,6 +325,19 @@
       ],
       "tags": [],
       "summary": "NE株式会社、「プラスシッピング」事業の譲受を決議 三井物産株式会社と2027年３月の移管に向け協議へ コマースピック",
+      "source_count": 1
+    },
+    {
+      "id": "ae0698c334f934ac",
+      "title": "8012 長瀬産業 - 事業プロフィール",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9IbzAya1FWOGNSaDdySkJCVmJqcThRWm9OY0c2UnVxWThiYnA2UWdaWFRSMHdiallsUTVaaUE1WHlhWEwtTHZTdlJZZHlYQW56elNwMlM2NWdId05ueTlqNjloX2ticVNPNDdOOENYdk9SUEFZ?oc=5",
+      "source": "PERAGARU",
+      "published": "2026-12-28T04:57:33+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "8012 長瀬産業 - 事業プロフィール PERAGARU",
       "source_count": 1
     },
     {
@@ -8663,6 +8749,22 @@
       "source_count": 1
     },
     {
+      "id": "f31053d614efa010",
+      "title": "現地での商用化を加速するオートノマスエイトゥージー、日本の兼松から戦略的投資を獲得",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZmVGcmhReExabFlITnExc0N0cjZoeXNXNnloLXhHRXpKaUFLUnBxdjZPZ3k2TkFkRTZvc3VFazFHeHdDamRQVXVjQUhOMjQ?oc=5",
+      "source": "매일경제",
+      "published": "2026-12-09T08:00:00+00:00",
+      "company_ids": [
+        "kanematsu"
+      ],
+      "tags": [
+        "投資",
+        "海外"
+      ],
+      "summary": "現地での商用化を加速するオートノマスエイトゥージー、日本の兼松から戦略的投資を獲得 매일경제",
+      "source_count": 1
+    },
+    {
       "id": "7d304bd897a02f56",
       "title": "伊藤忠丸紅鉄鋼グループ 東京藤紅会を開催（日刊産業新聞）",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wTGlFV3RMQUN0QS14WGN4S0NiTnhjUnIxNGJGd0JDQ0FzcThraTJyYUM2NVRkMngyRDUyS0ZCbEp4ZXIyd3RuYnhuOHZiQUFrSWRFeW5XODlKZnp6MVRTMFZUX25SN2JpV0hlYnBua3BoODFKSGxadlVkQ3NOYm8?oc=5",
@@ -8752,110 +8854,6 @@
         "人事"
       ],
       "summary": "三井物産社長に山口氏＝6年ぶり交代、堀氏は会長に―来年4月☆差替(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "6e3fbbd462f2c9e4",
-      "title": "三井物産社長に山口専務執行役員＝堀氏は会長に―来年4月(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMElDdm1oMVh5WkFhMVl3dE4zai0yYU5YZS1fZkJUN1RKa0JJLVppeXptZVdjSlhKRHlvVUxNSGdrLTZWTUpneXVSOFBWNmc3azZacUk5Nm91dUdqeC1pcXRvMnZSazE0aXBZR2hwTl9EcDNZaUFUQUFvVnRUMFpmd0hTVWl3VmM?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T04:53:54+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口専務執行役員＝堀氏は会長に―来年4月(時事通信) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "e242e4232a12ea70",
-      "title": "新NISAスタート時に買った伊藤忠商事株100株は500株に。配当6回で「6万円」、評価額は買値のほぼ2倍に(LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVGZFMGhydndhRUEzWm9TM1FISDdycnhXTmpBYnprSW9ISWRuQ1d6ZjBVV2RqeDUyLWt2QWlOLWtFQ3EwREpVWXVKT1RSMC1waDVxX2JET01qM0c3b3dMb0lBNV9xN1hLRmxDTmhWR25ZVlNGeVFTSURWQzZibTZ3YzdYMmpoQ3c?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T04:15:36+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "新NISAスタート時に買った伊藤忠商事株100株は500株に。配当6回で「6万円」、評価額は買値のほぼ2倍に(LIMO) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "62a518a95458aa15",
-      "title": "CTCとINTLOOP Strategy、フィジカルAI導入の構想策定を標準3カ月で支援｜Infoseekニュース",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE84QkFVRUtDbnVjVzNvV1E1NHE0dl9EV29mNlFUeVRJY0NvcWl3RDQ3ZWltdndJZVRlb2psWktoZHI1dllnTEdpMFNMQlRPVlJOMDR0cDlxMXdfYXZOTzdaUA?oc=5",
-      "source": "Infoseek",
-      "published": "2026-12-09T04:14:41+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "CTCとINTLOOP Strategy、フィジカルAI導入の構想策定を標準3カ月で支援｜Infoseekニュース Infoseek",
-      "source_count": 1
-    },
-    {
-      "id": "4664aa3ab19d9173",
-      "title": "新NISAで2024年1月に買った伊藤忠商事株100株、分割で500株に。3年間の配当で「6万円」、特定口座ならいくら残る？",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5Qzl4RGRLRHhsZkFqVWNxOENrYklPLUo5YUE4bjNKV3ZkUFRGUWZwNTR3bjJMaGJ1RmxiaF9rYU1ESjMzbUh6X19UaGZpNHVPMlZBank5VXAzR2N1MWRPdF9kUV9jM3M5ZmNscFJPcVBEOUFZLWxlZFNlbDFMc1E?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T04:10:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "新NISAで2024年1月に買った伊藤忠商事株100株、分割で500株に。3年間の配当で「6万円」、特定口座ならいくら残る？ Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "aa1cd826e5a394a1",
-      "title": "新NISAスタート時に買った伊藤忠商事株100株は500株に。配当6回で「6万円」、評価額は買値のほぼ2倍に",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1ENUFfMG81VEVTbG1CLXVnTDJGU2ZtcWdHQm1vSllvTlBXWUdLd3lTeWRDWUZSTUZaQkdXZEFtemFlcFlabFVWR3N5eFM?oc=5",
-      "source": "LIMO | くらしとお金の経済メディア",
-      "published": "2026-12-09T04:10:00+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "新NISAスタート時に買った伊藤忠商事株100株は500株に。配当6回で「6万円」、評価額は買値のほぼ2倍に LIMO | くらしとお金の経済メディア",
-      "source_count": 1
-    },
-    {
-      "id": "3b0eebb68df9c32a",
-      "title": "三洋化成がインドに販社設立、半導体やモビリティ市場開拓：製造マネジメントニュース",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtZ1l0bVpNZUp3T2k2T3FMcklNUzJHQzBiWkYxVVRRbXM4aHNUaldXekpIajN6WndHNV9fVmRSMkFkVURGTEhMQXM1Nk1PbFBUVWU1cERCZ050TlM5eFdsTFVaLUV5NFRuVFRrN2tRNA?oc=5",
-      "source": "MONOist",
-      "published": "2026-12-09T04:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "DX",
-        "海外"
-      ],
-      "summary": "三洋化成がインドに販社設立、半導体やモビリティ市場開拓：製造マネジメントニュース MONOist",
-      "source_count": 1
-    },
-    {
-      "id": "158273024fd2d5be",
-      "title": "（追加）明和産業の売り出し概要 三菱商事やＡＧＣ、三菱ケミカルなどが放出",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DMjd5LUdLWlktMHA3MHVfN0pBSlNXVHpyLXNzTDkxSXZIOFdZODlrOVhmVHd6T3ZVZGdiLVRDYnVWeUlrLXA5bEZUdVljREJSTkN1VkRTckpBQ3RCQThleHYxQi1SN2dJV0tYZjl3Yw?oc=5",
-      "source": "TradingView",
-      "published": "2026-12-09T03:34:48+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "（追加）明和産業の売り出し概要 三菱商事やＡＧＣ、三菱ケミカルなどが放出 TradingView",
       "source_count": 1
     }
   ]
