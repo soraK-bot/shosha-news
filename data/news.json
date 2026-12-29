@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:24:22.885995+00:00",
+  "updated_at": "2026-12-29T17:38:49.789535+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -453,6 +453,19 @@
       ],
       "tags": [],
       "summary": "8012 長瀬産業 - 事業プロフィール PERAGARU",
+      "source_count": 1
+    },
+    {
+      "id": "f45d5ac78f75aec1",
+      "title": "ＮＥ---底堅い、三井物産が運営する「プラスシッピング事業」を譲受へ(フィスコ)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWTYtRWFMZFItVmlYR1U2cF9IcFg3N3Y0bWpZVjVULW1PSUdLWE9oS2MxV3VWcU51Q2gteGlNY2plTEJyQ1V3U2ZkS1NqY25NU1VvXzJPUjVqZ2JVRDVQd1B5eEx0SXhzTF9lQ2p2ZG9VTTNzSTBoTFlOVzI0STNCWmlzZm1SUUk?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-28T04:51:23+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "ＮＥ---底堅い、三井物産が運営する「プラスシッピング事業」を譲受へ(フィスコ) Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8831,21 +8844,6 @@
         "人事"
       ],
       "summary": "三井物産の社長に山口専務が昇格へ 初めてのエネルギー部門出身 (朝日新聞) Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "6b32c99448d47f29",
-      "title": "三井物産社長昇格の山口氏、エネルギー部門から初のトップ 「事業軸×地域軸で価値創造」（産経新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qYzNhYlVaOFpwbGRUQWFDSmdneS05NVZVbjk5OHRQU3N6cVBfdVFyUVkweEVlQnB0U1BZUjZGS3RyUFhhTUVOUm5OU0lIT2tIOHFuYUM5QldmdXI5ZVBQcHFFMDhBclVQSW9YUFowX25icGtHNXdQeFhfYzZ5ZWc?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T08:00:58+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長昇格の山口氏、エネルギー部門から初のトップ 「事業軸×地域軸で価値創造」（産経新聞） Yahoo!ニュース",
       "source_count": 1
     }
   ]
