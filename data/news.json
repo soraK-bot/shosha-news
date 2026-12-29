@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:06:38.901801+00:00",
+  "updated_at": "2026-12-29T10:24:22.885995+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,66 @@
   ],
   "articles": [
     {
+      "id": "caec7d1a365e132b",
+      "title": "三菱商事がモンレイサイゴンで資金調達ソリューションを発表",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUFRXzk2NmNMd0VXY3VYRVBuSU0yVXJ0Ulo0Mi1VU1hxSVRnN0VYSUVGelNOQ3JzTDc5ejh0UmVKcV9JdUVyWEd4a0xnOHZfUmhOUmdkNjZDSTJtLXJuZzB3b3RyT2VIVDM2Vko4dS1wdUxzQUctTWo2cFJaWkpIUXpWcG0taFR0dXhKakw3M0x1dDVFWVQ4TGNB?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-29T08:18:42+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事がモンレイサイゴンで資金調達ソリューションを発表 Vietnam.vn",
+      "source_count": 1
+    },
+    {
+      "id": "c9676d9f26357c46",
+      "title": "三菱電機、商業宇宙ステーションを開発する米Starlabに出資",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iUDIwZERJemJRYTZCSGcyaWhfY3luWGZicGxlNVlNd1pvVW44MmNlaVptQjhSMHJhYnA3YmFSWk9aOTlGOURjSzlua3o1U1dvTVVteHdiY3M3ZUY5ZWFfOHNrTQ?oc=5",
+      "source": "SPACE CONNECT",
+      "published": "2026-12-29T08:08:03+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "投資"
+      ],
+      "summary": "三菱電機、商業宇宙ステーションを開発する米Starlabに出資 SPACE CONNECT",
+      "source_count": 1
+    },
+    {
+      "id": "cef0c8ae9767ad30",
+      "title": "兼松の平均年収は5年で344万円増えていくら？長瀬産業は約1190万円。有価証券報告書で専門商社の上位5社を比較（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE56RlZxVGsyeFpxQXB1cW5BekpMVHRKRVVhTWhNcWNUSE1WOTVUc28wWWgtZHZzS3psUF80Mm9aUkZNa1FGVjFvLUJpV0RzM0gwbF9KM0lYZFFRaFBBTXZhSVdObEJjS1FPNU9zM3hPZWYzMUk4a1hvZnBZWllfY3c?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-29T07:45:00+00:00",
+      "company_ids": [
+        "kanematsu",
+        "nagase"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "兼松の平均年収は5年で344万円増えていくら？長瀬産業は約1190万円。有価証券報告書で専門商社の上位5社を比較（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "ef7aaafa2aea0772",
+      "title": "専門商社の平均年収ランキング2026｜兼松が約1202万円で首位、長瀬産業・岩谷産業・阪和興業など15社比較",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4tbUw2OWJpbklpbVJDaF9ncXhBZXItak9ZVXJfeFpMNWZ1d0dzZWREVEJhLUtxQkFTUXRGZVk4WVZFNU1Vekk1Z082YUk?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-29T07:45:00+00:00",
+      "company_ids": [
+        "kanematsu",
+        "nagase"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "専門商社の平均年収ランキング2026｜兼松が約1202万円で首位、長瀬産業・岩谷産業・阪和興業など15社比較 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
       "id": "2f2d36c2aa8f0c78",
       "title": "三井物産は約2059万円、伊藤忠商事の平均年収はいくら？有価証券報告書で商社・不動産など大手企業78社の上位5社を比較",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JWWFhUFJTQ20yMVhFcGx4MzBzV0I5eXJHMjh3dTZreGk4R0x6bk5tYmhxT2VVNC1NNUVTVVdhT0dZVDlTS1lSWmx1NHBuR3VRcWYxNW9VbHhzbDRmVUZaVjAtazFoTTJ4TE53ZEV5d3dZZm94NVVKNl80WXRzODQ?oc=5",
@@ -132,7 +192,7 @@
       ],
       "tags": [],
       "summary": "NE、三井物産の配送業務効率化アプリ「プラスシッピング事業」を事業譲受 ｄメニューニュース",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "47b6d072f5b0ae07",
@@ -8786,67 +8846,6 @@
         "人事"
       ],
       "summary": "三井物産社長昇格の山口氏、エネルギー部門から初のトップ 「事業軸×地域軸で価値創造」（産経新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "ea99012f6bc1b8b4",
-      "title": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に(LIMO)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUmV1aGNNaTRfejNDWmZVeFp1TkpOZWRHTk9jZnJsV3NYV3N6OVJGUDhoMG5KQkYtd1dPT2dYRDdyX255SGtXa3hPb0tXQlpVRWFqMXBiSFJPQ0ZxZndpZzN5MHB6Zk9uVGo2UWRXOWphZng1RE9md0tJLWc3S0tNN3VOWTF3cmc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T08:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "株主還元"
-      ],
-      "summary": "住友商事の中間配当「1株22円」でも80円から“減ってない”。新NISAで100株買った人は分割で400株、受取は8000円→8800円に(LIMO) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "f31053d614efa010",
-      "title": "現地での商用化を加速するオートノマスエイトゥージー、日本の兼松から戦略的投資を獲得",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBjZmVGcmhReExabFlITnExc0N0cjZoeXNXNnloLXhHRXpKaUFLUnBxdjZPZ3k2TkFkRTZvc3VFazFHeHdDamRQVXVjQUhOMjQ?oc=5",
-      "source": "매일경제",
-      "published": "2026-12-09T08:00:00+00:00",
-      "company_ids": [
-        "kanematsu"
-      ],
-      "tags": [
-        "投資",
-        "海外"
-      ],
-      "summary": "現地での商用化を加速するオートノマスエイトゥージー、日本の兼松から戦略的投資を獲得 매일경제",
-      "source_count": 1
-    },
-    {
-      "id": "7d304bd897a02f56",
-      "title": "伊藤忠丸紅鉄鋼グループ 東京藤紅会を開催（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wTGlFV3RMQUN0QS14WGN4S0NiTnhjUnIxNGJGd0JDQ0FzcThraTJyYUM2NVRkMngyRDUyS0ZCbEp4ZXIyd3RuYnhuOHZiQUFrSWRFeW5XODlKZnp6MVRTMFZUX25SN2JpV0hlYnBua3BoODFKSGxadlVkQ3NOYm8?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T07:02:37+00:00",
-      "company_ids": [
-        "benichu",
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "伊藤忠丸紅鉄鋼グループ 東京藤紅会を開催（日刊産業新聞） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "e4d6ef4cdb1ba163",
-      "title": "三井物産、6年ぶり社長交代 天然ガス畑の山口賢一郎氏が2027年4月就任へ",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zY3lPeDFoMnd0QWxNN1U4Z2VUNHlCSk9rdHFQcE9HQ3RyZEthSUNMOEhUSGpqYVVJNXVDMWpBb0hHWEE1bWZuM3ZiaHVDOFV6Y1REMjV6SmJYQWtsWTI4QXdlYTYtQzRBakV0ZnNmZThwN3Vp?oc=5",
-      "source": "BigGo ファイナンス",
-      "published": "2026-12-09T06:36:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事",
-        "資源"
-      ],
-      "summary": "三井物産、6年ぶり社長交代 天然ガス畑の山口賢一郎氏が2027年4月就任へ BigGo ファイナンス",
       "source_count": 1
     }
   ]
