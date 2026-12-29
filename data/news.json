@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:29:06.891132+00:00",
+  "updated_at": "2026-12-29T04:06:38.901801+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,61 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "2f2d36c2aa8f0c78",
+      "title": "三井物産は約2059万円、伊藤忠商事の平均年収はいくら？有価証券報告書で商社・不動産など大手企業78社の上位5社を比較",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1JWWFhUFJTQ20yMVhFcGx4MzBzV0I5eXJHMjh3dTZreGk4R0x6bk5tYmhxT2VVNC1NNUVTVVdhT0dZVDlTS1lSWmx1NHBuR3VRcWYxNW9VbHhzbDRmVUZaVjAtazFoTTJ4TE53ZEV5d3dZZm94NVVKNl80WXRzODQ?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-29T01:45:00+00:00",
+      "company_ids": [
+        "itochu",
+        "mitsui"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "三井物産は約2059万円、伊藤忠商事の平均年収はいくら？有価証券報告書で商社・不動産など大手企業78社の上位5社を比較 Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "6cb835d32e628ddb",
+      "title": "豊田通商グループ、アンゴラに自動車整備の人材育成拠点を開校…最大100名程度を同時に受け入れ",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VY0xKcmJzbEJNbG9oSVFlRjR5YW8yUWw3WFFIeDFzRWpIQWZMSEJxZEk2bjhhaTgteXBWS29oV2FZX1dvMWo5LUJOWWV0RkQ1eGprWktUeTRZMXczQlow?oc=5",
+      "source": "レスポンス（Response.jp）",
+      "published": "2026-12-28T22:30:03+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商グループ、アンゴラに自動車整備の人材育成拠点を開校…最大100名程度を同時に受け入れ レスポンス（Response.jp）",
+      "source_count": 1
+    },
+    {
+      "id": "6f316f375d3b16f8",
+      "title": "NE、三井物産の配送業務効率化アプリ「プラスシッピング事業」を事業譲受",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA2Y3d6ZE42cWoydVc2dk16YzR2eXN4T0M3amtTQ3RMYl9RbjloRlg5MUxyWldYZ1dGX2cwQlN6MWs2WnJ4enMtTUtxbHNkRlcwTThNaUFIcHI1bDluY3c1cGMwQ2pYSlluVHlwaWsxb2JpUDkyeUJpb2RaUFUzczjSAYQBQVVfeXFMUHJPRjV2X080MDlPSFZYdG5tRlhibUJmY2RWM0dheVIzdk81UEd2OFI5bnAzWFo0QmYwVmVubWFwVW94Z29OQkRVanJfRUptQllUbDgtM2RTYWdrUVJuRmdKV3dHdk1XcjhXVWZLUFVUc0pSLUxTVDBWOExFWU12QU5UcmJZ?oc=5",
+      "source": "ｄメニューニュース",
+      "published": "2026-12-28T21:57:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "NE、三井物産の配送業務効率化アプリ「プラスシッピング事業」を事業譲受 ｄメニューニュース",
+      "source_count": 1
+    },
+    {
+      "id": "47b6d072f5b0ae07",
+      "title": "「森林浴オフィス」健康や仕事にどう影響？…住友商事や東京建物、トヨタが実験",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAwYmNqaWlvM2tONjZHbElPQlRObEJZVmtwa1cwT05VY1B5QTBVYjlpOHNwcXd3Z2JEel9yazBEczBsa2NtdnVWbjVUMlNINnVnM05IdlozZnVjU2NoclBBa0h2Slk?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-28T21:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "「森林浴オフィス」健康や仕事にどう影響？…住友商事や東京建物、トヨタが実験 読売新聞",
+      "source_count": 1
+    },
     {
       "id": "073c24ffbbc1ecc2",
       "title": "2027年に「トップ刷新」で株価が大化けしやすい“名門日本株”5選",
@@ -8792,68 +8847,6 @@
         "資源"
       ],
       "summary": "三井物産、6年ぶり社長交代 天然ガス畑の山口賢一郎氏が2027年4月就任へ BigGo ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "21b951bcea7942f6",
-      "title": "丸紅、パプア産LNGの長期調達で供給網拡充",
-      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9ZQlRiNEV2VFFORC1mNTFlNGxhQW1yaHVaOUxDeFlxV2dybEEzLUZKMWZNb0ljZXE4WU96WEU0ZmxMQUNnN1IwQTZ3?oc=5",
-      "source": "LOGISTICS TODAY",
-      "published": "2026-12-09T06:20:57+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "資源"
-      ],
-      "summary": "丸紅、パプア産LNGの長期調達で供給網拡充 LOGISTICS TODAY",
-      "source_count": 1
-    },
-    {
-      "id": "a84c9d0fe67f70ad",
-      "title": "三井物産が社長交代、堀健一氏は会長へ 天然ガス畑の山口賢一郎氏が2027年4月に就任（ビジネス＋IT）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0zUmFnVE0zbkVESzdfaDZyRUcya3RmSDBFblRSbURWNmVUemtyeXhkWFhfdzR5QjRUcU9FLW15UTV4M1JhTmZxWFRtLUlsOGxUdlRDeHBzN0V6WFFVd3JTQS1CWU5vV2NGbzJXcTVBWktzYmVDbmVvbzVkMEhYRkE?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T06:10:06+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事",
-        "資源"
-      ],
-      "summary": "三井物産が社長交代、堀健一氏は会長へ 天然ガス畑の山口賢一郎氏が2027年4月に就任（ビジネス＋IT） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "34ab5bc75f690c10",
-      "title": "三井物産が社長交代、堀健一氏は会長へ 天然ガス畑の山口賢一郎氏が2027年4月に就任",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBiTGZldUVzY2V4NURIMTNmNm9nZUd0b3lUb2xRNGRzRmNmSk45N1Flb25mRi1kUE9raEkwS1JqV01LdTE2RG9fQTdhY3BYRmFxNzZj?oc=5",
-      "source": "ビジネス+IT",
-      "published": "2026-12-09T05:57:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事",
-        "資源"
-      ],
-      "summary": "三井物産が社長交代、堀健一氏は会長へ 天然ガス畑の山口賢一郎氏が2027年4月に就任 ビジネス+IT",
-      "source_count": 1
-    },
-    {
-      "id": "a09e8016f2a7c7a1",
-      "title": "三井物産社長に山口氏＝6年ぶり交代、堀氏は会長に―来年4月☆差替(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQTFSakZTTEhNTmhMc0pZeC1PcUtrYVpIdXdnaHlvNjFxbFB0VzRZV3h5bDkxbnVPTVdBNnNiYXc5a0cxamhYNGl3cmtxdkMxdk1NWERXWWYxamRnT3JDMUtsMU1HVHRjODR3TkpwaHpWM0RFcU02NVZuMm5RX0ltZFdCSVN2c0U?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T05:26:28+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口氏＝6年ぶり交代、堀氏は会長に―来年4月☆差替(時事通信) Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
