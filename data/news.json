@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:38:49.789535+00:00",
+  "updated_at": "2026-12-30T02:23:14.405995+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,52 @@
   ],
   "articles": [
     {
+      "id": "5d400f52f82f7410",
+      "title": "三菱商事、米国でIP輸出に再挑戦 「流通まで関わる」に勝算",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vZjhlSGZCLUNUUzNqbGxIMGpfaGZwYjNPNG1pQS16eDB6ekpTWWdjUGs0TTN1R2NjT2ljSnRHWHh4cmpzV1RrSGE3OTQ5bmhacjhOWFZ2VndEbUFmMHFaMEtESVZ0eUpwTEpMcw?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-29T20:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "海外"
+      ],
+      "summary": "三菱商事、米国でIP輸出に再挑戦 「流通まで関わる」に勝算 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "8ff2c84a9dc36717",
+      "title": "洋上風力､丸紅の秋田「風車稼働は想定以上」 まとめ読み",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1wMWpVTXUzc1EyMGxjdmptWUU0VU02cTk2TTVOMkRTUnI1UWlnci1uZmxFbkZJUmpNZ0o0VHNfbTBLY29XLTlrSlk0VWNVcDhiUXZLaWNkWmszS2lZMjlVelJYa2FpMkJMY1VIZV9TQVhyLVluOWg0?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-29T20:00:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "洋上風力､丸紅の秋田「風車稼働は想定以上」 まとめ読み 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "1de3c4fae10a5e65",
+      "title": "住友商事・上野社長が明かすニッケル事業撤退の真相、累計損失4000億円から得た「経験値」と独自の資源開発戦略とは？",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XVDhza0wtWkV3UlpOZ01scEd5OEN4TWUySGF0X2xOREFpNEwxSXlBcmM1T2lQNmVWY3NmVEZ2dkVNOHpKeDF6Q2xpTzI?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-29T19:50:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [
+        "人事",
+        "資源"
+      ],
+      "summary": "住友商事・上野社長が明かすニッケル事業撤退の真相、累計損失4000億円から得た「経験値」と独自の資源開発戦略とは？ ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
       "id": "caec7d1a365e132b",
       "title": "三菱商事がモンレイサイゴンで資金調達ソリューションを発表",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdUFRXzk2NmNMd0VXY3VYRVBuSU0yVXJ0Ulo0Mi1VU1hxSVRnN0VYSUVGelNOQ3JzTDc5ejh0UmVKcV9JdUVyWEd4a0xnOHZfUmhOUmdkNjZDSTJtLXJuZzB3b3RyT2VIVDM2Vko4dS1wdUxzQUctTWo2cFJaWkpIUXpWcG0taFR0dXhKakw3M0x1dDVFWVQ4TGNB?oc=5",
@@ -166,6 +212,19 @@
         "就活"
       ],
       "summary": "三井物産は約2059万円、伊藤忠商事の平均年収はいくら？有価証券報告書で商社・不動産など大手企業78社の上位5社を比較 Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "74453b135154de78",
+      "title": "補助金５３００万円超投入も、双日のタマネギ産地化３年で撤退 南国市法人解散「農地集約見通せず」 販売も低迷",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1SWnM3VnkzNUU2c25sY2tPdGFDNEpDRHVhWUZURzhnY0V1WUZsTF82RGRVRm5laHI4M0liSG9zQWFaWWwwdnFaeEhXbDNwbF81eGVvYW03RVV1VzFSMlp3?oc=5",
+      "source": "高知新聞",
+      "published": "2026-12-28T23:55:00+00:00",
+      "company_ids": [
+        "sojitz"
+      ],
+      "tags": [],
+      "summary": "補助金５３００万円超投入も、双日のタマネギ産地化３年で撤退 南国市法人解散「農地集約見通せず」 販売も低迷 高知新聞",
       "source_count": 1
     },
     {
@@ -8785,66 +8844,6 @@
       ],
       "summary": "三井物産社長に山口賢一郎氏 佐賀経済新聞",
       "source_count": 2
-    },
-    {
-      "id": "e7d8f2db02470b11",
-      "title": "日本の水力発電、テック資金で改修 Googleが東電・住商からAI電力",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44dWhTUWpLYi00Tnd3YWgxd2t6cnd2TU9wanc3ZnFZaU51NlRicGVCQURhMmlhOWkxRjdnRWgtQ2hEQ3BKVnFjcGt2Sl9KX0xGSEswV1BCUnFxYmt2NVNyN0dfUENFUTVZcXdIQQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-09T09:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "日本の水力発電、テック資金で改修 Googleが東電・住商からAI電力 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "94320ceebe3412d7",
-      "title": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん(財界オンライン)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPTG1yQ2FqS2E1eGU3MmRWVXBPb3dnSURBTkdIMGxsQUFZTWlENmp0a2hDRUtmU1dQc3IyZ1JZYjFkMTVOTGhEeFBBOTVVN05oc3R5Z0lmMElhOVg5alYycHdVTTJ1ejJkaWx0VVZrbjZrejdlbE01U3NaMTBReWFBOV9hOThoZVk?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T09:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "【 令和8年度『経営者賞』受賞・喜びの声 】住友商事社長・上野真吾さん(財界オンライン) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "9261815b711978bc",
-      "title": "三井物産の社長に山口専務が昇格へ 初めてのエネルギー部門出身",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtd1FLekMyZE81NHFjbkpkQXY3a1VreXlsUTdJNjY1aXJPV25CbTVVbVdYUjN5b3NyVURWMENtaE5FaHNEQ2hsd2l2RFRqakpuWnptN3RDUWhlWVBxSlhHcFBDQTEzMUU?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-09T08:06:10+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産の社長に山口専務が昇格へ 初めてのエネルギー部門出身 朝日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "6e028dbcb771badf",
-      "title": "三井物産の社長に山口専務が昇格へ 初めてのエネルギー部門出身 (朝日新聞)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSVNFUGIzSEZCOEhBeElZeWVYMktfbjYxckE2NFBROUVTS3pkTlBPQ3VyZUhYamZLQ1FXMk5OVEpqdzB1WjhMZXp2WGtKYnZ5dGZycnBfeHlvN21jN183dnMyZHh2UDBOMkRfOE1neERtNC1VS1BzMTh1d1ZtZVVmWDJpTU9CeF9UMTZaSXlR?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T08:06:10+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産の社長に山口専務が昇格へ 初めてのエネルギー部門出身 (朝日新聞) Yahoo!ニュース",
-      "source_count": 1
     }
   ]
 }
