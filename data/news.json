@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:23:14.405995+00:00",
+  "updated_at": "2026-12-30T10:16:18.192236+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,37 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "4c6658d5518f5c6f",
+      "title": "三菱商事は、住宅購入者と提携し、2030年と2031年までに住宅購入に伴う経済的負担を軽減することを目指します。",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVlBvTU5DX21vUDVRZ2I3SXR5cmpsNENqOHZJaHotNjBJR2QwWWphSERYSk41Tkx1ZGwxUlhxRmI3cXVRUGUzRGJ3U01Yc0VueTdoSEZqX0RuYnJUSUlyV25KbWdMTFphYXlhRlYyYzBTdTBGVnBzYWRRTGdVd3drZVNjSTY4N3JGTF95cm4yT2M5cVdQY0RLdFQ1MXhvM25VaThBLVBJVDJGYVQ0V05UQlo5dUd4Y0ZMOTJGaA?oc=5",
+      "source": "Vietnam.vn",
+      "published": "2026-12-30T09:57:50+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "三菱商事は、住宅購入者と提携し、2030年と2031年までに住宅購入に伴う経済的負担を軽減することを目指します。 Vietnam.vn",
+      "source_count": 1
+    },
+    {
+      "id": "1f8dd07fe38e958d",
+      "title": "台湾大哥大、伊藤忠商事と提携 台日4社のエコシステムで越境ICT商機を狙う",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5ZWdsc3JrWGdEb0J5bEhKTGtvYklQS1FOMXlXbUJzLWNZTHJzUFdQa081R0Z4QVpKMk1QOTRmQ3ZBb2dZMnJjb1ZwN1BXYTRpcGxkUDZtd1MwTzZ0VFVKTlJwTHJNU21mTUNKcUVVcWtLRUY3?oc=5",
+      "source": "BigGo ファイナンス",
+      "published": "2026-12-30T05:05:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "台湾大哥大、伊藤忠商事と提携 台日4社のエコシステムで越境ICT商機を狙う BigGo ファイナンス",
+      "source_count": 1
+    },
     {
       "id": "5d400f52f82f7410",
       "title": "三菱商事、米国でIP輸出に再挑戦 「流通まで関わる」に勝算",
@@ -8816,34 +8847,6 @@
       ],
       "summary": "三井物産次期社長に山口氏 初のエネルギー出身、「供給網を強く」 日本経済新聞",
       "source_count": 1
-    },
-    {
-      "id": "97c0f11b4c3b16f0",
-      "title": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価2,700円に引上げ（日系中堅証券）(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkJMckMtd0hlN0FrR1FFbk0xQ2V2UHRONW02UG9iQk1GVGN0UXNvS1U4NDliWXo0WkE4eXZ3ZTFwYVFDekhYNW9feFV1SFkxWWcxLWJwTjVEUmRRMndTQmc1WDhJdzJtYlRBQWhLNlJFLXJSbWRJT3RKOGdiV2ZsNnoySldKYkU?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T10:11:17+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【アナリスト評価】伊藤忠商事、レーティング強気を継続、目標株価2,700円に引上げ（日系中堅証券）(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "ef22137faec41f46",
-      "title": "三井物産社長に山口賢一郎氏",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE44S2YtQUFNQUhZOG00dUFUd0RkYTZnRVpRNmczemNSQVhhZFVYckVWUUFqNkwzNmVIbmJlUkV6cWRSRU5PY3lZT0RYTHZEdGpz?oc=5",
-      "source": "佐賀経済新聞",
-      "published": "2026-12-09T09:13:25+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口賢一郎氏 佐賀経済新聞",
-      "source_count": 2
     }
   ]
 }
