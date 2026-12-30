@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T10:16:18.192236+00:00",
+  "updated_at": "2026-12-30T17:23:43.002089+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,58 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "ddb98df483ee8f49",
+      "title": "豊田通商が反発、前日比1.39％高の6415円で取引を終える",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9BOEZHX3c1eUVzR0h0LWI5eFNUWFZuTVlXdVpzbFE3Vm1GamRielptWjFjTUYtdUJWbUY1TXRCZzdZVFpFdzhNNlNQNzh4eVhNV01vQmJJQlFDMVVBaG41UFhmNA?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-30T12:09:07+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "豊田通商が反発、前日比1.39％高の6415円で取引を終える 재경일보",
+      "source_count": 1
+    },
+    {
+      "id": "f7ac3ff5da8fb8ec",
+      "title": "住友商事が反発、前日比1.62％高の1723.5円で取引を終える",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9mcWFfM1NVb2pEbUFEU3JTQmwyYm9nMnZNaExnd1d2ZFIwZG9uZFRHUUF1d1lKclFTT0RUTkhuX054UG9IQnJINXJPQ1UwemlabWpVbEJSUFdOYjFhOEhYdjMwUQ?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-30T11:41:07+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "住友商事が反発、前日比1.62％高の1723.5円で取引を終える 재경일보",
+      "source_count": 1
+    },
+    {
+      "id": "b9f57e8783ff6809",
+      "title": "三菱商事が続伸、終値は1.75%高の5283円",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqNVNHMmNBREdTQzhhcVNOMWlFamt6d0JEdzJIZ0p6c2hjRWE2bGQ3di1rRTJhRjhyaklncF9GQzNOVmQySG02MzdNNDRjVzdsdW5leDgtRXJvaWZCNXEyMVQ1MA?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-30T11:18:08+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "三菱商事が続伸、終値は1.75%高の5283円 재경일보",
+      "source_count": 1
+    },
+    {
+      "id": "37bfd578d3f6d64f",
+      "title": "三井物産が反発、終値は1.87%高の4966円",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBwY3Q3Z1YzaWlhRm94RzVSdmJhS0pjMUNoM0dTcFlYZGh6RDNoNGo3alVXN2VUYjdxQUZhOExtQ1NUYjNKVVdKRnVKbU1WUHdSNVlGSmF4MEU5Uy1NUUVwYkltMA?oc=5",
+      "source": "재경일보",
+      "published": "2026-12-30T10:32:06+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産が反発、終値は1.87%高の4966円 재경일보",
+      "source_count": 1
+    },
     {
       "id": "4c6658d5518f5c6f",
       "title": "三菱商事は、住宅購入者と提携し、2030年と2031年までに住宅購入に伴う経済的負担を軽減することを目指します。",
@@ -8786,66 +8838,6 @@
         "人事"
       ],
       "summary": "三井物産社長に山口氏（時事通信） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "6aed2471a574e29e",
-      "title": "三井物産社長に山口専務執行役員（時事通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwc28wbUd5cWtJYm9oYlNQLXI3THQxd2hNZUVIazdqZnR3X2V4OFNBa0RuZDZ6OXlBdEtzS2ZYRnRta2JLNzF0X21nTGtRVG5rNUZaVlhkYUNLalhNZlh4d1hSZURfeHRPakQ3Q0oyTjZaa25Qakk1NEEta1VXczQ?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T11:00:33+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口専務執行役員（時事通信） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "4cbc5b4c7844ffbb",
-      "title": "三井物産の山口賢一郎次期社長 実直さの中に秘めた闘志",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5lWmFDZWt0REJPbnB0bWFkTU1UNEk5amx2OUpJWU9IVkxMTFBOcXE1NS1iMmxIUVZrdm5uU3ZtQ1JDMjBTcmZFX2xjZkt2a0JpeGVsYXhfUU96SkVpRVAtYW55ckd5MFpOYmw4Zg?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-09T11:00:28+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産の山口賢一郎次期社長 実直さの中に秘めた闘志 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "7d98f15e5646911e",
-      "title": "三井物産の山口次期社長「新たな勝ちパターン見えている」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE05bDRsRldxdGViOEI3OG1jUndtOEdvLVg4MW51bXRiTi1vd0JLSWpEYk1SdDRTNU1HT1otNWhSQUpMLVBaT3lFb2tPVjROUEFMU3YwR1RZSUZrcGpQNUtLNk8ySFpqRFBZcmxUWA?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-09T11:00:15+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産の山口次期社長「新たな勝ちパターン見えている」 日本経済新聞",
-      "source_count": 1
-    },
-    {
-      "id": "d6778c8200278412",
-      "title": "三井物産次期社長に山口氏 初のエネルギー出身、「供給網を強く」",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xemtlQzk2VEtOZVpTQ24tZWZCTGdpOF8tZG5SMWJRMnlKNXl2U1R6bWkwYUtON01fU19jUXZyaXJIZVcydWxaeXlvNnVyUTIxb20wS3hGYWIxNDBiRC1JZ2d5U0xyZ0JCWFVDQQ?oc=5",
-      "source": "日本経済新聞",
-      "published": "2026-12-09T11:00:09+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産次期社長に山口氏 初のエネルギー出身、「供給網を強く」 日本経済新聞",
       "source_count": 1
     }
   ]
