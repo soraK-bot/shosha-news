@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:23:43.002089+00:00",
+  "updated_at": "2026-12-31T02:06:57.898865+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,47 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "7f93f4b749fb4152",
+      "title": "伊藤忠商事、次世代燃料候補のアンモニアに照準…製造から船の建造、供給拠点整備まで",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZbjRxU1FNT2VrMEpWRkFXeVBFNzdFWi02eGJoYlFqQml4ZjhpYUlheHlIcjVNZ2VQTDh3eWsxVmN0dUlWRkxEVUtLOW9zMUU3SFN3bDhFb2FPMmQ3b0JKeTZ6aEs?oc=5",
+      "source": "読売新聞",
+      "published": "2026-12-31T01:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "脱炭素"
+      ],
+      "summary": "伊藤忠商事、次世代燃料候補のアンモニアに照準…製造から船の建造、供給拠点整備まで 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "0dcde219655c421b",
+      "title": "【米のキューバ攻撃】力の外交、新たな火種も 日本には重い問い 丸紅ワシントン事務所シニア・マネージャー 上原聡",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1IR0RSR3B4ZHk4RmNYOVFVOVV2ZWhMcG04c09ncUFHcXp6V0lJNHotM1YtWEVDT3ZKR2dqWHB5WjJKdW0xbF9hX3ZuWnM5Tk1xcFRSbENVVXJiU0VVdWc?oc=5",
+      "source": "沖縄タイムス社",
+      "published": "2026-12-31T00:50:00+00:00",
+      "company_ids": [
+        "marubeni"
+      ],
+      "tags": [],
+      "summary": "【米のキューバ攻撃】力の外交、新たな火種も 日本には重い問い 丸紅ワシントン事務所シニア・マネージャー 上原聡 沖縄タイムス社",
+      "source_count": 1
+    },
+    {
+      "id": "2f596aa9fbf691a0",
+      "title": "伊藤忠株が8年連続上昇 6年連続はメガバンクなど金融目立つ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icFRBczVhbE1jQ2tCWnVLenNNUDZXLVpLVlZRVjV1c2p6eEJVRXN5TkZUSzV5SlRrNHRXcnpoWnREbG9senRoRFB3QWtiOEpDZGlQeHJRckhEUWxoa2VyNk5JaS1hVGJkMWdqSQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-30T19:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠株が8年連続上昇 6年連続はメガバンクなど金融目立つ 日本経済新聞",
+      "source_count": 1
+    },
     {
       "id": "ddb98df483ee8f49",
       "title": "豊田通商が反発、前日比1.39％高の6415円で取引を終える",
@@ -8793,51 +8834,6 @@
       ],
       "tags": [],
       "summary": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "26a680b928dcd73b",
-      "title": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBPRkNoTk1PSnZJVmxiV3ZzRG9WZ2FydnM1a0tzXzdyVF9PT3FsUmFVTEdtS1lraEtfb3dWd3dIMGVTdWZFVzNwYkdOclh2Vk55LUQ2NkE0SQ?oc=5",
-      "source": "TBS NEWS DIG",
-      "published": "2026-12-09T11:57:25+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表 TBS NEWS DIG",
-      "source_count": 1
-    },
-    {
-      "id": "1c6e3af4758a7589",
-      "title": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表（TBS NEWS DIG Powered by JNN）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RWVXTEgxM3BNTUNYM1FZd2JSWXZkZElFTU9oMllabDdVZGtmYkZRWWpwQTdkdXFFQUozNXhPWnMtMUVFZTY0Wnp1U290TUVKeW4zSENFd09rcXhVdUJPRDZ4SEQyNHJhdmRHb3N2aklwaHdjbE9fSXF3VkV5SDg?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T11:56:48+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表（TBS NEWS DIG Powered by JNN） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "184030c63d5e76c5",
-      "title": "三井物産社長に山口氏（時事通信）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBkQ2JmaEF1MjRzdTkzblE0eW90V1l4dFJLVE9BNlo3aUFFLUdmV1V3SWpWSVBiNHUwLUNPLWxGcG4weDE1TzVMQXhkYkdDNGJuMDVVaE96aDBDdkh6Z283TkhWUTZLNHpka0NRZTlqZ1p0SWt6MjZDRVMxbW5xN3c?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-09T11:00:37+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口氏（時事通信） Yahoo!ニュース",
       "source_count": 1
     }
   ]
