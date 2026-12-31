@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:06:57.898865+00:00",
+  "updated_at": "2026-12-31T10:09:21.520290+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,21 @@
   ],
   "articles": [
     {
+      "id": "5c1649bde503ecfa",
+      "title": "日本の商社はなぜ北米で電池リサイクルを手がけるのか――豊田通商とLGエナジーソリューションの合弁を読み解くウェビナーを開催",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14YVVPWFpJMUZPQWJHaC1VMWhTSmIxcFRDeXMtamFsNVpyWHZLbjJjNVVzY09jTXVxb0xCQUVVQWl1Mnd0SXJIeXJEUDBHSVZvdGlIVjQ3bmtPNEs3YWpBbUJhUkwxSjR1M0VJ?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-31T09:00:02+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "日本の商社はなぜ北米で電池リサイクルを手がけるのか――豊田通商とLGエナジーソリューションの合弁を読み解くウェビナーを開催 PR TIMES",
+      "source_count": 1
+    },
+    {
       "id": "7f93f4b749fb4152",
       "title": "伊藤忠商事、次世代燃料候補のアンモニアに照準…製造から船の建造、供給拠点整備まで",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZbjRxU1FNT2VrMEpWRkFXeVBFNzdFWi02eGJoYlFqQml4ZjhpYUlheHlIcjVNZ2VQTDh3eWsxVmN0dUlWRkxEVUtLOW9zMUU3SFN3bDhFb2FPMmQ3b0JKeTZ6aEs?oc=5",
@@ -116,9 +131,11 @@
       "company_ids": [
         "marubeni"
       ],
-      "tags": [],
+      "tags": [
+        "DX"
+      ],
       "summary": "【米のキューバ攻撃】力の外交、新たな火種も 日本には重い問い 丸紅ワシントン事務所シニア・マネージャー 上原聡 沖縄タイムス社",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "2f596aa9fbf691a0",
@@ -131,6 +148,19 @@
       ],
       "tags": [],
       "summary": "伊藤忠株が8年連続上昇 6年連続はメガバンクなど金融目立つ 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "9057451f1f7c36ea",
+      "title": "26年の株高記録 伊藤忠は8年連続、6年連続はメガバンクなど金融目立つ",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1icFRBczVhbE1jQ2tCWnVLenNNUDZXLVpLVlZRVjV1c2p6eEJVRXN5TkZUSzV5SlRrNHRXcnpoWnREbG9senRoRFB3QWtiOEpDZGlQeHJRckhEUWxoa2VyNk5JaS1hVGJkMWdqSQ?oc=5",
+      "source": "日本経済新聞",
+      "published": "2026-12-30T19:30:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "26年の株高記録 伊藤忠は8年連続、6年連続はメガバンクなど金融目立つ 日本経済新聞",
       "source_count": 1
     },
     {
@@ -706,6 +736,19 @@
       "source_count": 1
     },
     {
+      "id": "0f8193fb1b9b08b7",
+      "title": "【移転】常盤橋タワーで2300坪超、長瀬産業",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE04NTdXbFM0N2ZzMmk1ODhyVGVqZGtFNmV0NXdzZG1jQjAxWHI0aTQtMU1QTE1QUmRLSlVSeF9kSUJkOTVBTTdIcTdGZ3dZSVF4VFN3NTBDNHhoMlJNbnZlWDJ3?oc=5",
+      "source": "日経不動産マーケット情報",
+      "published": "2026-12-28T01:16:13+00:00",
+      "company_ids": [
+        "nagase"
+      ],
+      "tags": [],
+      "summary": "【移転】常盤橋タワーで2300坪超、長瀬産業 日経不動産マーケット情報",
+      "source_count": 1
+    },
+    {
       "id": "800245faf9979503",
       "title": "マリン・プロフーズ 資本連携でメディカルフード強化 伊藤忠商事、ロート製薬が出資",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1uUUpmQXUtdGdqQVo5RFhWLWhEQ0VLM3RfbkRJMmVTSGNEUGsyR2duc2lUNnZxOG9oY1hYMWxZVjdnWXNtd1BoeTBVRmFyZHRfQjYwcVh1VzNDYUFscnppZjY0ekM?oc=5",
@@ -770,6 +813,23 @@
       "source_count": 1
     },
     {
+      "id": "92e695ae6c7b51d4",
+      "title": "“非資源商社”の伊藤忠が資源投資の拡大を狙う真意とは？石井社長が明かす「財閥系に打ち勝つ」秘策 | 総予測2027",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE12VEFMdzR5TllCeE1EZS1DWHc5MUhUZXo1V2hqdHJOUGF3blJPX1gxek8tXzZNaVRDZU53MGczblFYWHFGRDFHYkVTeTc?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-27T19:45:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事",
+        "投資",
+        "資源"
+      ],
+      "summary": "“非資源商社”の伊藤忠が資源投資の拡大を狙う真意とは？石井社長が明かす「財閥系に打ち勝つ」秘策 | 総予測2027 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
+    {
       "id": "86efdf1eeb5036e7",
       "title": "商社・卸売業界「3年後の予測年収」68社ランキング【2026年版】トップは2000万円超え！三菱商事、三井物産、伊藤忠は何位？《再配信》 | 今だからこそ読みたい！注目特集",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zbExobTZqTGlRcUZoT1hvTVFRWUhHUmsyNGZYZk9pSi1fSjM0UWxROU91OUlnbXdWZ0Y3UVZka0ZaX0ZBN3h1ckZ4QnA?oc=5",
@@ -799,6 +859,21 @@
         "DX"
       ],
       "summary": "丸紅課長、空港であふれた涙／勝間和代 AI時代に「手に職」は必要？ 日本経済新聞",
+      "source_count": 1
+    },
+    {
+      "id": "835d9b817edb475a",
+      "title": "キリンビバレッジ・京都府舞鶴市・豊田通商が「ペットボトルの水平リサイクルに関する協定書」を締結",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5SY1U5dHB1cDVUZHdVNmIwNWJ4Y0dqcmpTQnh6QS1jRVYxaUZWbFQySHFzOURJNDJTa1pIZnRqWExoMVpkazI1SmNLTHdkVFV4dTZTdGV5clVJQzJ6T3djVEdkVXA4U1F1dE9z?oc=5",
+      "source": "PR TIMES",
+      "published": "2026-12-27T09:00:00+00:00",
+      "company_ids": [
+        "toyotatsusho"
+      ],
+      "tags": [
+        "提携"
+      ],
+      "summary": "キリンビバレッジ・京都府舞鶴市・豊田通商が「ペットボトルの水平リサイクルに関する協定書」を締結 PR TIMES",
       "source_count": 1
     },
     {
@@ -8760,80 +8835,6 @@
         "決算"
       ],
       "summary": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター note",
-      "source_count": 1
-    },
-    {
-      "id": "d29cf612b3a848cc",
-      "title": "三井物産社長 山口氏が昇格 堀氏 代表権ある会長に",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE83aWJCSFdCWDFsS2RwSklsSUlOQmdVN0d6Snk1bGxKQXFVQ2szcHRFN2VWbmxuMlh4WHozMWtadTQzVGVCWWdVampRXzcyOWxPVHFudUswYW1WZjVxR3c?oc=5",
-      "source": "沖縄タイムス社",
-      "published": "2026-12-09T18:57:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長 山口氏が昇格 堀氏 代表権ある会長に 沖縄タイムス社",
-      "source_count": 1
-    },
-    {
-      "id": "909a9253a9551693",
-      "title": "新社長 三井物産 山口賢一郎氏",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1UY1JBMmFvSWRMNFg1Y2k0RGRUY0h4R1dUTGlnUFNQd0FLa1pMX0dZeVhILXFqTjlwRE4tWUM0MllEcFVwVWlmTmZnY2c5VGFFeW1McmhseVp1SFVnNmExMEQxR2VuTXRK?oc=5",
-      "source": "毎日新聞",
-      "published": "2026-12-09T17:01:12+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "新社長 三井物産 山口賢一郎氏 毎日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "ab29842db4722b58",
-      "title": "丸紅、米ヘアケアブランドのキッチュ（Kitsch）を買収",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxZ2VteWRqd2N4SzU1ZlphRlhSeERwVHROZmlJQlNLX2NRbXJLR093TlctQzF4cG5zOUZXY01kVGJHV1RzeDNJTmVDR0h0Yk1sNU92SWc4MHlLaEtId2xEeDlhaXIwMHlSSnRpSm03MmtmNlQxdkREQTBhSWtZSFU?oc=5",
-      "source": "Oui Speak Fashion (OSF)",
-      "published": "2026-12-09T15:44:47+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [
-        "M&A"
-      ],
-      "summary": "丸紅、米ヘアケアブランドのキッチュ（Kitsch）を買収 Oui Speak Fashion (OSF)",
-      "source_count": 1
-    },
-    {
-      "id": "ba14d53c0970bf5d",
-      "title": "三洋化成、豊通と合弁で印に販売会社設立",
-      "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE52ZDdHa2t1bnlEWHUxYk11dHdFSEpwNFZ2LU5MSUIzRjhWSnhFVzQ5T1VkYjJRTHpFWWZDMk1xMUdlbUFVc3c?oc=5",
-      "source": "NNAアジア",
-      "published": "2026-12-09T15:00:00+00:00",
-      "company_ids": [
-        "toyotatsusho"
-      ],
-      "tags": [
-        "提携",
-        "海外"
-      ],
-      "summary": "三洋化成、豊通と合弁で印に販売会社設立 NNAアジア",
-      "source_count": 1
-    },
-    {
-      "id": "1cdd7c2ce718a537",
-      "title": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNc01SQ3c3VlV2QVhrcUs4MlRreE0zQnRMWkJIcUk5dE5FbE1PVzhhMDRxb1pET3pJWmVJdkdxUmNuV3A3b2dFUUhPbHpqSVpzMkZoVWMzUmJkbGEzVjBFQWxXTW11VGdtSEN5TU1zZnFNQzN1Zll0TWN1cEJodEZrQkRORzZIb0U?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-09T13:46:41+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "【アナリスト予想】伊藤忠商事、27年3月期経常予想。対前週0.7%上昇。(アイフィス株予報) Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
