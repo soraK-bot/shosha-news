@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:09:21.520290+00:00",
+  "updated_at": "2026-12-31T17:37:44.376462+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,19 @@
   ],
   "articles": [
     {
+      "id": "1769931380d7cef4",
+      "title": "青砥町に研究開発新施設 全国４例目、29年春開業へ 三菱商事系が昨冬発表",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VMWNvNDN3bWNFSy1kZFlDa0tvdmZfRlpyN1Y5d1VGU3hCWFcxTjBkVVBIVlVEY1lmWUQzaWxXcGRZQWp6RGZUWm5RNXhxNmVkNnZ5VlJLRk0zbnhsckc1ekpYcGs?oc=5",
+      "source": "タウンニュース",
+      "published": "2026-12-31T15:00:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [],
+      "summary": "青砥町に研究開発新施設 全国４例目、29年春開業へ 三菱商事系が昨冬発表 タウンニュース",
+      "source_count": 1
+    },
+    {
       "id": "5c1649bde503ecfa",
       "title": "日本の商社はなぜ北米で電池リサイクルを手がけるのか――豊田通商とLGエナジーソリューションの合弁を読み解くウェビナーを開催",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14YVVPWFpJMUZPQWJHaC1VMWhTSmIxcFRDeXMtamFsNVpyWHZLbjJjNVVzY09jTXVxb0xCQUVVQWl1Mnd0SXJIeXJEUDBHSVZvdGlIVjQ3bmtPNEs3YWpBbUJhUkwxSjR1M0VJ?oc=5",
@@ -105,6 +118,21 @@
         "提携"
       ],
       "summary": "日本の商社はなぜ北米で電池リサイクルを手がけるのか――豊田通商とLGエナジーソリューションの合弁を読み解くウェビナーを開催 PR TIMES",
+      "source_count": 1
+    },
+    {
+      "id": "6025d0f5909eaacd",
+      "title": "宇宙で実証された国産半導体技術を、地上の産業へ（JFE商事エレクトロニクス株式会社 プレスリリース）",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tb05mS2hLb21wTFg4d0NoZzlmUW5GZTRHYjZlVGRCbXV1aUlTb3E1TDQ5ZjZ0ZUdxQ1Z6Zk02U0FSRUhHbW05d3BOem5reU55VHNxbg?oc=5",
+      "source": "財経新聞",
+      "published": "2026-12-31T05:48:13+00:00",
+      "company_ids": [
+        "jfeshoji"
+      ],
+      "tags": [
+        "DX"
+      ],
+      "summary": "宇宙で実証された国産半導体技術を、地上の産業へ（JFE商事エレクトロニクス株式会社 プレスリリース） 財経新聞",
       "source_count": 1
     },
     {
@@ -8805,36 +8833,6 @@
         "人事"
       ],
       "summary": "［登場］初のエネルギー畑出身…三井物産新社長 山口 賢一郎氏 ５８ 読売新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5be9008c385b801f",
-      "title": "三井物産社長に山口専務が昇格 来年４月１日付",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CQ0hYVjVORUR5U0NWSk9UOHNvelZPc0E0cjVuSUdKWGw0Zl9JdXg5anh2bktEMm5CbnQ1Z3NnRHFTVWNKb2NFQ191VDNjampUdktqR2dNN2c2TVNMTmc?oc=5",
-      "source": "福井新聞社",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口専務が昇格 来年４月１日付 福井新聞社",
-      "source_count": 1
-    },
-    {
-      "id": "27579ed3c19ae749",
-      "title": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GX0M4ajE1eVFOYUpLWldTUld1VXZlcTZZMjBISVJHdUpWZVh6X3FIaWVNQXpZRXlkOGRxM3g0dDlNQWFtS1l0ZzB0d3VCdUIweFlVZURtVzY0N0k?oc=5",
-      "source": "note",
-      "published": "2026-12-09T19:56:18+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター note",
       "source_count": 1
     }
   ]
