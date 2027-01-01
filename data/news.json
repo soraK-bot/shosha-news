@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:23:21.104155+00:00",
+  "updated_at": "2027-01-01T10:39:35.622779+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -93,6 +93,66 @@
   ],
   "articles": [
     {
+      "id": "3fc460f74c3a57a3",
+      "title": "【3月権利】三菱商事株を2027年の新NISAで100株買ったら、6月に入る配当はいくら？特定口座との「手取り差」も試算(LIMO)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNX1N0aTQ5bFRZcUZQTmluZmtzUVd1aDc2N1NQemNNQUtxVG1Fcmk4MkZFd2E4b2FaOUk5a1FXY1ExbHp4WEw1cWUzQ0dhQVlLdV9FbmVONzYyZTA0VElNR1AwTUVZZWJ4TFJVMVU0UlRFRjBlYXQ5dy1ucG5NNTc5ekpTZWNGU2s?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2027-01-01T05:45:35+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【3月権利】三菱商事株を2027年の新NISAで100株買ったら、6月に入る配当はいくら？特定口座との「手取り差」も試算(LIMO) Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "1cb1819ee39dedab",
+      "title": "【3月権利】三菱商事株を2027年の新NISAで100株買ったら、6月に入る配当はいくら？特定口座との「手取り差」も試算",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1pRFBDVXpQYjlSckNrY2UwYm5KdEVWTGZkNDNtdGk4T3VqMTRlZ19NNGJwMHpsWXNrMFFmRlNOU1VvOW1aSTdILTdjdWY?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2027-01-01T05:40:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【3月権利】三菱商事株を2027年の新NISAで100株買ったら、6月に入る配当はいくら？特定口座との「手取り差」も試算 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "3fa10275b2bad998",
+      "title": "2027年の新NISA枠がスタート。三菱商事株を100株買ったら、期末配当はいくら？減らさない「累進配当」も確認（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb182eGNiMzNjUEZ0UkRIQXV4bWkxU3ExNUZ3RzZPcnhXOXk3UUlZVVRZdWJ5aV9BSXVRQjlWR1R3eHVZek4xdmEzZlhsbmZEVjU5ek5ubm04Smk4Yk5jUWlKT2FuamltZ1Q5VHg4UHVhX3pTZGJpRkh6THdmTERKaUJiZV84bmdFSlhVaXN3?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2027-01-01T05:40:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "2027年の新NISA枠がスタート。三菱商事株を100株買ったら、期末配当はいくら？減らさない「累進配当」も確認（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "ffb2d4c0b2eb0b56",
+      "title": "41歳で病に倒れ､44歳で社内の猛反対にあい､41歳で突然社長に…伊藤忠､ANA､茅乃舎のトップが｢40代の試練｣でつかんだもの【経営者の分岐点3選】",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZUVBrR1BOMXR0V19xdkhwVFMtRVFXRVEyYlVSVVdUVFg5Q2FlY0ttSzc5cFpmX2dxZDh1VkRSSDFCdXRfZVFsd2d1dkc5LU9CMXJ0TTJpVzY?oc=5",
+      "source": "PRESIDENT Online（プレジデントオンライン）",
+      "published": "2027-01-01T03:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "人事"
+      ],
+      "summary": "41歳で病に倒れ､44歳で社内の猛反対にあい､41歳で突然社長に…伊藤忠､ANA､茅乃舎のトップが｢40代の試練｣でつかんだもの【経営者の分岐点3選】 PRESIDENT Online（プレジデントオンライン）",
+      "source_count": 1
+    },
+    {
       "id": "0e2abdd2186ff46c",
       "title": "「2028年卒 秋冬期 就職人気企業ランキング」発表。最上位校生の43.9%が総合商社を志望、豊田通商・双日・兼松などが躍進し、\"商社人気\"が5大商社以外にも広がる",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxY3owWkJQN3ZiSmtHYkw3aGFXTU0zNVU2Mm9DQjkwWjlDMmZ5TzRON0RFZGF4S05YV0pTZWtyR0xEa2lZUmV3OUFaeG1yRkk2Y3VrTEJseU85RTlNVklXWkl5UTNYVFhUN2V3?oc=5",
@@ -105,7 +165,7 @@
       ],
       "tags": [],
       "summary": "「2028年卒 秋冬期 就職人気企業ランキング」発表。最上位校生の43.9%が総合商社を志望、豊田通商・双日・兼松などが躍進し、\"商社人気\"が5大商社以外にも広がる PR TIMES",
-      "source_count": 1
+      "source_count": 2
     },
     {
       "id": "998222a7a4a991b3",
@@ -8773,66 +8833,6 @@
         "人事"
       ],
       "summary": "三井物産社長に山口賢一郎氏 6年ぶり交代、堀健一氏は会長に 来年4月（時事通信） Yahoo!ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "06790c37655413e4",
-      "title": "三井物産（機構・人事）",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5aTNpcGs2MnlXVElkeGJWVmdiQUFDaXdnX2Fqa2NGWHhEenlUd0R2OWVrc194RjBSV19TMV91MjMtTHM5OXRvYmJpMUFHVzRBYmxZ?oc=5",
-      "source": "化学工業日報 電子版",
-      "published": "2026-12-10T00:32:34+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産（機構・人事） 化学工業日報 電子版",
-      "source_count": 1
-    },
-    {
-      "id": "c4fdc210d1eb709a",
-      "title": "東京電力ＨＤ－底堅い Ｇｏｏｇｌｅが東電・住友商事からAI電力＝日経(トレーダーズ・ウェブ)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOaDhBYWZsbzlyc1lPQ1FRQm5KRmdSd29DSEtxYzRCb3J4RnBGOTVaQjU4X2YybFFtWG93YzJicVY0Y0pVN3k5VWFVd0FjSWhhbUhoQmEzQjVrenJ6ZXphcTFrMFkxRklHWjNQVGhLVG14ODRfZXRvS2JJbDZ1ZlZRSmJidnRDQ3c?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-10T00:05:03+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [
-        "DX"
-      ],
-      "summary": "東京電力ＨＤ－底堅い Ｇｏｏｇｌｅが東電・住友商事からAI電力＝日経(トレーダーズ・ウェブ) Yahoo!ファイナンス",
-      "source_count": 1
-    },
-    {
-      "id": "2f33854dc4e51a8e",
-      "title": "三井物産社長に山口賢一郎氏 ６年ぶり交代、堀健一氏は会長に―来年４月",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1I0YTlzTnhDQUFtUE1KbzVQMERiZHNubGFkTDBMNk5idEpFOXpzUjdwWXE2a0hmN1BiUC1IdmdoNGhZUExnM2tIWndLTzBxeGdkd0JRTmtGaVZtdXpTd1lIVEJSQ0oxZTF6TmV4cjNqRno3b3RXRTlnZ1VKXzFmSWV3?oc=5",
-      "source": "時事ドットコム",
-      "published": "2026-12-09T22:46:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口賢一郎氏 ６年ぶり交代、堀健一氏は会長に―来年４月 時事ドットコム",
-      "source_count": 1
-    },
-    {
-      "id": "dfc1e3b345d203a7",
-      "title": "＜人事＞三井物産",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9wRHhYQ2lCODRzNDFtcTBsaV9FM05iQWx5cXBnR0t0dG5IQXV0WmJNUXpWaV9xQVU0ZHlTbHU5SUxXcGc3eEx1bk9aazFqZkswcmJzX1FFMGRlX1F6RlVqblNpWkV4bHhvVktOVk5ucXBJQ2xGQ3c?oc=5",
-      "source": "産経ニュース",
-      "published": "2026-12-09T21:52:11+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "＜人事＞三井物産 産経ニュース",
       "source_count": 1
     }
   ]
