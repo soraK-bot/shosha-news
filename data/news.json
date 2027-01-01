@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T17:37:44.376462+00:00",
+  "updated_at": "2027-01-01T02:23:21.104155+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,67 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "0e2abdd2186ff46c",
+      "title": "「2028年卒 秋冬期 就職人気企業ランキング」発表。最上位校生の43.9%が総合商社を志望、豊田通商・双日・兼松などが躍進し、\"商社人気\"が5大商社以外にも広がる",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxY3owWkJQN3ZiSmtHYkw3aGFXTU0zNVU2Mm9DQjkwWjlDMmZ5TzRON0RFZGF4S05YV0pTZWtyR0xEa2lZUmV3OUFaeG1yRkk2Y3VrTEJseU85RTlNVklXWkl5UTNYVFhUN2V3?oc=5",
+      "source": "PR TIMES",
+      "published": "2027-01-01T01:00:02+00:00",
+      "company_ids": [
+        "kanematsu",
+        "sojitz",
+        "toyotatsusho"
+      ],
+      "tags": [],
+      "summary": "「2028年卒 秋冬期 就職人気企業ランキング」発表。最上位校生の43.9%が総合商社を志望、豊田通商・双日・兼松などが躍進し、\"商社人気\"が5大商社以外にも広がる PR TIMES",
+      "source_count": 1
+    },
+    {
+      "id": "998222a7a4a991b3",
+      "title": "【伊藤忠商事の株価】12月30日の終値は「2393円」年間の配当予想は1株44円、7年前は17円だった。配当推移を見る (LIMO)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZUkzcFpUTlloa1g5ejZxT2tTMmoxSmRQTGZOc0JIc0NaU0RJOFpmd09lRkgxMzRaN0FqOFZ0bGNPeV9hcHRhclBxcVF6TmtTZFpka3NRY3pwd2dKbzlSbGlmWWtUZFJLSUVNWjhNbE1YNndpOWJHNWFSSjJEV05Yc212RzRsX3FJMnc4amxR?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-31T21:19:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【伊藤忠商事の株価】12月30日の終値は「2393円」年間の配当予想は1株44円、7年前は17円だった。配当推移を見る (LIMO) Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "64c58df38b15e144",
+      "title": "【伊藤忠商事の株価】大納会の終値は「2393円」年間の配当予想は1株44円、7年前は17円だった「1年間の株価の値動き」も一覧で見る",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jQ0V2czc2ekdkb2kwTzBDR29FWS1lbzR3NjNYWEdkd2puUUdJRWV0ZmRMTDFxSzRzQkNhV1NoQW4wZ1ZvWHB3eHg2R1Q?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2026-12-31T21:19:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【伊藤忠商事の株価】大納会の終値は「2393円」年間の配当予想は1株44円、7年前は17円だった「1年間の株価の値動き」も一覧で見る LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
+    {
+      "id": "a38eba0e425db6d2",
+      "title": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE05V2xBdDNsYTRZMk43NTQtNTdia3Q3czNUamdtQi1FQVFMNHRwa3V1RVJhejN1MTEzV21ZTVlsZTdmVXNnY0VGaE1sbEg?oc=5",
+      "source": "ダイヤモンド・オンライン",
+      "published": "2026-12-31T19:50:00+00:00",
+      "company_ids": [
+        "mitsubishi"
+      ],
+      "tags": [
+        "人事",
+        "業績予想"
+      ],
+      "summary": "三菱商事・中西社長がファンドと総合商社3つの違いを熱弁「単なる集合じゃない」、過去最高益1.2兆円へ飛躍する原動力の正体 ダイヤモンド・オンライン",
+      "source_count": 1
+    },
     {
       "id": "1769931380d7cef4",
       "title": "青砥町に研究開発新施設 全国４例目、29年春開業へ 三菱商事系が昨冬発表",
@@ -8307,6 +8368,21 @@
       "source_count": 1
     },
     {
+      "id": "27579ed3c19ae749",
+      "title": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9GX0M4ajE1eVFOYUpLWldTUld1VXZlcTZZMjBISVJHdUpWZVh6X3FIaWVNQXpZRXlkOGRxM3g0dDlNQWFtS1l0ZzB0d3VCdUIweFlVZURtVzY0N0k?oc=5",
+      "source": "note",
+      "published": "2026-12-10T08:00:00+00:00",
+      "company_ids": [
+        "sojitz"
+      ],
+      "tags": [
+        "決算"
+      ],
+      "summary": "双日（2768）は40%増益なのに年初来安値。好決算と株安の「ねじれ」は、PER8倍・PBR1倍割れの商社株を拾う最後のチャンスなのか？｜日本個別株デューデリジェンスセンター note",
+      "source_count": 1
+    },
+    {
       "id": "12a3cd8b1312a5de",
       "title": "伊藤忠、エア・ウォーターに950億円出資 12％超保有の筆頭株主に",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3VEZWdDUFl3TVNHTzUySE1FVkszOERrQVU2UTM3VVR1M2s1anZQdmVsN3NsZUJtNThScWxSc0hSUU0zaVhCSkFWOG5iYUhENHpuMDZOazhBNUM4eURnb3RZRzNINldtRHBRYl9sT3BTcnYxMndKOERfTXRIVU9LZkU1aGE5a28xeVZCcGRkTHA5Zw?oc=5",
@@ -8757,82 +8833,6 @@
         "人事"
       ],
       "summary": "＜人事＞三井物産 産経ニュース",
-      "source_count": 1
-    },
-    {
-      "id": "8be5f63a03c4c114",
-      "title": "三井物産社長に山口氏 エネルギー部門出身で初",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VTlHN1lFdUhjWjlMaUhiV2lNdjBoTnFSWkZLdjFQQUpFNUgybXA2Z0Y4a1owbTQwYWp1Rl9tOVNrRF81NlIwcTVNcnFWV05XTHlLelN2NzM?oc=5",
-      "source": "日刊工業新聞",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口氏 エネルギー部門出身で初 日刊工業新聞",
-      "source_count": 1
-    },
-    {
-      "id": "5f8449ed7b77d5c3",
-      "title": "三井物産社長、山口氏が昇格",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5CRXppRjN3RXR6YzhkLWVRb20tRXZ6RG80a0k2UUZibWVsV252aFMxNnpyNWQ5NThQMlNlbHY5dTF5enZBSUVqSmlYZGZPMVN0Q3Q3dEdTQTZyMVZ5?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長、山口氏が昇格 朝日新聞",
-      "source_count": 2
-    },
-    {
-      "id": "3a8c6cdd1c7e3b10",
-      "title": "三井物産社長に山口氏 堀氏は代表権ある会長",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9iRlc1VU10NzhTYzVIMmNnZUdobURXR3JRUE5oZ0xKT2hvNDF3aHJscFpxR0hWZUk5Vmg5V2lPY29Vb2NXVFBnMDViYnNUSlJhTWt6NzJEREg4UkJmcjRvMm5HUTB6R0ItRkhVUC04aG5sUUk?oc=5",
-      "source": "www.chukei-news.co.jp",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口氏 堀氏は代表権ある会長 www.chukei-news.co.jp",
-      "source_count": 1
-    },
-    {
-      "id": "d646786bbb5a6bec",
-      "title": "三井物産社長に山口専務",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PV0FOb0dROG9ETWdHQVBBSVdNRk5UTDhsQmVDcGx3SW1wM1poMklOWV84T2swSVlSemZWeFNyRF9WemhZWUxjWUgtY1BOa2dQWEFiaDQzS3I0bjA4V2c?oc=5",
-      "source": "日刊鉄鋼新聞 Japan Metal Daily",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "人事"
-      ],
-      "summary": "三井物産社長に山口専務 日刊鉄鋼新聞 Japan Metal Daily",
-      "source_count": 1
-    },
-    {
-      "id": "1a9e1741f6138b97",
-      "title": "［登場］初のエネルギー畑出身…三井物産新社長 山口 賢一郎氏 ５８",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9zWWVDQkJPenRpdzNTWkJ6MEJGYURpcE1WZ1RUUFJReXp2T3Brd3cza0gzcHJnZ0NQSFBJVDJPRjYzYTh6a0Iwc2pZUmozRHVvZFQ4UVVwdkd1dU1fM1J2ZVo3akI?oc=5",
-      "source": "読売新聞",
-      "published": "2026-12-09T20:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "［登場］初のエネルギー畑出身…三井物産新社長 山口 賢一郎氏 ５８ 読売新聞",
       "source_count": 1
     }
   ]
