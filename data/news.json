@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T02:23:58.796257+00:00",
+  "updated_at": "2027-01-02T09:52:27.526328+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,36 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "62e11e1d02ae15fc",
+      "title": "株式分割から1年、伊藤忠商事の株価は21.2％上昇。2027年の新NISAで100株買ったら、期末配当はいくら？（LIMO）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iV2NFTTZrZDFCYm1WVW0ycFJhOGhUU1BBcjM5TUF5Tjk5NkFCLWNYQlZ0NlB0MTJ6Q1dMLXk0QnJQNHhSUENObzRrQWdkSzdwTDhjV0V0WFE2MENhT2FhY1BQbExjQ1hJS3VZNGs0WWdrUmk2dmdJWkZodlpXV3M?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2027-01-02T04:50:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "株式分割から1年、伊藤忠商事の株価は21.2％上昇。2027年の新NISAで100株買ったら、期末配当はいくら？（LIMO） Yahoo!ニュース",
+      "source_count": 1
+    },
+    {
+      "id": "3cea70dfaae45616",
+      "title": "【3月権利】分割から1年の伊藤忠商事株、2027年の新NISAで100株買ったら6月にもらえる配当はいくら？特定口座との「手取り差」も試算",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9xaVpwOFJKSmVObFpMZVRLTzk5aG04bUt1b29KczBUdnByN3JXSWV6UE9TWjAzS0hXTllfSVRMU082Z3pfbEZXblUwZG8?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2027-01-02T04:50:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【3月権利】分割から1年の伊藤忠商事株、2027年の新NISAで100株買ったら6月にもらえる配当はいくら？特定口座との「手取り差」も試算 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
     {
       "id": "5d187d2366be943f",
       "title": "伊藤忠商事が5年連続首位 2028年卒就職人気ランキングで金融業界が躍進",
@@ -635,6 +665,19 @@
       ],
       "tags": [],
       "summary": "「森林浴オフィス」健康や仕事にどう影響？…住友商事や東京建物、トヨタが実験 読売新聞",
+      "source_count": 1
+    },
+    {
+      "id": "916ec09697187cde",
+      "title": "NE、三井物産の配送業務効率化アプリ「プラスシッピング事業」を事業譲受（日本ネット経済新聞）",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9yZkpRRUphcUU4Nkl1NWFIZlBqSXBpazF0MHBKX29yX203RWg2RTNsRzZaUHVwcGhsQ1QzVXpMcXI1cGxEa0pPa1ZZRDJhTWh5VkhlLWQ0NDI4VGp3QThHUGJBMXVnejRoQUhhRWpTVExLQi1kREpXcWtVUVZVdnM?oc=5",
+      "source": "Yahoo!ニュース",
+      "published": "2026-12-28T21:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "NE、三井物産の配送業務効率化アプリ「プラスシッピング事業」を事業譲受（日本ネット経済新聞） Yahoo!ニュース",
       "source_count": 1
     },
     {
@@ -8511,6 +8554,19 @@
       "source_count": 1
     },
     {
+      "id": "7a3913df2559b4ca",
+      "title": "Google向け長期コーポレートPPAを活用し、住友商事と東京電力リニューアブルパワーが水力発電所のリプレース事業を開始",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORldqZGxmMFlwUnN2NjNvdEI2bFBocGNYTjRpalZVV3FBR0Y3a1ZZb01RWnpBeXdZaHVwVFp1M0ROUmVIWFFjVmNWTzFwclJHd0FmNlNFUVNEdk0tdFp2cHRxSnRwLVd2d1NUbk56dURBdw?oc=5",
+      "source": "Sumitomo Corporation",
+      "published": "2026-12-10T08:00:00+00:00",
+      "company_ids": [
+        "sumitomo"
+      ],
+      "tags": [],
+      "summary": "Google向け長期コーポレートPPAを活用し、住友商事と東京電力リニューアブルパワーが水力発電所のリプレース事業を開始 Sumitomo Corporation",
+      "source_count": 1
+    },
+    {
       "id": "12a3cd8b1312a5de",
       "title": "伊藤忠、エア・ウォーターに950億円出資 12％超保有の筆頭株主に",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ3VEZWdDUFl3TVNHTzUySE1FVkszOERrQVU2UTM3VVR1M2s1anZQdmVsN3NsZUJtNThScWxSc0hSUU0zaVhCSkFWOG5iYUhENHpuMDZOazhBNUM4eURnb3RZRzNINldtRHBRYl9sT3BTcnYxMndKOERfTXRIVU9LZkU1aGE5a28xeVZCcGRkTHA5Zw?oc=5",
@@ -8777,63 +8833,6 @@
         "決算"
       ],
       "summary": "【決算後に明暗くっきり】7大商社から専門商社まで、2027年に仕込みたい商社株・注目銘柄ベスト20【双日は何位？】 note",
-      "source_count": 1
-    },
-    {
-      "id": "c468549346e47f40",
-      "title": "関東運輸局／26年11月27日、トラック事業20者許可、貨物利用運送はJFE商事など6者登録",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5mY0pnOHF1NUpQYWloQ3ZaWWFwRk1pMEx4N0ZRMVZOMHhucmp2aFN3TU5CbHpsYmVuTGxnMm4tNVhyRGpRbzJNM3VYRDg2ampsd2IwYg?oc=5",
-      "source": "トラックニュース",
-      "published": "2026-12-10T02:16:00+00:00",
-      "company_ids": [
-        "jfeshoji"
-      ],
-      "tags": [],
-      "summary": "関東運輸局／26年11月27日、トラック事業20者許可、貨物利用運送はJFE商事など6者登録 トラックニュース",
-      "source_count": 1
-    },
-    {
-      "id": "6808f1e367333d36",
-      "title": "28年卒就活、伊藤忠や大和証券が業種別首位…文化放送調査",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YRjRteTlDc3pSZ3hzRnlfZmcwSklrNE0xczByR3pKWVlxQTJVUnpmd3J6VXVmM1ZwV2Zib2hkaHN1Rk5TNHlTZFpidzdhU1oxRXBRQkp6Mzc1QVZ3?oc=5",
-      "source": "リセマム",
-      "published": "2026-12-10T02:15:02+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [
-        "就活"
-      ],
-      "summary": "28年卒就活、伊藤忠や大和証券が業種別首位…文化放送調査 リセマム",
-      "source_count": 1
-    },
-    {
-      "id": "d7a9a4d271d4709b",
-      "title": "ゼロトラスト・ネットワークサービス「Cloudflare One」およびWAF、CDNの取り扱い開始【丸紅I-DIGIOホールディングス】",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hb0ItUVgzZ1RnYVUzblAwQUdWaHVvbTJGay1pQjZWVHYyUWM2SGtNcXl3Y1otSW0tSnJyd2JseEg1LTRsaXpDQy1KY0tCeENJaXRubng3eVNwSXBKS3BOLWd2UkM?oc=5",
-      "source": "Marubeni Corporation",
-      "published": "2026-12-10T02:08:46+00:00",
-      "company_ids": [
-        "marubeni"
-      ],
-      "tags": [],
-      "summary": "ゼロトラスト・ネットワークサービス「Cloudflare One」およびWAF、CDNの取り扱い開始【丸紅I-DIGIOホールディングス】 Marubeni Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "f7511e247b45a235",
-      "title": "新社長 ▽三井物産",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1BbjhOZml0REkyVmFRdXlaR0M0ZXpJQkp2VmJxckY5OFF4ZE1XN2hadHlEUEVLYjhPZEJwejFxeGIyOGsxVGZUcFdUdm1lLVU?oc=5",
-      "source": "福島民報デジタル",
-      "published": "2026-12-10T02:00:00+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "DX",
-        "人事"
-      ],
-      "summary": "新社長 ▽三井物産 福島民報デジタル",
       "source_count": 1
     }
   ]
