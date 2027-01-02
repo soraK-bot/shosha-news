@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T09:52:27.526328+00:00",
+  "updated_at": "2027-01-02T16:42:58.476054+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,36 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "98effd9269ed07c9",
+      "title": "【2028年卒就活生】就職人気企業ランキング【男女別】　学情調査",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB6NTl2b3FMcWhiSGFfdXhGMHNSTlRyc2pRYjUzTnVUbUR4dnN4elRCS2Vjak81Y1JrWDdCZ2h0Q2o1S0RtMEVxcjk4ZWZoaU53NnpHRG1kbUhBV2NqUDFNVW1Kd0E3c0MwbnRTdWpwVlFUc2VQajBZ0gF8QVVfeXFMTm8wMzlCV1UtbHZodG5tVTRoQzFSOFFtTHpKSEV0bC1yMjl6a3ozSFg3RmgteXphQ2FXeVJqMm5rQ1kySVRmaXpwc000Y1JDS292ajhxRVdfSHBzNm1kMDBITnZvYzg1ck1XQ2hmaWF4ellfekh1Znl2UC1xNQ?oc=5",
+      "source": "Infoseek",
+      "published": "2027-01-02T12:15:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "就活"
+      ],
+      "summary": "【2028年卒就活生】就職人気企業ランキング【男女別】 学情調査 Infoseek",
+      "source_count": 1
+    },
+    {
+      "id": "104187193ab0efa2",
+      "title": "【3月権利】分割から1年の伊藤忠商事株、2027年の新NISAで100株買ったら6月にもらえる配当はいくら？特定口座との「手取り差」も試算(LIMO)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPOV9iNzNCa0Z0Mld5c2xpOW9BLW4zckx1YUFDbVhOckdNVUpYZDJmdWR0SGprMjhIU1R3XzlIWDFjamg1M2RydkNqdDRTQUlpNWtteTFWVW5XUjltS0xzeWx2Ni1qN0VrejdYZHBMTElVLXpyN1hLYTBaMjdlOWhuNVFqUC1QU0k?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2027-01-02T04:55:36+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "株主還元"
+      ],
+      "summary": "【3月権利】分割から1年の伊藤忠商事株、2027年の新NISAで100株買ったら6月にもらえる配当はいくら？特定口座との「手取り差」も試算(LIMO) Yahoo!ファイナンス",
+      "source_count": 1
+    },
     {
       "id": "62e11e1d02ae15fc",
       "title": "株式分割から1年、伊藤忠商事の株価は21.2％上昇。2027年の新NISAで100株買ったら、期末配当はいくら？（LIMO）",
@@ -8803,36 +8833,6 @@
         "株主還元"
       ],
       "summary": "三菱商事の「1兆円自社株買い」は何を意味するのか？日本企業の株主還元ラッシュが2027年も続くと考える3つの理由 note",
-      "source_count": 1
-    },
-    {
-      "id": "fea17baf2b7218b7",
-      "title": "三井物産社長に山口専務 来年4月1日付人事（日刊産業新聞）",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZaVFiRkRNcmpTejZ2b1o3SzRTcW9VczlyQTZhUlVqRVd4TVNJYWRjT2xlcWJxUl90cnBtWXhyMlc3enhFQzV4LThqWm1uZ0FOaGVrVEZJcjlBMEoyLTFLNkkxTUx2LWl4eGxyeWhOUHQxYXMzUWtZZnlhakswRUU?oc=5",
-      "source": "Yahoo!ニュース",
-      "published": "2026-12-10T02:48:37+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [
-        "人事"
-      ],
-      "summary": "三井物産社長に山口専務 来年4月1日付人事（日刊産業新聞） Yahoo!ニュース三井物産の山口次期社長「新たな勝ちパターン見えている」 日本経済新聞三井物産新社長に初のエネルギー部門出身者・山口氏が選ばれた「3つの理由」、“堀路線”の継続が鮮明に | クローズアップ商社 ダイヤモ",
-      "source_count": 1
-    },
-    {
-      "id": "b606d66e1b709b13",
-      "title": "【決算後に明暗くっきり】7大商社から専門商社まで、2027年に仕込みたい商社株・注目銘柄ベスト20【双日は何位？】",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9TMEpkY0NMSHJCby1Delh3d1YxekZueG5pd21fSVBsd3V0Q2hXX2RnaFJLOWszLU9BSTRHd0FzQ2NYOVEwcDlpM0xwOHJFNlowSFRYbEI3M3YtRWM?oc=5",
-      "source": "note",
-      "published": "2026-12-10T02:30:00+00:00",
-      "company_ids": [
-        "sojitz"
-      ],
-      "tags": [
-        "決算"
-      ],
-      "summary": "【決算後に明暗くっきり】7大商社から専門商社まで、2027年に仕込みたい商社株・注目銘柄ベスト20【双日は何位？】 note",
       "source_count": 1
     }
   ]
