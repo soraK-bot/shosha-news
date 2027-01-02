@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:50:19.767631+00:00",
+  "updated_at": "2027-01-02T02:23:58.796257+00:00",
   "companies": [
     {
       "id": "mitsubishi",
@@ -92,6 +92,32 @@
     "就活"
   ],
   "articles": [
+    {
+      "id": "5d187d2366be943f",
+      "title": "伊藤忠商事が5年連続首位 2028年卒就職人気ランキングで金融業界が躍進",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RazZoT2lPWnU0M2tsWVVOYXRZaHVXZ0FfdmJEQUZhUHJ1Nlh4bTJKSWk4TlhHUWtqSjVoN041a3d6THZRc2ZYdE1NbkotTDl5YlB6Y25zX3V5Zw?oc=5",
+      "source": "Forbes JAPAN",
+      "published": "2027-01-02T02:15:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [],
+      "summary": "伊藤忠商事が5年連続首位 2028年卒就職人気ランキングで金融業界が躍進 Forbes JAPAN",
+      "source_count": 1
+    },
+    {
+      "id": "92a1cc00ee842e2f",
+      "title": "【1月債のスケジュール】個人向け国債は6日、社債は三井物産が5日・みずほ銀とSBIが8日に利率決定。新窓販国債の2年固定は1.9％で募集中",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kcmg2eTF6ZDBvOWZ5a0xwUG5EcnN2YnM2RzJuQ2thWFhZaXo2azZUS3lMYXFqREYtUGxkbl9JQ2V4MGxDNFktNFAtYmg?oc=5",
+      "source": "LIMO | くらしとお金の経済メディア",
+      "published": "2027-01-01T21:50:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "【1月債のスケジュール】個人向け国債は6日、社債は三井物産が5日・みずほ銀とSBIが8日に利率決定。新窓販国債の2年固定は1.9％で募集中 LIMO | くらしとお金の経済メディア",
+      "source_count": 1
+    },
     {
       "id": "3fc460f74c3a57a3",
       "title": "【3月権利】三菱商事株を2027年の新NISAで100株買ったら、6月に入る配当はいくら？特定口座との「手取り差」も試算(LIMO)",
@@ -239,6 +265,22 @@
         "提携"
       ],
       "summary": "日本の商社はなぜ北米で電池リサイクルを手がけるのか――豊田通商とLGエナジーソリューションの合弁を読み解くウェビナーを開催 PR TIMES",
+      "source_count": 1
+    },
+    {
+      "id": "3eb9063fbd7beee1",
+      "title": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBwNzlJWEtnSmxkOFNCSnRKRUlDcUFScEVXTWV2Zi1Bc3VJWmNkU043ZWVTanRvRTFQcWdlS2NmdW1KZGVWazlCRzlEbm9kT2tVRmc?oc=5",
+      "source": "山陽新聞",
+      "published": "2026-12-31T08:00:00+00:00",
+      "company_ids": [
+        "itochu"
+      ],
+      "tags": [
+        "DX",
+        "提携"
+      ],
+      "summary": "三菱地所・伊藤忠商事・東京センチュリーの共同事業向け系統用蓄電システムを受注 山陽新聞",
       "source_count": 1
     },
     {
@@ -390,6 +432,19 @@
       ],
       "tags": [],
       "summary": "兼松(株)【8020】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+      "source_count": 1
+    },
+    {
+      "id": "36cb57fc3b9dd663",
+      "title": "三井物産(株)【8031】：掲示板",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SSUpQVHV3REM0R19MN3hGa0tpblJiOU13OU9rdDRtWHpZSU0taU5sVEVlSDQwVU9rS2t5Vjh5RzdsbUU5aUZMa2hDek1aY0pVZmxoajF1UWpxQQ?oc=5",
+      "source": "Yahoo!ファイナンス",
+      "published": "2026-12-30T08:00:00+00:00",
+      "company_ids": [
+        "mitsui"
+      ],
+      "tags": [],
+      "summary": "三井物産(株)【8031】：掲示板 Yahoo!ファイナンス",
       "source_count": 1
     },
     {
@@ -8779,58 +8834,6 @@
         "人事"
       ],
       "summary": "新社長 ▽三井物産 福島民報デジタル",
-      "source_count": 1
-    },
-    {
-      "id": "7a3913df2559b4ca",
-      "title": "Google向け長期コーポレートPPAを活用し、住友商事と東京電力リニューアブルパワーが水力発電所のリプレース事業を開始",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9ORldqZGxmMFlwUnN2NjNvdEI2bFBocGNYTjRpalZVV3FBR0Y3a1ZZb01RWnpBeXdZaHVwVFp1M0ROUmVIWFFjVmNWTzFwclJHd0FmNlNFUVNEdk0tdFp2cHRxSnRwLVd2d1NUbk56dURBdw?oc=5",
-      "source": "Sumitomo Corporation",
-      "published": "2026-12-10T02:00:00+00:00",
-      "company_ids": [
-        "sumitomo"
-      ],
-      "tags": [],
-      "summary": "Google向け長期コーポレートPPAを活用し、住友商事と東京電力リニューアブルパワーが水力発電所のリプレース事業を開始 Sumitomo Corporation",
-      "source_count": 1
-    },
-    {
-      "id": "1b4a621303e63b62",
-      "title": "“天才たち”の起業に伴走 京都大学で挑んだスタートアップ支援",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1fWEFVX213Z0RDNjRYcXJJT2k2QmE2QjhWcWNObGY2R1BfSk5WVEJxc3R2TXo2NFlja3IySTRHeDF2Q2FWdDY2T1BCNk1wdw?oc=5",
-      "source": "朝日新聞",
-      "published": "2026-12-10T01:19:50+00:00",
-      "company_ids": [
-        "mitsubishi"
-      ],
-      "tags": [],
-      "summary": "“天才たち”の起業に伴走 京都大学で挑んだスタートアップ支援 朝日新聞",
-      "source_count": 1
-    },
-    {
-      "id": "47f1478883c21e4c",
-      "title": "【速報】三井物産流通グループなど23社、自動運転と次世代燃料で国の物流表彰の優秀賞を受賞",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aWWZSclB4QVdwTGNjMDdacnYzN20xOXNLR1k4YUpfcHhpYWRJd01ublBLMXpwa2V5TFl2WlM5LXNEMWF6TlFsOXBwOTVULXROTFhn?oc=5",
-      "source": "日本食糧新聞・電子版",
-      "published": "2026-12-10T00:58:34+00:00",
-      "company_ids": [
-        "mitsui"
-      ],
-      "tags": [],
-      "summary": "【速報】三井物産流通グループなど23社、自動運転と次世代燃料で国の物流表彰の優秀賞を受賞 日本食糧新聞・電子版",
-      "source_count": 1
-    },
-    {
-      "id": "cd603cba705fb0a2",
-      "title": "伊藤忠－東海東京が目標株価引き上げ グループ全体で収益力強化が加速〔DZH 個別株情報〕(時事通信)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNjcwMEhOUEZsaGQzQWdjWldOVlRKcU9zZi15ZUFpMjVMM19wcmotSU5ZZ3pHU0U0UlptcGhXS1p4WUltemtNRUxKclF2Uko3ck5fa0lxSWlmVG1OZFR3V1lnV0JxVll1SDN4Mk9FMXVjbU9wYWpVWnJNTXFLd2lXQ2JDV0R2SXc?oc=5",
-      "source": "Yahoo!ファイナンス",
-      "published": "2026-12-10T00:48:31+00:00",
-      "company_ids": [
-        "itochu"
-      ],
-      "tags": [],
-      "summary": "伊藤忠－東海東京が目標株価引き上げ グループ全体で収益力強化が加速〔DZH 個別株情報〕(時事通信) Yahoo!ファイナンス",
       "source_count": 1
     }
   ]
